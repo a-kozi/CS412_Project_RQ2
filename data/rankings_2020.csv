@@ -1,0 +1,926 @@
+season,seasonType,week,poll,isFinal,rank,teamId,school,conference,firstPlaceVotes,points
+2020,regular,16,Playoff Committee Rankings,False,8,61,Georgia,SEC,,
+2020,regular,16,Playoff Committee Rankings,False,7,57,Florida,SEC,,
+2020,regular,16,Playoff Committee Rankings,False,21,197,Oklahoma State,Big 12,,
+2020,regular,16,Playoff Committee Rankings,False,6,66,Iowa State,Big 12,,
+2020,regular,16,Playoff Committee Rankings,False,13,30,USC,Pac-12,,
+2020,regular,16,Playoff Committee Rankings,False,17,252,BYU,FBS Independents,,
+2020,regular,16,Playoff Committee Rankings,False,25,38,Colorado,Pac-12,,
+2020,regular,16,Playoff Committee Rankings,False,1,333,Alabama,SEC,,
+2020,regular,16,Playoff Committee Rankings,False,5,245,Texas A&M,SEC,,
+2020,regular,16,Playoff Committee Rankings,False,4,194,Ohio State,Big Ten,,
+2020,regular,16,Playoff Committee Rankings,False,11,84,Indiana,Big Ten,,
+2020,regular,16,Playoff Committee Rankings,False,16,2294,Iowa,Big Ten,,
+2020,regular,16,Playoff Committee Rankings,False,14,77,Northwestern,Big Ten,,
+2020,regular,16,Playoff Committee Rankings,False,20,251,Texas,Big 12,,
+2020,regular,16,Playoff Committee Rankings,False,10,201,Oklahoma,Big 12,,
+2020,regular,16,Playoff Committee Rankings,False,2,87,Notre Dame,ACC,,
+2020,regular,16,Playoff Committee Rankings,False,19,309,Louisiana,Sun Belt,,
+2020,regular,16,Playoff Committee Rankings,False,12,324,Coastal Carolina,Sun Belt,,
+2020,regular,16,Playoff Committee Rankings,False,23,202,Tulsa,American Athletic,,
+2020,regular,16,Playoff Committee Rankings,False,9,2132,Cincinnati,American Athletic,,
+2020,regular,16,Playoff Committee Rankings,False,3,228,Clemson,ACC,,
+2020,regular,16,Playoff Committee Rankings,False,22,152,NC State,ACC,,
+2020,regular,16,Playoff Committee Rankings,False,18,2390,Miami,ACC,,
+2020,regular,16,Playoff Committee Rankings,False,15,153,North Carolina,ACC,,
+2020,regular,16,Playoff Committee Rankings,False,24,23,San José State,Mountain West,,
+2020,regular,16,Coaches Poll,,9,61,Georgia,SEC,0.0,1038.0
+2020,regular,16,Coaches Poll,,11,57,Florida,SEC,0.0,912.0
+2020,regular,16,Coaches Poll,,22,197,Oklahoma State,Big 12,0.0,189.0
+2020,regular,16,Coaches Poll,,8,66,Iowa State,Big 12,0.0,1065.0
+2020,regular,16,Coaches Poll,,13,30,USC,Pac-12,0.0,798.0
+2020,regular,16,Coaches Poll,,16,252,BYU,FBS Independents,0.0,616.0
+2020,regular,16,Coaches Poll,,21,2335,Liberty,FBS Independents,0.0,194.0
+2020,regular,16,Coaches Poll,,1,333,Alabama,SEC,62.0,1548.0
+2020,regular,16,Coaches Poll,,5,245,Texas A&M,SEC,0.0,1292.0
+2020,regular,16,Coaches Poll,,4,194,Ohio State,Big Ten,0.0,1381.0
+2020,regular,16,Coaches Poll,,7,84,Indiana,Big Ten,0.0,1088.0
+2020,regular,16,Coaches Poll,,17,2294,Iowa,Big Ten,0.0,526.0
+2020,regular,16,Coaches Poll,,14,77,Northwestern,Big Ten,0.0,779.0
+2020,regular,16,Coaches Poll,,24,251,Texas,Big 12,0.0,176.0
+2020,regular,16,Coaches Poll,,10,201,Oklahoma,Big 12,0.0,933.0
+2020,regular,16,Coaches Poll,,2,87,Notre Dame,ACC,2.0,1481.0
+2020,regular,16,Coaches Poll,,18,309,Louisiana,Sun Belt,0.0,510.0
+2020,regular,16,Coaches Poll,,12,324,Coastal Carolina,Sun Belt,0.0,884.0
+2020,regular,16,Coaches Poll,,20,202,Tulsa,American Athletic,0.0,365.0
+2020,regular,16,Coaches Poll,,6,2132,Cincinnati,American Athletic,0.0,1213.0
+2020,regular,16,Coaches Poll,,3,228,Clemson,ACC,0.0,1403.0
+2020,regular,16,Coaches Poll,,23,152,NC State,ACC,0.0,185.0
+2020,regular,16,Coaches Poll,,19,2390,Miami,ACC,0.0,488.0
+2020,regular,16,Coaches Poll,,15,153,North Carolina,ACC,0.0,626.0
+2020,regular,16,Coaches Poll,,25,23,San José State,Mountain West,0.0,127.0
+2020,regular,16,AP Top 25,,10,61,Georgia,SEC,0.0,968.0
+2020,regular,16,AP Top 25,,11,57,Florida,SEC,0.0,940.0
+2020,regular,16,AP Top 25,,8,66,Iowa State,Big 12,0.0,1059.0
+2020,regular,16,AP Top 25,,13,30,USC,Pac-12,0.0,774.0
+2020,regular,16,AP Top 25,,14,252,BYU,FBS Independents,0.0,724.0
+2020,regular,16,AP Top 25,,22,2335,Liberty,FBS Independents,0.0,184.0
+2020,regular,16,AP Top 25,,1,333,Alabama,SEC,62.0,1550.0
+2020,regular,16,AP Top 25,,23,2084,Buffalo,Mid-American,0.0,183.0
+2020,regular,16,AP Top 25,,5,245,Texas A&M,SEC,0.0,1286.0
+2020,regular,16,AP Top 25,,3,194,Ohio State,Big Ten,0.0,1405.0
+2020,regular,16,AP Top 25,,7,84,Indiana,Big Ten,0.0,1140.0
+2020,regular,16,AP Top 25,,18,2294,Iowa,Big Ten,0.0,502.0
+2020,regular,16,AP Top 25,,15,77,Northwestern,Big Ten,0.0,691.0
+2020,regular,16,AP Top 25,,21,251,Texas,Big 12,0.0,227.0
+2020,regular,16,AP Top 25,,12,201,Oklahoma,Big 12,0.0,902.0
+2020,regular,16,AP Top 25,,2,87,Notre Dame,ACC,0.0,1482.0
+2020,regular,16,AP Top 25,,17,309,Louisiana,Sun Belt,0.0,566.0
+2020,regular,16,AP Top 25,,9,324,Coastal Carolina,Sun Belt,0.0,994.0
+2020,regular,16,AP Top 25,,20,202,Tulsa,American Athletic,0.0,408.0
+2020,regular,16,AP Top 25,,6,2132,Cincinnati,American Athletic,0.0,1248.0
+2020,regular,16,AP Top 25,,4,228,Clemson,ACC,0.0,1388.0
+2020,regular,16,AP Top 25,,24,152,NC State,ACC,0.0,137.0
+2020,regular,16,AP Top 25,,19,2390,Miami,ACC,0.0,454.0
+2020,regular,16,AP Top 25,,16,153,North Carolina,ACC,0.0,631.0
+2020,regular,16,AP Top 25,,25,23,San José State,Mountain West,0.0,124.0
+2020,regular,15,Playoff Committee Rankings,False,9,61,Georgia,SEC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,6,57,Florida,SEC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,22,197,Oklahoma State,Big 12,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,7,66,Iowa State,Big 12,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,15,30,USC,Pac-12,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,18,252,BYU,FBS Independents,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,21,38,Colorado,Pac-12,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,1,333,Alabama,SEC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,25,142,Missouri,SEC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,5,245,Texas A&M,SEC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,4,194,Ohio State,Big Ten,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,12,84,Indiana,Big Ten,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,16,2294,Iowa,Big Ten,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,14,77,Northwestern,Big Ten,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,20,251,Texas,Big 12,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,11,201,Oklahoma,Big 12,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,2,87,Notre Dame,ACC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,19,309,Louisiana,Sun Belt,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,13,324,Coastal Carolina,Sun Belt,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,24,202,Tulsa,American Athletic,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,8,2132,Cincinnati,American Athletic,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,3,228,Clemson,ACC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,23,152,NC State,ACC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,10,2390,Miami,ACC,0.0,0.0
+2020,regular,15,Playoff Committee Rankings,False,17,153,North Carolina,ACC,0.0,0.0
+2020,regular,15,AP Top 25,,12,61,Georgia,SEC,0.0,914.0
+2020,regular,15,AP Top 25,,6,57,Florida,SEC,0.0,1233.0
+2020,regular,15,AP Top 25,,10,66,Iowa State,Big 12,0.0,947.0
+2020,regular,15,AP Top 25,,16,30,USC,Pac-12,0.0,624.0
+2020,regular,15,AP Top 25,,14,252,BYU,FBS Independents,0.0,713.0
+2020,regular,15,AP Top 25,,22,2335,Liberty,FBS Independents,0.0,191.0
+2020,regular,15,AP Top 25,,21,38,Colorado,Pac-12,0.0,253.0
+2020,regular,15,AP Top 25,,1,333,Alabama,SEC,62.0,1550.0
+2020,regular,15,AP Top 25,,24,2084,Buffalo,Mid-American,0.0,145.0
+2020,regular,15,AP Top 25,,5,245,Texas A&M,SEC,0.0,1274.0
+2020,regular,15,AP Top 25,,3,194,Ohio State,Big Ten,0.0,1407.0
+2020,regular,15,AP Top 25,,8,84,Indiana,Big Ten,0.0,1047.0
+2020,regular,15,AP Top 25,,25,275,Wisconsin,Big Ten,0.0,115.0
+2020,regular,15,AP Top 25,,19,2294,Iowa,Big Ten,0.0,424.0
+2020,regular,15,AP Top 25,,15,77,Northwestern,Big Ten,0.0,647.0
+2020,regular,15,AP Top 25,,23,251,Texas,Big 12,0.0,164.0
+2020,regular,15,AP Top 25,,13,201,Oklahoma,Big 12,0.0,837.0
+2020,regular,15,AP Top 25,,2,87,Notre Dame,ACC,0.0,1482.0
+2020,regular,15,AP Top 25,,17,309,Louisiana,Sun Belt,0.0,560.0
+2020,regular,15,AP Top 25,,11,324,Coastal Carolina,Sun Belt,0.0,923.0
+2020,regular,15,AP Top 25,,18,202,Tulsa,American Athletic,0.0,444.0
+2020,regular,15,AP Top 25,,7,2132,Cincinnati,American Athletic,0.0,1204.0
+2020,regular,15,AP Top 25,,4,228,Clemson,ACC,0.0,1387.0
+2020,regular,15,AP Top 25,,9,2390,Miami,ACC,0.0,1039.0
+2020,regular,15,AP Top 25,,20,153,North Carolina,ACC,0.0,306.0
+2020,regular,15,Coaches Poll,,10,61,Georgia,SEC,0.0,987.0
+2020,regular,15,Coaches Poll,,6,57,Florida,SEC,0.0,1258.0
+2020,regular,15,Coaches Poll,,11,66,Iowa State,Big 12,0.0,958.0
+2020,regular,15,Coaches Poll,,15,30,USC,Pac-12,0.0,615.0
+2020,regular,15,Coaches Poll,,16,252,BYU,FBS Independents,0.0,598.0
+2020,regular,15,Coaches Poll,,21,2335,Liberty,FBS Independents,0.0,185.0
+2020,regular,15,Coaches Poll,,22,38,Colorado,Pac-12,0.0,178.0
+2020,regular,15,Coaches Poll,,1,333,Alabama,SEC,59.0,1547.0
+2020,regular,15,Coaches Poll,,5,245,Texas A&M,SEC,0.0,1266.0
+2020,regular,15,Coaches Poll,,4,194,Ohio State,Big Ten,1.0,1387.0
+2020,regular,15,Coaches Poll,,9,84,Indiana,Big Ten,0.0,1000.0
+2020,regular,15,Coaches Poll,,25,275,Wisconsin,Big Ten,0.0,124.0
+2020,regular,15,Coaches Poll,,18,2294,Iowa,Big Ten,0.0,396.0
+2020,regular,15,Coaches Poll,,14,77,Northwestern,Big Ten,0.0,683.0
+2020,regular,15,Coaches Poll,,23,251,Texas,Big 12,0.0,161.0
+2020,regular,15,Coaches Poll,,12,201,Oklahoma,Big 12,0.0,860.0
+2020,regular,15,Coaches Poll,,2,87,Notre Dame,ACC,2.0,1479.0
+2020,regular,15,Coaches Poll,,17,309,Louisiana,Sun Belt,0.0,500.0
+2020,regular,15,Coaches Poll,,13,324,Coastal Carolina,Sun Belt,0.0,838.0
+2020,regular,15,Coaches Poll,,19,202,Tulsa,American Athletic,0.0,394.0
+2020,regular,15,Coaches Poll,,7,2132,Cincinnati,American Athletic,0.0,1172.0
+2020,regular,15,Coaches Poll,,3,228,Clemson,ACC,0.0,1395.0
+2020,regular,15,Coaches Poll,,24,152,NC State,ACC,0.0,154.0
+2020,regular,15,Coaches Poll,,8,2390,Miami,ACC,0.0,1050.0
+2020,regular,15,Coaches Poll,,20,153,North Carolina,ACC,0.0,370.0
+2020,regular,14,Playoff Committee Rankings,False,8,61,Georgia,SEC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,6,57,Florida,SEC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,15,197,Oklahoma State,Big 12,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,9,66,Iowa State,Big 12,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,23,2483,Oregon,Pac-12,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,22,264,Washington,Pac-12,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,20,30,USC,Pac-12,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,13,252,BYU,FBS Independents,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,1,333,Alabama,SEC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,21,276,Marshall,Conference USA,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,5,245,Texas A&M,SEC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,4,194,Ohio State,Big Ten,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,12,84,Indiana,Big Ten,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,16,275,Wisconsin,Big Ten,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,19,2294,Iowa,Big Ten,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,14,77,Northwestern,Big Ten,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,11,201,Oklahoma,Big 12,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,2,87,Notre Dame,ACC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,25,309,Louisiana,Sun Belt,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,18,324,Coastal Carolina,Sun Belt,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,24,202,Tulsa,American Athletic,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,7,2132,Cincinnati,American Athletic,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,3,228,Clemson,ACC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,10,2390,Miami,ACC,0.0,0.0
+2020,regular,14,Playoff Committee Rankings,False,17,153,North Carolina,ACC,0.0,0.0
+2020,regular,14,AP Top 25,,11,61,Georgia,SEC,0.0,919.0
+2020,regular,14,AP Top 25,,6,57,Florida,SEC,0.0,1226.0
+2020,regular,14,AP Top 25,,19,197,Oklahoma State,Big 12,0.0,426.0
+2020,regular,14,AP Top 25,,12,66,Iowa State,Big 12,0.0,873.0
+2020,regular,14,AP Top 25,,21,2483,Oregon,Pac-12,0.0,326.0
+2020,regular,14,AP Top 25,,23,264,Washington,Pac-12,0.0,218.0
+2020,regular,14,AP Top 25,,17,30,USC,Pac-12,0.0,540.0
+2020,regular,14,AP Top 25,,8,252,BYU,FBS Independents,0.0,1113.0
+2020,regular,14,AP Top 25,,25,2335,Liberty,FBS Independents,0.0,67.0
+2020,regular,14,AP Top 25,,1,333,Alabama,SEC,62.0,1550.0
+2020,regular,14,AP Top 25,,15,276,Marshall,Conference USA,0.0,600.0
+2020,regular,14,AP Top 25,,5,245,Texas A&M,SEC,0.0,1262.0
+2020,regular,14,AP Top 25,,3,194,Ohio State,Big Ten,0.0,1403.0
+2020,regular,14,AP Top 25,,10,84,Indiana,Big Ten,0.0,984.0
+2020,regular,14,AP Top 25,,18,275,Wisconsin,Big Ten,0.0,531.0
+2020,regular,14,AP Top 25,,24,2294,Iowa,Big Ten,0.0,119.0
+2020,regular,14,AP Top 25,,16,77,Northwestern,Big Ten,0.0,577.0
+2020,regular,14,AP Top 25,,13,201,Oklahoma,Big 12,0.0,815.0
+2020,regular,14,AP Top 25,,2,87,Notre Dame,ACC,0.0,1481.0
+2020,regular,14,AP Top 25,,20,309,Louisiana,Sun Belt,0.0,352.0
+2020,regular,14,AP Top 25,,14,324,Coastal Carolina,Sun Belt,0.0,694.0
+2020,regular,14,AP Top 25,,22,202,Tulsa,American Athletic,0.0,244.0
+2020,regular,14,AP Top 25,,7,2132,Cincinnati,American Athletic,0.0,1204.0
+2020,regular,14,AP Top 25,,4,228,Clemson,ACC,0.0,1392.0
+2020,regular,14,AP Top 25,,9,2390,Miami,ACC,0.0,991.0
+2020,regular,14,Coaches Poll,,10,61,Georgia,SEC,0.0,972.0
+2020,regular,14,Coaches Poll,,5,57,Florida,SEC,0.0,1255.0
+2020,regular,14,Coaches Poll,,18,197,Oklahoma State,Big 12,0.0,469.0
+2020,regular,14,Coaches Poll,,12,66,Iowa State,Big 12,0.0,855.0
+2020,regular,14,Coaches Poll,,20,2483,Oregon,Pac-12,0.0,343.0
+2020,regular,14,Coaches Poll,,23,264,Washington,Pac-12,0.0,186.0
+2020,regular,14,Coaches Poll,,16,30,USC,Pac-12,0.0,581.0
+2020,regular,14,Coaches Poll,,8,252,BYU,FBS Independents,0.0,1073.0
+2020,regular,14,Coaches Poll,,25,2335,Liberty,FBS Independents,0.0,87.0
+2020,regular,14,Coaches Poll,,1,333,Alabama,SEC,59.0,1547.0
+2020,regular,14,Coaches Poll,,15,276,Marshall,Conference USA,0.0,615.0
+2020,regular,14,Coaches Poll,,6,245,Texas A&M,SEC,0.0,1254.0
+2020,regular,14,Coaches Poll,,4,194,Ohio State,Big Ten,1.0,1382.0
+2020,regular,14,Coaches Poll,,11,84,Indiana,Big Ten,0.0,934.0
+2020,regular,14,Coaches Poll,,19,275,Wisconsin,Big Ten,0.0,459.0
+2020,regular,14,Coaches Poll,,24,2294,Iowa,Big Ten,0.0,125.0
+2020,regular,14,Coaches Poll,,17,77,Northwestern,Big Ten,0.0,535.0
+2020,regular,14,Coaches Poll,,13,201,Oklahoma,Big 12,0.0,816.0
+2020,regular,14,Coaches Poll,,2,87,Notre Dame,ACC,2.0,1479.0
+2020,regular,14,Coaches Poll,,21,309,Louisiana,Sun Belt,0.0,293.0
+2020,regular,14,Coaches Poll,,14,324,Coastal Carolina,Sun Belt,0.0,625.0
+2020,regular,14,Coaches Poll,,22,202,Tulsa,American Athletic,0.0,228.0
+2020,regular,14,Coaches Poll,,7,2132,Cincinnati,American Athletic,0.0,1177.0
+2020,regular,14,Coaches Poll,,3,228,Clemson,ACC,0.0,1391.0
+2020,regular,14,Coaches Poll,,9,2390,Miami,ACC,0.0,1026.0
+2020,regular,13,Playoff Committee Rankings,False,9,61,Georgia,SEC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,6,57,Florida,SEC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,23,197,Oklahoma State,Big 12,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,13,66,Iowa State,Big 12,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,15,2483,Oregon,Pac-12,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,18,30,USC,Pac-12,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,14,252,BYU,FBS Independents,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,22,2,Auburn,SEC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,1,333,Alabama,SEC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,21,276,Marshall,Conference USA,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,5,245,Texas A&M,SEC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,4,194,Ohio State,Big Ten,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,12,84,Indiana,Big Ten,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,16,275,Wisconsin,Big Ten,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,24,2294,Iowa,Big Ten,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,8,77,Northwestern,Big Ten,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,17,251,Texas,Big 12,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,11,201,Oklahoma,Big 12,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,2,87,Notre Dame,ACC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,20,324,Coastal Carolina,Sun Belt,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,25,202,Tulsa,American Athletic,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,7,2132,Cincinnati,American Athletic,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,3,228,Clemson,ACC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,10,2390,Miami,ACC,0.0,0.0
+2020,regular,13,Playoff Committee Rankings,False,19,153,North Carolina,ACC,0.0,0.0
+2020,regular,13,AP Top 25,,13,61,Georgia,SEC,0.0,828.0
+2020,regular,13,AP Top 25,,6,57,Florida,SEC,0.0,1223.0
+2020,regular,13,AP Top 25,,21,197,Oklahoma State,Big 12,0.0,289.0
+2020,regular,13,AP Top 25,,15,66,Iowa State,Big 12,0.0,658.0
+2020,regular,13,AP Top 25,,9,2483,Oregon,Pac-12,0.0,951.0
+2020,regular,13,AP Top 25,,19,30,USC,Pac-12,0.0,461.0
+2020,regular,13,AP Top 25,,8,252,BYU,FBS Independents,0.0,1109.0
+2020,regular,13,AP Top 25,,22,2,Auburn,SEC,0.0,259.0
+2020,regular,13,AP Top 25,,1,333,Alabama,SEC,62.0,1550.0
+2020,regular,13,AP Top 25,,17,276,Marshall,Conference USA,0.0,542.0
+2020,regular,13,AP Top 25,,5,245,Texas A&M,SEC,0.0,1249.0
+2020,regular,13,AP Top 25,,3,194,Ohio State,Big Ten,0.0,1440.0
+2020,regular,13,AP Top 25,,12,84,Indiana,Big Ten,0.0,899.0
+2020,regular,13,AP Top 25,,18,275,Wisconsin,Big Ten,0.0,540.0
+2020,regular,13,AP Top 25,,11,77,Northwestern,Big Ten,0.0,922.0
+2020,regular,13,AP Top 25,,20,251,Texas,Big 12,0.0,321.0
+2020,regular,13,AP Top 25,,14,201,Oklahoma,Big 12,0.0,693.0
+2020,regular,13,AP Top 25,,2,87,Notre Dame,ACC,0.0,1471.0
+2020,regular,13,AP Top 25,,23,309,Louisiana,Sun Belt,0.0,218.0
+2020,regular,13,AP Top 25,,16,324,Coastal Carolina,Sun Belt,0.0,622.0
+2020,regular,13,AP Top 25,,24,202,Tulsa,American Athletic,0.0,164.0
+2020,regular,13,AP Top 25,,7,2132,Cincinnati,American Athletic,0.0,1201.0
+2020,regular,13,AP Top 25,,4,228,Clemson,ACC,0.0,1358.0
+2020,regular,13,AP Top 25,,10,2390,Miami,ACC,0.0,936.0
+2020,regular,13,AP Top 25,,25,153,North Carolina,ACC,0.0,108.0
+2020,regular,13,Coaches Poll,,10,61,Georgia,SEC,0.0,897.0
+2020,regular,13,Coaches Poll,,5,57,Florida,SEC,0.0,1256.0
+2020,regular,13,Coaches Poll,,22,197,Oklahoma State,Big 12,0.0,299.0
+2020,regular,13,Coaches Poll,,15,66,Iowa State,Big 12,0.0,685.0
+2020,regular,13,Coaches Poll,,11,2483,Oregon,Pac-12,0.0,876.0
+2020,regular,13,Coaches Poll,,18,30,USC,Pac-12,0.0,508.0
+2020,regular,13,Coaches Poll,,8,252,BYU,FBS Independents,0.0,1103.0
+2020,regular,13,Coaches Poll,,19,2,Auburn,SEC,0.0,427.0
+2020,regular,13,Coaches Poll,,1,333,Alabama,SEC,59.0,1547.0
+2020,regular,13,Coaches Poll,,16,276,Marshall,Conference USA,0.0,563.0
+2020,regular,13,Coaches Poll,,6,245,Texas A&M,SEC,0.0,1241.0
+2020,regular,13,Coaches Poll,,3,194,Ohio State,Big Ten,1.0,1425.0
+2020,regular,13,Coaches Poll,,12,84,Indiana,Big Ten,0.0,821.0
+2020,regular,13,Coaches Poll,,20,275,Wisconsin,Big Ten,0.0,409.0
+2020,regular,13,Coaches Poll,,13,77,Northwestern,Big Ten,0.0,813.0
+2020,regular,13,Coaches Poll,,21,251,Texas,Big 12,0.0,306.0
+2020,regular,13,Coaches Poll,,14,201,Oklahoma,Big 12,0.0,756.0
+2020,regular,13,Coaches Poll,,2,87,Notre Dame,ACC,2.0,1469.0
+2020,regular,13,Coaches Poll,,24,309,Louisiana,Sun Belt,0.0,165.0
+2020,regular,13,Coaches Poll,,17,324,Coastal Carolina,Sun Belt,0.0,530.0
+2020,regular,13,Coaches Poll,,25,202,Tulsa,American Athletic,0.0,120.0
+2020,regular,13,Coaches Poll,,7,2132,Cincinnati,American Athletic,0.0,1166.0
+2020,regular,13,Coaches Poll,,4,228,Clemson,ACC,0.0,1353.0
+2020,regular,13,Coaches Poll,,9,2390,Miami,ACC,0.0,1005.0
+2020,regular,13,Coaches Poll,,23,153,North Carolina,ACC,0.0,205.0
+2020,regular,12,AP Top 25,,13,61,Georgia,SEC,0.0,824.0
+2020,regular,12,AP Top 25,,6,57,Florida,SEC,0.0,1222.0
+2020,regular,12,AP Top 25,,14,197,Oklahoma State,Big 12,0.0,750.0
+2020,regular,12,AP Top 25,,17,66,Iowa State,Big 12,0.0,498.0
+2020,regular,12,AP Top 25,,11,2483,Oregon,Pac-12,0.0,949.0
+2020,regular,12,AP Top 25,,20,30,USC,Pac-12,0.0,377.0
+2020,regular,12,AP Top 25,,8,252,BYU,FBS Independents,0.0,1094.0
+2020,regular,12,AP Top 25,,21,2335,Liberty,FBS Independents,0.0,307.0
+2020,regular,12,AP Top 25,,23,2,Auburn,SEC,0.0,187.0
+2020,regular,12,AP Top 25,,1,333,Alabama,SEC,60.0,1548.0
+2020,regular,12,AP Top 25,,15,276,Marshall,Conference USA,0.0,557.0
+2020,regular,12,AP Top 25,,5,245,Texas A&M,SEC,0.0,1240.0
+2020,regular,12,AP Top 25,,3,194,Ohio State,Big Ten,1.0,1445.0
+2020,regular,12,AP Top 25,,9,84,Indiana,Big Ten,0.0,997.0
+2020,regular,12,AP Top 25,,10,275,Wisconsin,Big Ten,0.0,950.0
+2020,regular,12,AP Top 25,,19,77,Northwestern,Big Ten,0.0,378.0
+2020,regular,12,AP Top 25,,22,251,Texas,Big 12,0.0,296.0
+2020,regular,12,AP Top 25,,18,201,Oklahoma,Big 12,0.0,497.0
+2020,regular,12,AP Top 25,,2,87,Notre Dame,ACC,1.0,1467.0
+2020,regular,12,AP Top 25,,24,309,Louisiana,Sun Belt,0.0,177.0
+2020,regular,12,AP Top 25,,15,324,Coastal Carolina,Sun Belt,0.0,557.0
+2020,regular,12,AP Top 25,,25,202,Tulsa,American Athletic,0.0,155.0
+2020,regular,12,AP Top 25,,7,2132,Cincinnati,American Athletic,0.0,1198.0
+2020,regular,12,AP Top 25,,4,228,Clemson,ACC,0.0,1355.0
+2020,regular,12,AP Top 25,,12,2390,Miami,ACC,0.0,940.0
+2020,regular,12,Coaches Poll,,11,61,Georgia,SEC,0.0,879.0
+2020,regular,12,Coaches Poll,,5,57,Florida,SEC,0.0,1232.0
+2020,regular,12,Coaches Poll,,14,197,Oklahoma State,Big 12,0.0,790.0
+2020,regular,12,Coaches Poll,,16,66,Iowa State,Big 12,0.0,543.0
+2020,regular,12,Coaches Poll,,13,2483,Oregon,Pac-12,0.0,849.0
+2020,regular,12,Coaches Poll,,19,30,USC,Pac-12,0.0,384.0
+2020,regular,12,Coaches Poll,,8,252,BYU,FBS Independents,0.0,1100.0
+2020,regular,12,Coaches Poll,,22,2335,Liberty,FBS Independents,0.0,305.0
+2020,regular,12,Coaches Poll,,21,2,Auburn,SEC,0.0,317.0
+2020,regular,12,Coaches Poll,,1,333,Alabama,SEC,57.0,1545.0
+2020,regular,12,Coaches Poll,,15,276,Marshall,Conference USA,0.0,572.0
+2020,regular,12,Coaches Poll,,6,245,Texas A&M,SEC,0.0,1230.0
+2020,regular,12,Coaches Poll,,3,194,Ohio State,Big Ten,2.0,1430.0
+2020,regular,12,Coaches Poll,,10,84,Indiana,Big Ten,0.0,983.0
+2020,regular,12,Coaches Poll,,12,275,Wisconsin,Big Ten,0.0,853.0
+2020,regular,12,Coaches Poll,,20,77,Northwestern,Big Ten,0.0,362.0
+2020,regular,12,Coaches Poll,,23,251,Texas,Big 12,0.0,219.0
+2020,regular,12,Coaches Poll,,17,201,Oklahoma,Big 12,0.0,492.0
+2020,regular,12,Coaches Poll,,2,87,Notre Dame,ACC,3.0,1468.0
+2020,regular,12,Coaches Poll,,25,309,Louisiana,Sun Belt,0.0,137.0
+2020,regular,12,Coaches Poll,,18,324,Coastal Carolina,Sun Belt,0.0,485.0
+2020,regular,12,Coaches Poll,,7,2132,Cincinnati,American Athletic,0.0,1168.0
+2020,regular,12,Coaches Poll,,4,228,Clemson,ACC,0.0,1349.0
+2020,regular,12,Coaches Poll,,9,2390,Miami,ACC,0.0,987.0
+2020,regular,12,Coaches Poll,,24,153,North Carolina,ACC,0.0,153.0
+2020,regular,11,AP Top 25,,12,61,Georgia,SEC,0.0,861.0
+2020,regular,11,AP Top 25,,6,57,Florida,SEC,0.0,1213.0
+2020,regular,11,AP Top 25,,14,197,Oklahoma State,Big 12,0.0,762.0
+2020,regular,11,AP Top 25,,17,66,Iowa State,Big 12,0.0,491.0
+2020,regular,11,AP Top 25,,11,2483,Oregon,Pac-12,0.0,948.0
+2020,regular,11,AP Top 25,,20,30,USC,Pac-12,0.0,395.0
+2020,regular,11,AP Top 25,,8,252,BYU,FBS Independents,0.0,1101.0
+2020,regular,11,AP Top 25,,22,2335,Liberty,FBS Independents,0.0,260.0
+2020,regular,11,AP Top 25,,24,2,Auburn,SEC,0.0,184.0
+2020,regular,11,AP Top 25,,1,333,Alabama,SEC,59.0,1547.0
+2020,regular,11,AP Top 25,,16,276,Marshall,Conference USA,0.0,534.0
+2020,regular,11,AP Top 25,,5,245,Texas A&M,SEC,0.0,1223.0
+2020,regular,11,AP Top 25,,3,194,Ohio State,Big Ten,1.0,1449.0
+2020,regular,11,AP Top 25,,10,84,Indiana,Big Ten,0.0,956.0
+2020,regular,11,AP Top 25,,13,275,Wisconsin,Big Ten,0.0,852.0
+2020,regular,11,AP Top 25,,23,77,Northwestern,Big Ten,0.0,250.0
+2020,regular,11,AP Top 25,,21,251,Texas,Big 12,0.0,265.0
+2020,regular,11,AP Top 25,,18,201,Oklahoma,Big 12,0.0,467.0
+2020,regular,11,AP Top 25,,2,87,Notre Dame,ACC,2.0,1464.0
+2020,regular,11,AP Top 25,,25,309,Louisiana,Sun Belt,0.0,118.0
+2020,regular,11,AP Top 25,,15,324,Coastal Carolina,Sun Belt,0.0,551.0
+2020,regular,11,AP Top 25,,7,2132,Cincinnati,American Athletic,0.0,1208.0
+2020,regular,11,AP Top 25,,19,2567,SMU,American Athletic,0.0,456.0
+2020,regular,11,AP Top 25,,4,228,Clemson,ACC,0.0,1355.0
+2020,regular,11,AP Top 25,,9,2390,Miami,ACC,0.0,958.0
+2020,regular,11,Coaches Poll,,11,61,Georgia,SEC,0.0,840.0
+2020,regular,11,Coaches Poll,,5,57,Florida,SEC,0.0,1230.0
+2020,regular,11,Coaches Poll,,13,197,Oklahoma State,Big 12,0.0,823.0
+2020,regular,11,Coaches Poll,,16,66,Iowa State,Big 12,0.0,530.0
+2020,regular,11,Coaches Poll,,12,2483,Oregon,Pac-12,0.0,828.0
+2020,regular,11,Coaches Poll,,20,30,USC,Pac-12,0.0,334.0
+2020,regular,11,Coaches Poll,,8,252,BYU,FBS Independents,0.0,1112.0
+2020,regular,11,Coaches Poll,,22,2335,Liberty,FBS Independents,0.0,234.0
+2020,regular,11,Coaches Poll,,21,2,Auburn,SEC,0.0,305.0
+2020,regular,11,Coaches Poll,,1,333,Alabama,SEC,55.0,1542.0
+2020,regular,11,Coaches Poll,,15,276,Marshall,Conference USA,0.0,534.0
+2020,regular,11,Coaches Poll,,6,245,Texas A&M,SEC,0.0,1229.0
+2020,regular,11,Coaches Poll,,3,194,Ohio State,Big Ten,3.0,1443.0
+2020,regular,11,Coaches Poll,,10,84,Indiana,Big Ten,0.0,901.0
+2020,regular,11,Coaches Poll,,14,275,Wisconsin,Big Ten,0.0,778.0
+2020,regular,11,Coaches Poll,,23,77,Northwestern,Big Ten,0.0,218.0
+2020,regular,11,Coaches Poll,,25,349,Army,FBS Independents,0.0,181.0
+2020,regular,11,Coaches Poll,,24,251,Texas,Big 12,0.0,187.0
+2020,regular,11,Coaches Poll,,18,201,Oklahoma,Big 12,0.0,476.0
+2020,regular,11,Coaches Poll,,2,87,Notre Dame,ACC,4.0,1461.0
+2020,regular,11,Coaches Poll,,17,324,Coastal Carolina,Sun Belt,0.0,495.0
+2020,regular,11,Coaches Poll,,7,2132,Cincinnati,American Athletic,0.0,1172.0
+2020,regular,11,Coaches Poll,,19,2567,SMU,American Athletic,0.0,448.0
+2020,regular,11,Coaches Poll,,4,228,Clemson,ACC,0.0,1340.0
+2020,regular,11,Coaches Poll,,9,2390,Miami,ACC,0.0,995.0
+2020,regular,10,AP Top 25,,5,61,Georgia,SEC,0.0,1289.0
+2020,regular,10,AP Top 25,,8,57,Florida,SEC,0.0,1066.0
+2020,regular,10,AP Top 25,,14,197,Oklahoma State,Big 12,0.0,760.0
+2020,regular,10,AP Top 25,,17,66,Iowa State,Big 12,0.0,427.0
+2020,regular,10,AP Top 25,,12,2483,Oregon,Pac-12,0.0,831.0
+2020,regular,10,AP Top 25,,20,30,USC,Pac-12,0.0,354.0
+2020,regular,10,AP Top 25,,9,252,BYU,FBS Independents,0.0,1014.0
+2020,regular,10,AP Top 25,,25,2335,Liberty,FBS Independents,0.0,118.0
+2020,regular,10,AP Top 25,,24,2,Auburn,SEC,0.0,144.0
+2020,regular,10,AP Top 25,,2,333,Alabama,SEC,29.0,1513.0
+2020,regular,10,AP Top 25,,16,276,Marshall,Conference USA,0.0,523.0
+2020,regular,10,AP Top 25,,7,245,Texas A&M,SEC,0.0,1156.0
+2020,regular,10,AP Top 25,,3,194,Ohio State,Big Ten,0.0,1430.0
+2020,regular,10,AP Top 25,,23,130,Michigan,Big Ten,0.0,151.0
+2020,regular,10,AP Top 25,,13,84,Indiana,Big Ten,0.0,765.0
+2020,regular,10,AP Top 25,,10,275,Wisconsin,Big Ten,0.0,985.0
+2020,regular,10,AP Top 25,,22,251,Texas,Big 12,0.0,190.0
+2020,regular,10,AP Top 25,,19,201,Oklahoma,Big 12,0.0,405.0
+2020,regular,10,AP Top 25,,4,87,Notre Dame,ACC,0.0,1351.0
+2020,regular,10,AP Top 25,,15,324,Coastal Carolina,Sun Belt,0.0,527.0
+2020,regular,10,AP Top 25,,6,2132,Cincinnati,American Athletic,0.0,1199.0
+2020,regular,10,AP Top 25,,18,2567,SMU,American Athletic,0.0,420.0
+2020,regular,10,AP Top 25,,1,228,Clemson,ACC,33.0,1515.0
+2020,regular,10,AP Top 25,,11,2390,Miami,ACC,0.0,946.0
+2020,regular,10,AP Top 25,,21,68,Boise State,Mountain West,0.0,336.0
+2020,regular,10,Coaches Poll,,5,61,Georgia,SEC,0.0,1304.0
+2020,regular,10,Coaches Poll,,8,57,Florida,SEC,0.0,1101.0
+2020,regular,10,Coaches Poll,,12,197,Oklahoma State,Big 12,0.0,783.0
+2020,regular,10,Coaches Poll,,17,66,Iowa State,Big 12,0.0,433.0
+2020,regular,10,Coaches Poll,,14,2483,Oregon,Pac-12,0.0,725.0
+2020,regular,10,Coaches Poll,,20,30,USC,Pac-12,0.0,365.0
+2020,regular,10,Coaches Poll,,9,252,BYU,FBS Independents,0.0,1025.0
+2020,regular,10,Coaches Poll,,21,2,Auburn,SEC,0.0,246.0
+2020,regular,10,Coaches Poll,,2,333,Alabama,SEC,17.0,1503.0
+2020,regular,10,Coaches Poll,,15,276,Marshall,Conference USA,0.0,473.0
+2020,regular,10,Coaches Poll,,7,245,Texas A&M,SEC,0.0,1154.0
+2020,regular,10,Coaches Poll,,3,194,Ohio State,Big Ten,2.0,1407.0
+2020,regular,10,Coaches Poll,,25,130,Michigan,Big Ten,0.0,141.0
+2020,regular,10,Coaches Poll,,13,84,Indiana,Big Ten,0.0,730.0
+2020,regular,10,Coaches Poll,,11,275,Wisconsin,Big Ten,0.0,908.0
+2020,regular,10,Coaches Poll,,22,349,Army,FBS Independents,0.0,208.0
+2020,regular,10,Coaches Poll,,19,201,Oklahoma,Big 12,0.0,413.0
+2020,regular,10,Coaches Poll,,4,87,Notre Dame,ACC,0.0,1358.0
+2020,regular,10,Coaches Poll,,16,324,Coastal Carolina,Sun Belt,0.0,464.0
+2020,regular,10,Coaches Poll,,6,2132,Cincinnati,American Athletic,0.0,1157.0
+2020,regular,10,Coaches Poll,,18,2567,SMU,American Athletic,0.0,421.0
+2020,regular,10,Coaches Poll,,1,228,Clemson,ACC,43.0,1527.0
+2020,regular,10,Coaches Poll,,10,2390,Miami,ACC,0.0,964.0
+2020,regular,10,Coaches Poll,,24,153,North Carolina,ACC,0.0,192.0
+2020,regular,10,Coaches Poll,,23,68,Boise State,Mountain West,0.0,204.0
+2020,regular,9,AP Top 25,,5,61,Georgia,SEC,0.0,1292.0
+2020,regular,9,AP Top 25,,10,57,Florida,SEC,0.0,933.0
+2020,regular,9,AP Top 25,,6,197,Oklahoma State,Big 12,0.0,1201.0
+2020,regular,9,AP Top 25,,16,2306,Kansas State,Big 12,0.0,562.0
+2020,regular,9,AP Top 25,,23,66,Iowa State,Big 12,0.0,205.0
+2020,regular,9,AP Top 25,,14,2483,Oregon,Pac-12,0.0,784.0
+2020,regular,9,AP Top 25,,21,30,USC,Pac-12,0.0,243.0
+2020,regular,9,AP Top 25,,11,252,BYU,FBS Independents,0.0,906.0
+2020,regular,9,AP Top 25,,2,333,Alabama,SEC,10.0,1494.0
+2020,regular,9,AP Top 25,,19,276,Marshall,Conference USA,0.0,379.0
+2020,regular,9,AP Top 25,,8,245,Texas A&M,SEC,0.0,1094.0
+2020,regular,9,AP Top 25,,3,194,Ohio State,Big Ten,0.0,1402.0
+2020,regular,9,AP Top 25,,13,130,Michigan,Big Ten,0.0,839.0
+2020,regular,9,AP Top 25,,18,213,Penn State,Big Ten,0.0,443.0
+2020,regular,9,AP Top 25,,17,84,Indiana,Big Ten,0.0,466.0
+2020,regular,9,AP Top 25,,9,275,Wisconsin,Big Ten,0.0,950.0
+2020,regular,9,AP Top 25,,24,201,Oklahoma,Big 12,0.0,155.0
+2020,regular,9,AP Top 25,,4,87,Notre Dame,ACC,0.0,1353.0
+2020,regular,9,AP Top 25,,20,324,Coastal Carolina,Sun Belt,0.0,282.0
+2020,regular,9,AP Top 25,,7,2132,Cincinnati,American Athletic,0.0,1100.0
+2020,regular,9,AP Top 25,,22,2567,SMU,American Athletic,0.0,208.0
+2020,regular,9,AP Top 25,,1,228,Clemson,ACC,52.0,1539.0
+2020,regular,9,AP Top 25,,12,2390,Miami,ACC,0.0,888.0
+2020,regular,9,AP Top 25,,15,153,North Carolina,ACC,0.0,758.0
+2020,regular,9,AP Top 25,,25,68,Boise State,Mountain West,0.0,113.0
+2020,regular,9,Coaches Poll,,5,61,Georgia,SEC,0.0,1293.0
+2020,regular,9,Coaches Poll,,9,57,Florida,SEC,0.0,1010.0
+2020,regular,9,Coaches Poll,,6,197,Oklahoma State,Big 12,0.0,1209.0
+2020,regular,9,Coaches Poll,,16,2306,Kansas State,Big 12,0.0,592.0
+2020,regular,9,Coaches Poll,,22,66,Iowa State,Big 12,0.0,215.0
+2020,regular,9,Coaches Poll,,15,2483,Oregon,Pac-12,0.0,674.0
+2020,regular,9,Coaches Poll,,20,30,USC,Pac-12,0.0,271.0
+2020,regular,9,Coaches Poll,,10,252,BYU,FBS Independents,0.0,941.0
+2020,regular,9,Coaches Poll,,2,333,Alabama,SEC,8.0,1493.0
+2020,regular,9,Coaches Poll,,18,276,Marshall,Conference USA,0.0,309.0
+2020,regular,9,Coaches Poll,,8,245,Texas A&M,SEC,0.0,1055.0
+2020,regular,9,Coaches Poll,,3,194,Ohio State,Big Ten,2.0,1374.0
+2020,regular,9,Coaches Poll,,14,130,Michigan,Big Ten,0.0,789.0
+2020,regular,9,Coaches Poll,,17,213,Penn State,Big Ten,0.0,413.0
+2020,regular,9,Coaches Poll,,19,84,Indiana,Big Ten,0.0,302.0
+2020,regular,9,Coaches Poll,,11,275,Wisconsin,Big Ten,0.0,928.0
+2020,regular,9,Coaches Poll,,25,349,Army,FBS Independents,0.0,130.0
+2020,regular,9,Coaches Poll,,24,201,Oklahoma,Big 12,0.0,138.0
+2020,regular,9,Coaches Poll,,4,87,Notre Dame,ACC,0.0,1368.0
+2020,regular,9,Coaches Poll,,21,324,Coastal Carolina,Sun Belt,0.0,268.0
+2020,regular,9,Coaches Poll,,7,2132,Cincinnati,American Athletic,0.0,1058.0
+2020,regular,9,Coaches Poll,,23,2567,SMU,American Athletic,0.0,192.0
+2020,regular,9,Coaches Poll,,1,228,Clemson,ACC,52.0,1540.0
+2020,regular,9,Coaches Poll,,12,2390,Miami,ACC,0.0,911.0
+2020,regular,9,Coaches Poll,,13,153,North Carolina,ACC,0.0,796.0
+2020,regular,8,AP Top 25,,4,61,Georgia,SEC,0.0,1300.0
+2020,regular,8,AP Top 25,,10,57,Florida,SEC,0.0,942.0
+2020,regular,8,AP Top 25,,6,197,Oklahoma State,Big 12,0.0,1137.0
+2020,regular,8,AP Top 25,,20,2306,Kansas State,Big 12,0.0,399.0
+2020,regular,8,AP Top 25,,17,66,Iowa State,Big 12,0.0,511.0
+2020,regular,8,AP Top 25,,13,2483,Oregon,Pac-12,0.0,841.0
+2020,regular,8,AP Top 25,,24,30,USC,Pac-12,0.0,192.0
+2020,regular,8,AP Top 25,,12,252,BYU,FBS Independents,0.0,875.0
+2020,regular,8,AP Top 25,,2,333,Alabama,SEC,8.0,1494.0
+2020,regular,8,AP Top 25,,22,276,Marshall,Conference USA,0.0,227.0
+2020,regular,8,AP Top 25,,7,245,Texas A&M,SEC,0.0,1054.0
+2020,regular,8,AP Top 25,,5,194,Ohio State,Big Ten,0.0,1223.0
+2020,regular,8,AP Top 25,,18,130,Michigan,Big Ten,0.0,489.0
+2020,regular,8,AP Top 25,,8,213,Penn State,Big Ten,0.0,1033.0
+2020,regular,8,AP Top 25,,14,275,Wisconsin,Big Ten,0.0,677.0
+2020,regular,8,AP Top 25,,21,135,Minnesota,Big Ten,0.0,234.0
+2020,regular,8,AP Top 25,,3,87,Notre Dame,ACC,0.0,1337.0
+2020,regular,8,AP Top 25,,25,324,Coastal Carolina,Sun Belt,0.0,185.0
+2020,regular,8,AP Top 25,,9,2132,Cincinnati,American Athletic,0.0,1028.0
+2020,regular,8,AP Top 25,,16,2567,SMU,American Athletic,0.0,638.0
+2020,regular,8,AP Top 25,,1,228,Clemson,ACC,54.0,1542.0
+2020,regular,8,AP Top 25,,23,152,NC State,ACC,0.0,199.0
+2020,regular,8,AP Top 25,,19,259,Virginia Tech,ACC,0.0,411.0
+2020,regular,8,AP Top 25,,11,2390,Miami,ACC,0.0,887.0
+2020,regular,8,AP Top 25,,14,153,North Carolina,ACC,0.0,677.0
+2020,regular,8,Coaches Poll,,4,61,Georgia,SEC,0.0,1295.0
+2020,regular,8,Coaches Poll,,8,57,Florida,SEC,0.0,1002.0
+2020,regular,8,Coaches Poll,,6,197,Oklahoma State,Big 12,0.0,1149.0
+2020,regular,8,Coaches Poll,,19,2306,Kansas State,Big 12,0.0,395.0
+2020,regular,8,Coaches Poll,,18,66,Iowa State,Big 12,0.0,485.0
+2020,regular,8,Coaches Poll,,15,2483,Oregon,Pac-12,0.0,683.0
+2020,regular,8,Coaches Poll,,23,30,USC,Pac-12,0.0,186.0
+2020,regular,8,Coaches Poll,,11,252,BYU,FBS Independents,0.0,890.0
+2020,regular,8,Coaches Poll,,2,333,Alabama,SEC,8.0,1494.0
+2020,regular,8,Coaches Poll,,25,276,Marshall,Conference USA,0.0,139.0
+2020,regular,8,Coaches Poll,,9,245,Texas A&M,SEC,0.0,1001.0
+2020,regular,8,Coaches Poll,,5,194,Ohio State,Big Ten,2.0,1254.0
+2020,regular,8,Coaches Poll,,17,130,Michigan,Big Ten,0.0,507.0
+2020,regular,8,Coaches Poll,,7,213,Penn State,Big Ten,0.0,1059.0
+2020,regular,8,Coaches Poll,,14,275,Wisconsin,Big Ten,0.0,698.0
+2020,regular,8,Coaches Poll,,21,135,Minnesota,Big Ten,0.0,209.0
+2020,regular,8,Coaches Poll,,3,87,Notre Dame,ACC,0.0,1351.0
+2020,regular,8,Coaches Poll,,24,324,Coastal Carolina,Sun Belt,0.0,150.0
+2020,regular,8,Coaches Poll,,10,2132,Cincinnati,American Athletic,0.0,989.0
+2020,regular,8,Coaches Poll,,16,2567,SMU,American Athletic,0.0,618.0
+2020,regular,8,Coaches Poll,,1,228,Clemson,ACC,52.0,1540.0
+2020,regular,8,Coaches Poll,,22,152,NC State,ACC,0.0,200.0
+2020,regular,8,Coaches Poll,,20,259,Virginia Tech,ACC,0.0,373.0
+2020,regular,8,Coaches Poll,,11,2390,Miami,ACC,0.0,890.0
+2020,regular,8,Coaches Poll,,13,153,North Carolina,ACC,0.0,725.0
+2020,regular,7,AP Top 25,,3,61,Georgia,SEC,1.0,1430.0
+2020,regular,7,AP Top 25,,10,57,Florida,SEC,0.0,904.0
+2020,regular,7,AP Top 25,,18,2633,Tennessee,SEC,0.0,463.0
+2020,regular,7,AP Top 25,,7,197,Oklahoma State,Big 12,0.0,1069.0
+2020,regular,7,AP Top 25,,22,2306,Kansas State,Big 12,0.0,302.0
+2020,regular,7,AP Top 25,,20,66,Iowa State,Big 12,0.0,405.0
+2020,regular,7,AP Top 25,,12,2483,Oregon,Pac-12,0.0,817.0
+2020,regular,7,AP Top 25,,25,30,USC,Pac-12,0.0,124.0
+2020,regular,7,AP Top 25,,15,252,BYU,FBS Independents,0.0,693.0
+2020,regular,7,AP Top 25,,14,2,Auburn,SEC,0.0,703.0
+2020,regular,7,AP Top 25,,2,333,Alabama,SEC,2.0,1463.0
+2020,regular,7,AP Top 25,,11,245,Texas A&M,SEC,0.0,883.0
+2020,regular,7,AP Top 25,,6,194,Ohio State,Big Ten,0.0,1152.0
+2020,regular,7,AP Top 25,,19,130,Michigan,Big Ten,0.0,417.0
+2020,regular,7,AP Top 25,,9,213,Penn State,Big Ten,0.0,970.0
+2020,regular,7,AP Top 25,,16,275,Wisconsin,Big Ten,0.0,633.0
+2020,regular,7,AP Top 25,,24,135,Minnesota,Big Ten,0.0,177.0
+2020,regular,7,AP Top 25,,4,87,Notre Dame,ACC,0.0,1317.0
+2020,regular,7,AP Top 25,,21,309,Louisiana,Sun Belt,0.0,342.0
+2020,regular,7,AP Top 25,,8,2132,Cincinnati,American Athletic,0.0,971.0
+2020,regular,7,AP Top 25,,17,2567,SMU,American Athletic,0.0,522.0
+2020,regular,7,AP Top 25,,1,228,Clemson,ACC,59.0,1546.0
+2020,regular,7,AP Top 25,,23,259,Virginia Tech,ACC,0.0,199.0
+2020,regular,7,AP Top 25,,13,2390,Miami,ACC,0.0,790.0
+2020,regular,7,AP Top 25,,5,153,North Carolina,ACC,0.0,1190.0
+2020,regular,7,Coaches Poll,,3,61,Georgia,SEC,0.0,1424.0
+2020,regular,7,Coaches Poll,,9,57,Florida,SEC,0.0,928.0
+2020,regular,7,Coaches Poll,,17,2633,Tennessee,SEC,0.0,505.0
+2020,regular,7,Coaches Poll,,7,197,Oklahoma State,Big 12,0.0,1056.0
+2020,regular,7,Coaches Poll,,22,2306,Kansas State,Big 12,0.0,276.0
+2020,regular,7,Coaches Poll,,20,66,Iowa State,Big 12,0.0,372.0
+2020,regular,7,Coaches Poll,,16,2483,Oregon,Pac-12,0.0,646.0
+2020,regular,7,Coaches Poll,,24,30,USC,Pac-12,0.0,147.0
+2020,regular,7,Coaches Poll,,13,252,BYU,FBS Independents,0.0,759.0
+2020,regular,7,Coaches Poll,,14,2,Auburn,SEC,0.0,735.0
+2020,regular,7,Coaches Poll,,2,333,Alabama,SEC,5.0,1478.0
+2020,regular,7,Coaches Poll,,11,245,Texas A&M,SEC,0.0,801.0
+2020,regular,7,Coaches Poll,,5,194,Ohio State,Big Ten,2.0,1194.0
+2020,regular,7,Coaches Poll,,19,130,Michigan,Big Ten,0.0,454.0
+2020,regular,7,Coaches Poll,,8,213,Penn State,Big Ten,0.0,1005.0
+2020,regular,7,Coaches Poll,,15,275,Wisconsin,Big Ten,0.0,687.0
+2020,regular,7,Coaches Poll,,25,135,Minnesota,Big Ten,0.0,146.0
+2020,regular,7,Coaches Poll,,4,87,Notre Dame,ACC,0.0,1332.0
+2020,regular,7,Coaches Poll,,21,309,Louisiana,Sun Belt,0.0,280.0
+2020,regular,7,Coaches Poll,,10,2132,Cincinnati,American Athletic,0.0,906.0
+2020,regular,7,Coaches Poll,,18,2567,SMU,American Athletic,0.0,464.0
+2020,regular,7,Coaches Poll,,1,228,Clemson,ACC,55.0,1543.0
+2020,regular,7,Coaches Poll,,23,259,Virginia Tech,ACC,0.0,156.0
+2020,regular,7,Coaches Poll,,12,2390,Miami,ACC,0.0,795.0
+2020,regular,7,Coaches Poll,,6,153,North Carolina,ACC,0.0,1175.0
+2020,regular,6,Coaches Poll,,3,61,Georgia,SEC,0.0,1372.0
+2020,regular,6,Coaches Poll,,3,57,Florida,SEC,0.0,1372.0
+2020,regular,6,Coaches Poll,,12,2633,Tennessee,SEC,0.0,744.0
+2020,regular,6,Coaches Poll,,10,197,Oklahoma State,Big 12,0.0,818.0
+2020,regular,6,Coaches Poll,,24,66,Iowa State,Big 12,0.0,137.0
+2020,regular,6,Coaches Poll,,17,2483,Oregon,Pac-12,0.0,494.0
+2020,regular,6,Coaches Poll,,15,252,BYU,FBS Independents,0.0,646.0
+2020,regular,6,Coaches Poll,,13,2,Auburn,SEC,0.0,701.0
+2020,regular,6,Coaches Poll,,16,99,LSU,SEC,0.0,616.0
+2020,regular,6,Coaches Poll,,2,333,Alabama,SEC,14.0,1496.0
+2020,regular,6,Coaches Poll,,20,245,Texas A&M,SEC,0.0,339.0
+2020,regular,6,Coaches Poll,,6,194,Ohio State,Big Ten,2.0,1192.0
+2020,regular,6,Coaches Poll,,19,130,Michigan,Big Ten,0.0,409.0
+2020,regular,6,Coaches Poll,,8,213,Penn State,Big Ten,0.0,983.0
+2020,regular,6,Coaches Poll,,14,275,Wisconsin,Big Ten,0.0,668.0
+2020,regular,6,Coaches Poll,,22,251,Texas,Big 12,0.0,295.0
+2020,regular,6,Coaches Poll,,5,87,Notre Dame,ACC,0.0,1256.0
+2020,regular,6,Coaches Poll,,23,309,Louisiana,Sun Belt,0.0,207.0
+2020,regular,6,Coaches Poll,,25,2116,UCF,American Athletic,0.0,127.0
+2020,regular,6,Coaches Poll,,11,2132,Cincinnati,American Athletic,0.0,807.0
+2020,regular,6,Coaches Poll,,21,2567,SMU,American Athletic,0.0,304.0
+2020,regular,6,Coaches Poll,,1,228,Clemson,ACC,46.0,1533.0
+2020,regular,6,Coaches Poll,,18,259,Virginia Tech,ACC,0.0,423.0
+2020,regular,6,Coaches Poll,,7,2390,Miami,ACC,0.0,1149.0
+2020,regular,6,Coaches Poll,,9,153,North Carolina,ACC,0.0,982.0
+2020,regular,6,AP Top 25,,3,61,Georgia,SEC,0.0,1380.0
+2020,regular,6,AP Top 25,,4,57,Florida,SEC,0.0,1340.0
+2020,regular,6,AP Top 25,,14,2633,Tennessee,SEC,0.0,717.0
+2020,regular,6,AP Top 25,,10,197,Oklahoma State,Big 12,0.0,919.0
+2020,regular,6,AP Top 25,,24,66,Iowa State,Big 12,0.0,215.0
+2020,regular,6,AP Top 25,,12,2483,Oregon,Pac-12,0.0,786.0
+2020,regular,6,AP Top 25,,15,252,BYU,FBS Independents,0.0,661.0
+2020,regular,6,AP Top 25,,13,2,Auburn,SEC,0.0,731.0
+2020,regular,6,AP Top 25,,17,99,LSU,SEC,0.0,478.0
+2020,regular,6,AP Top 25,,2,333,Alabama,SEC,8.0,1488.0
+2020,regular,6,AP Top 25,,21,245,Texas A&M,SEC,0.0,330.0
+2020,regular,6,AP Top 25,,6,194,Ohio State,Big Ten,2.0,1165.0
+2020,regular,6,AP Top 25,,20,130,Michigan,Big Ten,0.0,350.0
+2020,regular,6,AP Top 25,,9,213,Penn State,Big Ten,0.0,935.0
+2020,regular,6,AP Top 25,,16,275,Wisconsin,Big Ten,0.0,619.0
+2020,regular,6,AP Top 25,,25,135,Minnesota,Big Ten,0.0,145.0
+2020,regular,6,AP Top 25,,22,251,Texas,Big 12,0.0,228.0
+2020,regular,6,AP Top 25,,5,87,Notre Dame,ACC,0.0,1239.0
+2020,regular,6,AP Top 25,,23,309,Louisiana,Sun Belt,0.0,216.0
+2020,regular,6,AP Top 25,,11,2132,Cincinnati,American Athletic,0.0,895.0
+2020,regular,6,AP Top 25,,18,2567,SMU,American Athletic,0.0,393.0
+2020,regular,6,AP Top 25,,1,228,Clemson,ACC,52.0,1536.0
+2020,regular,6,AP Top 25,,19,259,Virginia Tech,ACC,0.0,391.0
+2020,regular,6,AP Top 25,,7,2390,Miami,ACC,0.0,1148.0
+2020,regular,6,AP Top 25,,8,153,North Carolina,ACC,0.0,944.0
+2020,regular,5,AP Top 25,,4,61,Georgia,SEC,0.0,1310.0
+2020,regular,5,AP Top 25,,3,57,Florida,SEC,0.0,1324.0
+2020,regular,5,AP Top 25,,21,2633,Tennessee,SEC,0.0,377.0
+2020,regular,5,AP Top 25,,17,197,Oklahoma State,Big 12,0.0,555.0
+2020,regular,5,AP Top 25,,14,2483,Oregon,Pac-12,0.0,651.0
+2020,regular,5,AP Top 25,,22,252,BYU,FBS Independents,0.0,295.0
+2020,regular,5,AP Top 25,,7,2,Auburn,SEC,0.0,1133.0
+2020,regular,5,AP Top 25,,20,99,LSU,SEC,0.0,401.0
+2020,regular,5,AP Top 25,,2,333,Alabama,SEC,3.0,1473.0
+2020,regular,5,AP Top 25,,16,344,Mississippi State,SEC,0.0,590.0
+2020,regular,5,AP Top 25,,13,245,Texas A&M,SEC,0.0,705.0
+2020,regular,5,AP Top 25,,6,194,Ohio State,Big Ten,4.0,1169.0
+2020,regular,5,AP Top 25,,23,130,Michigan,Big Ten,0.0,277.0
+2020,regular,5,AP Top 25,,10,213,Penn State,Big Ten,0.0,840.0
+2020,regular,5,AP Top 25,,19,275,Wisconsin,Big Ten,0.0,510.0
+2020,regular,5,AP Top 25,,9,251,Texas,Big 12,0.0,862.0
+2020,regular,5,AP Top 25,,18,201,Oklahoma,Big 12,0.0,535.0
+2020,regular,5,AP Top 25,,5,87,Notre Dame,ACC,0.0,1231.0
+2020,regular,5,AP Top 25,,25,235,Memphis,American Athletic,0.0,196.0
+2020,regular,5,AP Top 25,,11,2116,UCF,American Athletic,0.0,743.0
+2020,regular,5,AP Top 25,,15,2132,Cincinnati,American Athletic,0.0,646.0
+2020,regular,5,AP Top 25,,1,228,Clemson,ACC,55.0,1542.0
+2020,regular,5,AP Top 25,,8,2390,Miami,ACC,0.0,1045.0
+2020,regular,5,AP Top 25,,12,153,North Carolina,ACC,0.0,734.0
+2020,regular,5,AP Top 25,,24,221,Pittsburgh,ACC,0.0,248.0
+2020,regular,5,Coaches Poll,,4,61,Georgia,SEC,0.0,1006.0
+2020,regular,5,Coaches Poll,,3,57,Florida,SEC,0.0,1038.0
+2020,regular,5,Coaches Poll,,20,2633,Tennessee,SEC,0.0,321.0
+2020,regular,5,Coaches Poll,,19,197,Oklahoma State,Big 12,0.0,374.0
+2020,regular,5,Coaches Poll,,22,252,BYU,FBS Independents,0.0,260.0
+2020,regular,5,Coaches Poll,,7,2,Auburn,SEC,0.0,889.0
+2020,regular,5,Coaches Poll,,17,99,LSU,SEC,0.0,445.0
+2020,regular,5,Coaches Poll,,2,333,Alabama,SEC,4.0,1144.0
+2020,regular,5,Coaches Poll,,14,344,Mississippi State,SEC,0.0,492.0
+2020,regular,5,Coaches Poll,,13,245,Texas A&M,SEC,0.0,561.0
+2020,regular,5,Coaches Poll,,6,194,Ohio State,Big Ten,2.0,890.0
+2020,regular,5,Coaches Poll,,21,130,Michigan,Big Ten,0.0,271.0
+2020,regular,5,Coaches Poll,,10,213,Penn State,Big Ten,0.0,589.0
+2020,regular,5,Coaches Poll,,18,275,Wisconsin,Big Ten,0.0,438.0
+2020,regular,5,Coaches Poll,,9,251,Texas,Big 12,0.0,745.0
+2020,regular,5,Coaches Poll,,16,201,Oklahoma,Big 12,0.0,473.0
+2020,regular,5,Coaches Poll,,5,87,Notre Dame,ACC,0.0,971.0
+2020,regular,5,Coaches Poll,,24,235,Memphis,American Athletic,0.0,210.0
+2020,regular,5,Coaches Poll,,12,2116,UCF,American Athletic,0.0,577.0
+2020,regular,5,Coaches Poll,,15,2132,Cincinnati,American Athletic,0.0,480.0
+2020,regular,5,Coaches Poll,,1,228,Clemson,ACC,42.0,1194.0
+2020,regular,5,Coaches Poll,,23,259,Virginia Tech,ACC,0.0,215.0
+2020,regular,5,Coaches Poll,,8,2390,Miami,ACC,0.0,795.0
+2020,regular,5,Coaches Poll,,11,153,North Carolina,ACC,0.0,578.0
+2020,regular,5,Coaches Poll,,25,221,Pittsburgh,ACC,0.0,179.0
+2020,regular,4,AP Top 25,,4,61,Georgia,SEC,0.0,1320.0
+2020,regular,4,AP Top 25,,5,57,Florida,SEC,0.0,1239.0
+2020,regular,4,AP Top 25,,16,2633,Tennessee,SEC,0.0,529.0
+2020,regular,4,AP Top 25,,23,96,Kentucky,SEC,0.0,230.0
+2020,regular,4,AP Top 25,,15,197,Oklahoma State,Big 12,0.0,693.0
+2020,regular,4,AP Top 25,,18,252,BYU,FBS Independents,0.0,405.0
+2020,regular,4,AP Top 25,,8,2,Auburn,SEC,0.0,1037.0
+2020,regular,4,AP Top 25,,6,99,LSU,SEC,1.0,1221.0
+2020,regular,4,AP Top 25,,2,333,Alabama,SEC,1.0,1458.0
+2020,regular,4,AP Top 25,,25,276,Marshall,Conference USA,0.0,108.0
+2020,regular,4,AP Top 25,,10,245,Texas A&M,SEC,0.0,972.0
+2020,regular,4,AP Top 25,,22,349,Army,FBS Independents,0.0,296.0
+2020,regular,4,AP Top 25,,8,251,Texas,Big 12,0.0,1037.0
+2020,regular,4,AP Top 25,,3,201,Oklahoma,Big 12,0.0,1368.0
+2020,regular,4,AP Top 25,,7,87,Notre Dame,ACC,0.0,1200.0
+2020,regular,4,AP Top 25,,19,309,Louisiana,Sun Belt,0.0,374.0
+2020,regular,4,AP Top 25,,17,235,Memphis,American Athletic,0.0,510.0
+2020,regular,4,AP Top 25,,13,2116,UCF,American Athletic,0.0,771.0
+2020,regular,4,AP Top 25,,14,2132,Cincinnati,American Athletic,0.0,720.0
+2020,regular,4,AP Top 25,,1,228,Clemson,ACC,59.0,1523.0
+2020,regular,4,AP Top 25,,20,259,Virginia Tech,ACC,0.0,350.0
+2020,regular,4,AP Top 25,,12,2390,Miami,ACC,0.0,816.0
+2020,regular,4,AP Top 25,,11,153,North Carolina,ACC,0.0,883.0
+2020,regular,4,AP Top 25,,21,221,Pittsburgh,ACC,0.0,315.0
+2020,regular,4,AP Top 25,,24,97,Louisville,ACC,0.0,115.0
+2020,regular,4,Coaches Poll,,3,61,Georgia,SEC,0.0,1019.0
+2020,regular,4,Coaches Poll,,6,57,Florida,SEC,0.0,899.0
+2020,regular,4,Coaches Poll,,21,2633,Tennessee,SEC,0.0,266.0
+2020,regular,4,Coaches Poll,,18,197,Oklahoma State,Big 12,0.0,315.0
+2020,regular,4,Coaches Poll,,23,252,BYU,FBS Independents,0.0,177.0
+2020,regular,4,Coaches Poll,,8,2,Auburn,SEC,0.0,766.0
+2020,regular,4,Coaches Poll,,5,99,LSU,SEC,1.0,962.0
+2020,regular,4,Coaches Poll,,2,333,Alabama,SEC,1.0,1119.0
+2020,regular,4,Coaches Poll,,11,245,Texas A&M,SEC,0.0,651.0
+2020,regular,4,Coaches Poll,,10,194,Ohio State,Big Ten,2.0,741.0
+2020,regular,4,Coaches Poll,,19,130,Michigan,Big Ten,0.0,287.0
+2020,regular,4,Coaches Poll,,13,213,Penn State,Big Ten,0.0,536.0
+2020,regular,4,Coaches Poll,,17,275,Wisconsin,Big Ten,0.0,411.0
+2020,regular,4,Coaches Poll,,22,135,Minnesota,Big Ten,0.0,178.0
+2020,regular,4,Coaches Poll,,9,251,Texas,Big 12,0.0,764.0
+2020,regular,4,Coaches Poll,,3,201,Oklahoma,Big 12,0.0,1019.0
+2020,regular,4,Coaches Poll,,7,87,Notre Dame,ACC,0.0,896.0
+2020,regular,4,Coaches Poll,,25,309,Louisiana,Sun Belt,0.0,158.0
+2020,regular,4,Coaches Poll,,20,235,Memphis,American Athletic,0.0,269.0
+2020,regular,4,Coaches Poll,,15,2116,UCF,American Athletic,0.0,497.0
+2020,regular,4,Coaches Poll,,16,2132,Cincinnati,American Athletic,0.0,416.0
+2020,regular,4,Coaches Poll,,1,228,Clemson,ACC,44.0,1196.0
+2020,regular,4,Coaches Poll,,24,259,Virginia Tech,ACC,0.0,167.0
+2020,regular,4,Coaches Poll,,14,2390,Miami,ACC,0.0,500.0
+2020,regular,4,Coaches Poll,,12,153,North Carolina,ACC,0.0,563.0
+2020,regular,3,AP Top 25,,4,61,Georgia,SEC,0.0,1324.0
+2020,regular,3,AP Top 25,,5,57,Florida,SEC,0.0,1237.0
+2020,regular,3,AP Top 25,,15,2633,Tennessee,SEC,0.0,528.0
+2020,regular,3,AP Top 25,,23,96,Kentucky,SEC,0.0,238.0
+2020,regular,3,AP Top 25,,11,197,Oklahoma State,Big 12,0.0,927.0
+2020,regular,3,AP Top 25,,21,252,BYU,FBS Independents,0.0,357.0
+2020,regular,3,AP Top 25,,8,2,Auburn,SEC,0.0,1055.0
+2020,regular,3,AP Top 25,,6,99,LSU,SEC,1.0,1236.0
+2020,regular,3,AP Top 25,,2,333,Alabama,SEC,0.0,1456.0
+2020,regular,3,AP Top 25,,10,245,Texas A&M,SEC,0.0,983.0
+2020,regular,3,AP Top 25,,22,349,Army,FBS Independents,0.0,243.0
+2020,regular,3,AP Top 25,,9,251,Texas,Big 12,0.0,1033.0
+2020,regular,3,AP Top 25,,3,201,Oklahoma,Big 12,0.0,1361.0
+2020,regular,3,AP Top 25,,7,87,Notre Dame,ACC,0.0,1155.0
+2020,regular,3,AP Top 25,,19,309,Louisiana,Sun Belt,0.0,377.0
+2020,regular,3,AP Top 25,,24,2026,App State,Sun Belt,0.0,237.0
+2020,regular,3,AP Top 25,,16,235,Memphis,American Athletic,0.0,495.0
+2020,regular,3,AP Top 25,,14,2116,UCF,American Athletic,0.0,632.0
+2020,regular,3,AP Top 25,,13,2132,Cincinnati,American Athletic,0.0,647.0
+2020,regular,3,AP Top 25,,1,228,Clemson,ACC,60.0,1524.0
+2020,regular,3,AP Top 25,,20,259,Virginia Tech,ACC,0.0,368.0
+2020,regular,3,AP Top 25,,17,2390,Miami,ACC,0.0,463.0
+2020,regular,3,AP Top 25,,12,153,North Carolina,ACC,0.0,892.0
+2020,regular,3,AP Top 25,,25,221,Pittsburgh,ACC,0.0,157.0
+2020,regular,3,AP Top 25,,18,97,Louisville,ACC,0.0,387.0
+2020,regular,3,Coaches Poll,,4,61,Georgia,SEC,0.0,904.0
+2020,regular,3,Coaches Poll,,6,57,Florida,SEC,0.0,837.0
+2020,regular,3,Coaches Poll,,17,2633,Tennessee,SEC,0.0,309.0
+2020,regular,3,Coaches Poll,,20,96,Kentucky,SEC,0.0,232.0
+2020,regular,3,Coaches Poll,,12,197,Oklahoma State,Big 12,0.0,547.0
+2020,regular,3,Coaches Poll,,24,239,Baylor,Big 12,0.0,161.0
+2020,regular,3,Coaches Poll,,22,252,BYU,FBS Independents,0.0,201.0
+2020,regular,3,Coaches Poll,,9,2,Auburn,SEC,0.0,694.0
+2020,regular,3,Coaches Poll,,5,99,LSU,SEC,3.0,852.0
+2020,regular,3,Coaches Poll,,2,333,Alabama,SEC,1.0,973.0
+2020,regular,3,Coaches Poll,,10,245,Texas A&M,SEC,0.0,639.0
+2020,regular,3,Coaches Poll,,25,349,Army,FBS Independents,0.0,127.0
+2020,regular,3,Coaches Poll,,8,251,Texas,Big 12,0.0,697.0
+2020,regular,3,Coaches Poll,,3,201,Oklahoma,Big 12,0.0,907.0
+2020,regular,3,Coaches Poll,,7,87,Notre Dame,ACC,0.0,760.0
+2020,regular,3,Coaches Poll,,21,309,Louisiana,Sun Belt,0.0,219.0
+2020,regular,3,Coaches Poll,,23,2026,App State,Sun Belt,0.0,177.0
+2020,regular,3,Coaches Poll,,15,235,Memphis,American Athletic,0.0,314.0
+2020,regular,3,Coaches Poll,,13,2116,UCF,American Athletic,0.0,414.0
+2020,regular,3,Coaches Poll,,14,2132,Cincinnati,American Athletic,0.0,403.0
+2020,regular,3,Coaches Poll,,1,228,Clemson,ACC,37.0,1020.0
+2020,regular,3,Coaches Poll,,19,259,Virginia Tech,ACC,0.0,265.0
+2020,regular,3,Coaches Poll,,18,2390,Miami,ACC,0.0,267.0
+2020,regular,3,Coaches Poll,,11,153,North Carolina,ACC,0.0,575.0
+2020,regular,3,Coaches Poll,,16,97,Louisville,ACC,0.0,313.0
+2020,regular,1,Coaches Poll,,4,61,Georgia,SEC,0.0,1345.0
+2020,regular,1,Coaches Poll,,8,57,Florida,SEC,0.0,1176.0
+2020,regular,1,Coaches Poll,,16,197,Oklahoma State,Big 12,0.0,524.0
+2020,regular,1,Coaches Poll,,25,66,Iowa State,Big 12,0.0,135.0
+2020,regular,1,Coaches Poll,,9,2483,Oregon,Pac-12,0.0,1164.0
+2020,regular,1,Coaches Poll,,17,30,USC,Pac-12,0.0,521.0
+2020,regular,1,Coaches Poll,,11,2,Auburn,SEC,0.0,898.0
+2020,regular,1,Coaches Poll,,5,99,LSU,SEC,0.0,1330.0
+2020,regular,1,Coaches Poll,,20,254,Utah,Pac-12,0.0,241.0
+2020,regular,1,Coaches Poll,,3,333,Alabama,SEC,4.0,1495.0
+2020,regular,1,Coaches Poll,,13,245,Texas A&M,SEC,0.0,807.0
+2020,regular,1,Coaches Poll,,2,194,Ohio State,Big Ten,17.0,1555.0
+2020,regular,1,Coaches Poll,,15,130,Michigan,Big Ten,0.0,687.0
+2020,regular,1,Coaches Poll,,7,213,Penn State,Big Ten,0.0,1199.0
+2020,regular,1,Coaches Poll,,12,275,Wisconsin,Big Ten,0.0,887.0
+2020,regular,1,Coaches Poll,,18,135,Minnesota,Big Ten,0.0,494.0
+2020,regular,1,Coaches Poll,,23,2294,Iowa,Big Ten,0.0,204.0
+2020,regular,1,Coaches Poll,,14,251,Texas,Big 12,0.0,703.0
+2020,regular,1,Coaches Poll,,6,201,Oklahoma,Big 12,0.0,1315.0
+2020,regular,1,Coaches Poll,,10,87,Notre Dame,ACC,0.0,1012.0
+2020,regular,1,Coaches Poll,,21,2116,UCF,American Athletic,0.0,232.0
+2020,regular,1,Coaches Poll,,22,2132,Cincinnati,American Athletic,0.0,229.0
+2020,regular,1,Coaches Poll,,1,228,Clemson,ACC,38.0,1589.0
+2020,regular,1,Coaches Poll,,24,259,Virginia Tech,ACC,0.0,143.0
+2020,regular,1,Coaches Poll,,19,153,North Carolina,ACC,0.0,415.0
+2020,regular,1,AP Top 25,,4,61,Georgia,SEC,0.0,1270.0
+2020,regular,1,AP Top 25,,8,57,Florida,SEC,0.0,1125.0
+2020,regular,1,AP Top 25,,25,2633,Tennessee,SEC,0.0,133.0
+2020,regular,1,AP Top 25,,15,197,Oklahoma State,Big 12,0.0,672.0
+2020,regular,1,AP Top 25,,23,66,Iowa State,Big 12,0.0,199.0
+2020,regular,1,AP Top 25,,9,2483,Oregon,Pac-12,0.0,1119.0
+2020,regular,1,AP Top 25,,17,30,USC,Pac-12,0.0,534.0
+2020,regular,1,AP Top 25,,11,2,Auburn,SEC,0.0,852.0
+2020,regular,1,AP Top 25,,6,99,LSU,SEC,1.0,1186.0
+2020,regular,1,AP Top 25,,22,254,Utah,Pac-12,0.0,211.0
+2020,regular,1,AP Top 25,,3,333,Alabama,SEC,2.0,1422.0
+2020,regular,1,AP Top 25,,13,245,Texas A&M,SEC,0.0,764.0
+2020,regular,1,AP Top 25,,2,194,Ohio State,Big Ten,21.0,1504.0
+2020,regular,1,AP Top 25,,16,130,Michigan,Big Ten,0.0,611.0
+2020,regular,1,AP Top 25,,7,213,Penn State,Big Ten,0.0,1147.0
+2020,regular,1,AP Top 25,,12,275,Wisconsin,Big Ten,0.0,840.0
+2020,regular,1,AP Top 25,,19,135,Minnesota,Big Ten,0.0,451.0
+2020,regular,1,AP Top 25,,24,2294,Iowa,Big Ten,0.0,134.0
+2020,regular,1,AP Top 25,,14,251,Texas,Big 12,0.0,703.0
+2020,regular,1,AP Top 25,,5,201,Oklahoma,Big 12,0.0,1269.0
+2020,regular,1,AP Top 25,,10,87,Notre Dame,ACC,0.0,995.0
+2020,regular,1,AP Top 25,,21,2116,UCF,American Athletic,0.0,229.0
+2020,regular,1,AP Top 25,,20,2132,Cincinnati,American Athletic,0.0,234.0
+2020,regular,1,AP Top 25,,1,228,Clemson,ACC,38.0,1520.0
+2020,regular,1,AP Top 25,,18,153,North Carolina,ACC,0.0,496.0
+2020,postseason,1,AP Top 25,,7,61,Georgia,SEC,0.0,1144.0
+2020,postseason,1,AP Top 25,,13,57,Florida,SEC,0.0,764.0
+2020,postseason,1,AP Top 25,,20,197,Oklahoma State,Big 12,0.0,417.0
+2020,postseason,1,AP Top 25,,9,66,Iowa State,Big 12,0.0,1035.0
+2020,postseason,1,AP Top 25,,21,30,USC,Pac-12,0.0,306.0
+2020,postseason,1,AP Top 25,,11,252,BYU,FBS Independents,0.0,862.0
+2020,postseason,1,AP Top 25,,17,2335,Liberty,FBS Independents,0.0,576.0
+2020,postseason,1,AP Top 25,,1,333,Alabama,SEC,61.0,1525.0
+2020,postseason,1,AP Top 25,,23,2050,Ball State,Mid-American,0.0,183.0
+2020,postseason,1,AP Top 25,,25,2084,Buffalo,Mid-American,0.0,51.0
+2020,postseason,1,AP Top 25,,4,245,Texas A&M,SEC,0.0,1324.0
+2020,postseason,1,AP Top 25,,2,194,Ohio State,Big Ten,0.0,1463.0
+2020,postseason,1,AP Top 25,,12,84,Indiana,Big Ten,0.0,773.0
+2020,postseason,1,AP Top 25,,16,2294,Iowa,Big Ten,0.0,581.0
+2020,postseason,1,AP Top 25,,10,77,Northwestern,Big Ten,0.0,893.0
+2020,postseason,1,AP Top 25,,19,251,Texas,Big 12,0.0,485.0
+2020,postseason,1,AP Top 25,,6,201,Oklahoma,Big 12,0.0,1243.0
+2020,postseason,1,AP Top 25,,5,87,Notre Dame,ACC,0.0,1279.0
+2020,postseason,1,AP Top 25,,15,309,Louisiana,Sun Belt,0.0,664.0
+2020,postseason,1,AP Top 25,,14,324,Coastal Carolina,Sun Belt,0.0,725.0
+2020,postseason,1,AP Top 25,,8,2132,Cincinnati,American Athletic,0.0,1074.0
+2020,postseason,1,AP Top 25,,3,228,Clemson,ACC,0.0,1378.0
+2020,postseason,1,AP Top 25,,22,2390,Miami,ACC,0.0,284.0
+2020,postseason,1,AP Top 25,,18,153,North Carolina,ACC,0.0,532.0
+2020,postseason,1,AP Top 25,,24,23,San José State,Mountain West,0.0,80.0
+2020,postseason,1,Coaches Poll,,7,61,Georgia,SEC,0.0,1146.0
+2020,postseason,1,Coaches Poll,,12,57,Florida,SEC,0.0,766.0
+2020,postseason,1,Coaches Poll,,19,197,Oklahoma State,Big 12,0.0,456.0
+2020,postseason,1,Coaches Poll,,9,66,Iowa State,Big 12,0.0,997.0
+2020,postseason,1,Coaches Poll,,21,30,USC,Pac-12,0.0,400.0
+2020,postseason,1,Coaches Poll,,11,252,BYU,FBS Independents,0.0,796.0
+2020,postseason,1,Coaches Poll,,18,2335,Liberty,FBS Independents,0.0,476.0
+2020,postseason,1,Coaches Poll,,1,333,Alabama,SEC,60.0,1500.0
+2020,postseason,1,Coaches Poll,,23,2050,Ball State,Mid-American,0.0,157.0
+2020,postseason,1,Coaches Poll,,25,2084,Buffalo,Mid-American,0.0,51.0
+2020,postseason,1,Coaches Poll,,4,245,Texas A&M,SEC,0.0,1317.0
+2020,postseason,1,Coaches Poll,,2,194,Ohio State,Big Ten,0.0,1432.0
+2020,postseason,1,Coaches Poll,,13,84,Indiana,Big Ten,0.0,762.0
+2020,postseason,1,Coaches Poll,,15,2294,Iowa,Big Ten,0.0,606.0
+2020,postseason,1,Coaches Poll,,10,77,Northwestern,Big Ten,0.0,919.0
+2020,postseason,1,Coaches Poll,,20,251,Texas,Big 12,0.0,402.0
+2020,postseason,1,Coaches Poll,,6,201,Oklahoma,Big 12,0.0,1219.0
+2020,postseason,1,Coaches Poll,,5,87,Notre Dame,ACC,0.0,1247.0
+2020,postseason,1,Coaches Poll,,16,309,Louisiana,Sun Belt,0.0,596.0
+2020,postseason,1,Coaches Poll,,14,324,Coastal Carolina,Sun Belt,0.0,649.0
+2020,postseason,1,Coaches Poll,,8,2132,Cincinnati,American Athletic,0.0,1031.0
+2020,postseason,1,Coaches Poll,,3,228,Clemson,ACC,0.0,1349.0
+2020,postseason,1,Coaches Poll,,22,2390,Miami,ACC,0.0,275.0
+2020,postseason,1,Coaches Poll,,17,153,North Carolina,ACC,0.0,538.0
+2020,postseason,1,Coaches Poll,,24,23,San José State,Mountain West,0.0,100.0
+2020,postseason,1,Playoff Committee Rankings,True,9,61,Georgia,SEC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,7,57,Florida,SEC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,21,197,Oklahoma State,Big 12,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,10,66,Iowa State,Big 12,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,25,2483,Oregon,Pac-12,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,17,30,USC,Pac-12,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,16,252,BYU,FBS Independents,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,1,333,Alabama,SEC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,5,245,Texas A&M,SEC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,3,194,Ohio State,Big Ten,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,11,84,Indiana,Big Ten,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,15,2294,Iowa,Big Ten,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,14,77,Northwestern,Big Ten,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,20,251,Texas,Big 12,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,6,201,Oklahoma,Big 12,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,4,87,Notre Dame,ACC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,19,309,Louisiana,Sun Belt,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,12,324,Coastal Carolina,Sun Belt,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,24,202,Tulsa,American Athletic,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,8,2132,Cincinnati,American Athletic,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,2,228,Clemson,ACC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,23,152,NC State,ACC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,18,2390,Miami,ACC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,13,153,North Carolina,ACC,0.0,0.0
+2020,postseason,1,Playoff Committee Rankings,True,22,23,San José State,Mountain West,0.0,0.0

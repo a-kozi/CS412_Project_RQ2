@@ -1,0 +1,1903 @@
+season,seasonType,week,poll,isFinal,rank,teamId,school,conference,firstPlaceVotes,points
+2023,regular,12,FCS Coaches Poll,,19,108,Harvard,Ivy,0,195
+2023,regular,12,FCS Coaches Poll,,8,70,Idaho,Big Sky,0,405
+2023,regular,12,FCS Coaches Poll,,12,2046,Austin Peay,UAC,0,364
+2023,regular,12,FCS Coaches Poll,,20,2110,Central Arkansas,UAC,0,135
+2023,regular,12,FCS Coaches Poll,,25,107,Holy Cross,Patriot,0,40
+2023,regular,12,FCS Coaches Poll,,22,322,Lafayette,Patriot,0,133
+2023,regular,12,FCS Coaches Poll,,6,48,Delaware,CAA,0,491
+2023,regular,12,FCS Coaches Poll,,9,2449,North Dakota State,MVFC,0,396
+2023,regular,12,FCS Coaches Poll,,20,79,Southern Illinois,MVFC,0,135
+2023,regular,12,FCS Coaches Poll,,14,2428,North Carolina Central,MEAC,0,285
+2023,regular,12,FCS Coaches Poll,,17,155,North Dakota,MVFC,0,227
+2023,regular,12,FCS Coaches Poll,,5,233,South Dakota,MVFC,0,529
+2023,regular,12,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,12,FCS Coaches Poll,,24,2382,Mercer,Southern,0,108
+2023,regular,12,FCS Coaches Poll,,11,2916,Incarnate Word,Southland,0,385
+2023,regular,12,FCS Coaches Poll,,10,16,Sacramento State,Big Sky,0,390
+2023,regular,12,FCS Coaches Poll,,16,236,Chattanooga,Southern,0,244
+2023,regular,12,FCS Coaches Poll,,7,50,Florida A&M,SWAC,0,446
+2023,regular,12,FCS Coaches Poll,,2,231,Furman,Southern,0,615
+2023,regular,12,FCS Coaches Poll,,3,149,Montana,Big Sky,0,603
+2023,regular,12,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,563
+2023,regular,12,FCS Coaches Poll,,23,399,UAlbany,Coastal Athletic,0,131
+2023,regular,12,FCS Coaches Poll,,13,2630,UT Martin,Big South-OVC,0,333
+2023,regular,12,FCS Coaches Poll,,15,222,Villanova,Coastal Athletic,0,277
+2023,regular,12,FCS Coaches Poll,,18,2717,Western Carolina,Southern,0,206
+2023,regular,12,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2023,regular,12,Playoff Committee Rankings,False,18,2633,Tennessee,SEC,0,0
+2023,regular,12,Playoff Committee Rankings,False,23,197,Oklahoma State,Big 12,0,0
+2023,regular,12,Playoff Committee Rankings,False,21,2306,Kansas State,Big 12,0,0
+2023,regular,12,Playoff Committee Rankings,False,25,2305,Kansas,Big 12,0,0
+2023,regular,12,Playoff Committee Rankings,False,15,99,LSU,SEC,0,0
+2023,regular,12,Playoff Committee Rankings,False,11,204,Oregon State,Pac-12,0,0
+2023,regular,12,Playoff Committee Rankings,False,17,12,Arizona,Pac-12,0,0
+2023,regular,12,Playoff Committee Rankings,False,8,333,Alabama,SEC,0,0
+2023,regular,12,Playoff Committee Rankings,False,13,145,Ole Miss,SEC,0,0
+2023,regular,12,Playoff Committee Rankings,False,6,2483,Oregon,Pac-12,0,0
+2023,regular,12,Playoff Committee Rankings,False,5,264,Washington,Pac-12,0,0
+2023,regular,12,Playoff Committee Rankings,False,22,254,Utah,Pac-12,0,0
+2023,regular,12,Playoff Committee Rankings,False,9,142,Missouri,SEC,0,0
+2023,regular,12,Playoff Committee Rankings,False,2,194,Ohio State,Big Ten,0,0
+2023,regular,12,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2023,regular,12,Playoff Committee Rankings,False,12,213,Penn State,Big Ten,0,0
+2023,regular,12,Playoff Committee Rankings,False,16,2294,Iowa,Big Ten,0,0
+2023,regular,12,Playoff Committee Rankings,False,7,251,Texas,Big 12,0,0
+2023,regular,12,Playoff Committee Rankings,False,14,201,Oklahoma,Big 12,0,0
+2023,regular,12,Playoff Committee Rankings,False,19,87,Notre Dame,FBS Independents,0,0
+2023,regular,12,Playoff Committee Rankings,False,24,2655,Tulane,American Athletic,0,0
+2023,regular,12,Playoff Committee Rankings,False,4,52,Florida State,ACC,0,0
+2023,regular,12,Playoff Committee Rankings,False,10,97,Louisville,ACC,0,0
+2023,regular,12,Playoff Committee Rankings,False,20,153,North Carolina,ACC,0,0
+2023,regular,12,AP Top 25,,1,61,Georgia,SEC,54,1540
+2023,regular,12,AP Top 25,,21,2633,Tennessee,SEC,0,333
+2023,regular,12,AP Top 25,,24,197,Oklahoma State,Big 12,0,178
+2023,regular,12,AP Top 25,,23,2306,Kansas State,Big 12,0,240
+2023,regular,12,AP Top 25,,15,99,LSU,SEC,0,703
+2023,regular,12,AP Top 25,,10,204,Oregon State,Pac-12,0,934
+2023,regular,12,AP Top 25,,18,256,James Madison,Sun Belt,0,405
+2023,regular,12,AP Top 25,,19,12,Arizona,Pac-12,0,387
+2023,regular,12,AP Top 25,,8,333,Alabama,SEC,0,1141
+2023,regular,12,AP Top 25,,13,145,Ole Miss,SEC,0,810
+2023,regular,12,AP Top 25,,6,2483,Oregon,Pac-12,0,1218
+2023,regular,12,AP Top 25,,5,264,Washington,Pac-12,0,1322
+2023,regular,12,AP Top 25,,16,254,Utah,Pac-12,0,543
+2023,regular,12,AP Top 25,,11,142,Missouri,SEC,0,917
+2023,regular,12,AP Top 25,,3,194,Ohio State,Big Ten,1,1433
+2023,regular,12,AP Top 25,,2,130,Michigan,Big Ten,7,1464
+2023,regular,12,AP Top 25,,12,213,Penn State,Big Ten,0,857
+2023,regular,12,AP Top 25,,25,2335,Liberty,Conference USA,0,133
+2023,regular,12,AP Top 25,,7,251,Texas,Big 12,0,1180
+2023,regular,12,AP Top 25,,14,201,Oklahoma,Big 12,0,733
+2023,regular,12,AP Top 25,,20,87,Notre Dame,FBS Independents,0,359
+2023,regular,12,AP Top 25,,17,2655,Tulane,American Athletic,0,412
+2023,regular,12,AP Top 25,,4,52,Florida State,ACC,0,1366
+2023,regular,12,AP Top 25,,9,97,Louisville,ACC,0,1002
+2023,regular,12,AP Top 25,,22,153,North Carolina,ACC,0,265
+2023,regular,12,Coaches Poll,,1,61,Georgia,SEC,58,1591
+2023,regular,12,Coaches Poll,,19,2633,Tennessee,SEC,0,401
+2023,regular,12,Coaches Poll,,25,197,Oklahoma State,Big 12,0,145
+2023,regular,12,Coaches Poll,,24,2306,Kansas State,Big 12,0,216
+2023,regular,12,Coaches Poll,,15,99,LSU,SEC,0,667
+2023,regular,12,Coaches Poll,,10,204,Oregon State,Pac-12,0,945
+2023,regular,12,Coaches Poll,,21,256,James Madison,Sun Belt,0,343
+2023,regular,12,Coaches Poll,,22,12,Arizona,Pac-12,0,295
+2023,regular,12,Coaches Poll,,8,333,Alabama,SEC,0,1197
+2023,regular,12,Coaches Poll,,14,145,Ole Miss,SEC,0,815
+2023,regular,12,Coaches Poll,,6,2483,Oregon,Pac-12,0,1256
+2023,regular,12,Coaches Poll,,5,264,Washington,Pac-12,0,1358
+2023,regular,12,Coaches Poll,,16,254,Utah,Pac-12,0,531
+2023,regular,12,Coaches Poll,,11,142,Missouri,SEC,0,937
+2023,regular,12,Coaches Poll,,3,194,Ohio State,Big Ten,3,1467
+2023,regular,12,Coaches Poll,,2,130,Michigan,Big Ten,3,1479
+2023,regular,12,Coaches Poll,,12,213,Penn State,Big Ten,0,890
+2023,regular,12,Coaches Poll,,23,2294,Iowa,Big Ten,0,252
+2023,regular,12,Coaches Poll,,7,251,Texas,Big 12,0,1207
+2023,regular,12,Coaches Poll,,13,201,Oklahoma,Big 12,0,817
+2023,regular,12,Coaches Poll,,18,87,Notre Dame,FBS Independents,0,424
+2023,regular,12,Coaches Poll,,17,2655,Tulane,American Athletic,0,434
+2023,regular,12,Coaches Poll,,4,52,Florida State,ACC,0,1428
+2023,regular,12,Coaches Poll,,9,97,Louisville,ACC,0,1042
+2023,regular,12,Coaches Poll,,20,153,North Carolina,ACC,0,387
+2023,regular,12,AFCA Division III Coaches Poll,,10,216,Susquehanna,Landmark Conference,0,790
+2023,regular,12,AFCA Division III Coaches Poll,,23,175,Ithaca,Liberty League,0,179
+2023,regular,12,AFCA Division III Coaches Poll,,13,2782,SUNY Cortland,Empire 8,0,617
+2023,regular,12,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1123
+2023,regular,12,AFCA Division III Coaches Poll,,15,2810,Hardin Simmons,American Southwest,0,467
+2023,regular,12,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,12,AFCA Division III Coaches Poll,,12,396,Wheaton (IL),CCIW,0,690
+2023,regular,12,AFCA Division III Coaches Poll,,11,2800,Alma,Michigan,0,691
+2023,regular,12,AFCA Division III Coaches Poll,,4,386,Trinity (TX),Southern Athletic,0,1019
+2023,regular,12,AFCA Division III Coaches Poll,,22,2757,Berry,Southern Athletic,0,210
+2023,regular,12,AFCA Division III Coaches Poll,,6,2740,Wisconsin La Crosse,Wisconsin,0,980
+2023,regular,12,AFCA Division III Coaches Poll,,5,2745,Wisconsin Whitewater,Wisconsin,0,991
+2023,regular,12,AFCA Division III Coaches Poll,,16,146,Grove City,Presidents',0,441
+2023,regular,12,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,943
+2023,regular,12,AFCA Division III Coaches Poll,,17,2422,Muhlenberg,Centennial,0,337
+2023,regular,12,AFCA Division III Coaches Poll,,14,452,Endicott,Commonwealth Coast,0,490
+2023,regular,12,AFCA Division III Coaches Poll,,25,2808,Delaware Valley,Mid Atlantic,0,147
+2023,regular,12,AFCA Division III Coaches Poll,,20,2600,Saint John's (MN),Minnesota,0,329
+2023,regular,12,AFCA Division III Coaches Poll,,21,83,DePauw,North Coast,0,283
+2023,regular,12,AFCA Division III Coaches Poll,,9,2044,Aurora,NACC,0,821
+2023,regular,12,AFCA Division III Coaches Poll,,18,203,Linfield,Northwest,0,334
+2023,regular,12,AFCA Division III Coaches Poll,,18,2721,Whitworth,Northwest,0,334
+2023,regular,12,AFCA Division III Coaches Poll,,24,2302,John Carroll,Ohio,0,166
+2023,regular,12,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1174
+2023,regular,12,AFCA Division III Coaches Poll,,8,2516,Randolph Macon,Old Dominion,0,889
+2023,regular,12,AFCA Division II Coaches Poll,,21,132,Bemidji State,Northern Sun,0,143
+2023,regular,12,AFCA Division II Coaches Poll,,17,134,Minnesota Duluth,Northern Sun,0,204
+2023,regular,12,AFCA Division II Coaches Poll,,16,2043,Augustana (SD),Northern Sun,0,301
+2023,regular,12,AFCA Division II Coaches Poll,,19,2364,Minnesota State,Northern Sun,0,188
+2023,regular,12,AFCA Division II Coaches Poll,,13,2676,Virginia Union,CIAA,0,356
+2023,regular,12,AFCA Division II Coaches Poll,,22,110254,Davenport,GLIAC,0,93
+2023,regular,12,AFCA Division II Coaches Poll,,12,110243,UT Permian Basin,Lone Star,0,388
+2023,regular,12,AFCA Division II Coaches Poll,,15,215,Slippery Rock,Pennsylvania State Athletic,0,347
+2023,regular,12,AFCA Division II Coaches Poll,,4,490,Benedict,SIAC,1,629
+2023,regular,12,AFCA Division II Coaches Poll,,9,2838,Tiffin,Great Midwest Athletic,0,456
+2023,regular,12,AFCA Division II Coaches Poll,,11,2331,Lenoir Rhyne,South Atlantic,0,403
+2023,regular,12,AFCA Division II Coaches Poll,,1,2146,Colorado School of Mines,Rocky Mountain,27,723
+2023,regular,12,AFCA Division II Coaches Poll,,10,2714,Western Colorado,Rocky Mountain,0,452
+2023,regular,12,AFCA Division II Coaches Poll,,5,2222,Ferris State,GLIAC,0,587
+2023,regular,12,AFCA Division II Coaches Poll,,2,125,Grand Valley State,GLIAC,0,679
+2023,regular,12,AFCA Division II Coaches Poll,,3,2264,Harding,Great American,1,668
+2023,regular,12,AFCA Division II Coaches Poll,,25,2271,Henderson State,Great American,0,86
+2023,regular,12,AFCA Division II Coaches Poll,,20,2888,Ouachita Baptist,Great American,0,153
+2023,regular,12,AFCA Division II Coaches Poll,,17,2292,Indianapolis,Great Lakes,0,204
+2023,regular,12,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,511
+2023,regular,12,AFCA Division II Coaches Poll,,14,2673,Valdosta State,Gulf South,0,349
+2023,regular,12,AFCA Division II Coaches Poll,,6,2118,Central Missouri,Mid America,0,572
+2023,regular,12,AFCA Division II Coaches Poll,,7,90,Pittsburg State,Mid America,0,556
+2023,regular,12,AFCA Division II Coaches Poll,,24,2128,Charleston (WV),Mountain East,0,87
+2023,regular,12,AFCA Division II Coaches Poll,,23,110242,West Florida,Gulf South,0,92
+2023,regular,11,FCS Coaches Poll,,19,108,Harvard,Ivy,0,191
+2023,regular,11,FCS Coaches Poll,,4,70,Idaho,Big Sky,0,575
+2023,regular,11,FCS Coaches Poll,,14,2046,Austin Peay,UAC,0,304
+2023,regular,11,FCS Coaches Poll,,24,2110,Central Arkansas,UAC,0,79
+2023,regular,11,FCS Coaches Poll,,22,107,Holy Cross,Patriot,0,129
+2023,regular,11,FCS Coaches Poll,,23,322,Lafayette,Patriot,0,91
+2023,regular,11,FCS Coaches Poll,,8,48,Delaware,CAA,0,386
+2023,regular,11,FCS Coaches Poll,,13,2449,North Dakota State,MVFC,0,324
+2023,regular,11,FCS Coaches Poll,,20,2460,Northern Iowa,MVFC,0,161
+2023,regular,11,FCS Coaches Poll,,15,79,Southern Illinois,MVFC,0,285
+2023,regular,11,FCS Coaches Poll,,7,2428,North Carolina Central,MEAC,0,491
+2023,regular,11,FCS Coaches Poll,,12,155,North Dakota,MVFC,0,346
+2023,regular,11,FCS Coaches Poll,,6,233,South Dakota,MVFC,0,492
+2023,regular,11,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,11,FCS Coaches Poll,,10,2916,Incarnate Word,Southland,0,368
+2023,regular,11,FCS Coaches Poll,,11,16,Sacramento State,Big Sky,0,355
+2023,regular,11,FCS Coaches Poll,,17,236,Chattanooga,Southern,0,258
+2023,regular,11,FCS Coaches Poll,,9,50,Florida A&M,SWAC,0,378
+2023,regular,11,FCS Coaches Poll,,2,231,Furman,Southern,0,612
+2023,regular,11,FCS Coaches Poll,,3,149,Montana,Big Sky,0,603
+2023,regular,11,FCS Coaches Poll,,5,147,Montana State,Big Sky,0,533
+2023,regular,11,FCS Coaches Poll,,25,399,UAlbany,Coastal Athletic,0,67
+2023,regular,11,FCS Coaches Poll,,16,2630,UT Martin,Big South-OVC,0,263
+2023,regular,11,FCS Coaches Poll,,18,222,Villanova,Coastal Athletic,0,193
+2023,regular,11,FCS Coaches Poll,,21,2717,Western Carolina,Southern,0,158
+2023,regular,11,Playoff Committee Rankings,False,2,61,Georgia,SEC,0,0
+2023,regular,11,Playoff Committee Rankings,False,13,2633,Tennessee,SEC,0,0
+2023,regular,11,Playoff Committee Rankings,False,15,197,Oklahoma State,Big 12,0,0
+2023,regular,11,Playoff Committee Rankings,False,25,2306,Kansas State,Big 12,0,0
+2023,regular,11,Playoff Committee Rankings,False,16,2305,Kansas,Big 12,0,0
+2023,regular,11,Playoff Committee Rankings,False,19,99,LSU,SEC,0,0
+2023,regular,11,Playoff Committee Rankings,False,12,204,Oregon State,Pac-12,0,0
+2023,regular,11,Playoff Committee Rankings,False,21,12,Arizona,Pac-12,0,0
+2023,regular,11,Playoff Committee Rankings,False,8,333,Alabama,SEC,0,0
+2023,regular,11,Playoff Committee Rankings,False,9,145,Ole Miss,SEC,0,0
+2023,regular,11,Playoff Committee Rankings,False,6,2483,Oregon,Pac-12,0,0
+2023,regular,11,Playoff Committee Rankings,False,5,264,Washington,Pac-12,0,0
+2023,regular,11,Playoff Committee Rankings,False,18,254,Utah,Pac-12,0,0
+2023,regular,11,Playoff Committee Rankings,False,14,142,Missouri,SEC,0,0
+2023,regular,11,Playoff Committee Rankings,False,1,194,Ohio State,Big Ten,0,0
+2023,regular,11,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2023,regular,11,Playoff Committee Rankings,False,10,213,Penn State,Big Ten,0,0
+2023,regular,11,Playoff Committee Rankings,False,22,2294,Iowa,Big Ten,0,0
+2023,regular,11,Playoff Committee Rankings,False,7,251,Texas,Big 12,0,0
+2023,regular,11,Playoff Committee Rankings,False,17,201,Oklahoma,Big 12,0,0
+2023,regular,11,Playoff Committee Rankings,False,20,87,Notre Dame,FBS Independents,0,0
+2023,regular,11,Playoff Committee Rankings,False,23,2655,Tulane,American Athletic,0,0
+2023,regular,11,Playoff Committee Rankings,False,4,52,Florida State,ACC,0,0
+2023,regular,11,Playoff Committee Rankings,False,11,97,Louisville,ACC,0,0
+2023,regular,11,Playoff Committee Rankings,False,24,153,North Carolina,ACC,0,0
+2023,regular,11,AP Top 25,,1,61,Georgia,SEC,49,1558
+2023,regular,11,AP Top 25,,14,2633,Tennessee,SEC,0,703
+2023,regular,11,AP Top 25,,15,197,Oklahoma State,Big 12,0,660
+2023,regular,11,AP Top 25,,19,2305,Kansas,Big 12,0,496
+2023,regular,11,AP Top 25,,18,99,LSU,SEC,0,532
+2023,regular,11,AP Top 25,,12,204,Oregon State,Pac-12,0,772
+2023,regular,11,AP Top 25,,21,256,James Madison,Sun Belt,0,294
+2023,regular,11,AP Top 25,,23,12,Arizona,Pac-12,0,176
+2023,regular,11,AP Top 25,,8,333,Alabama,SEC,0,1143
+2023,regular,11,AP Top 25,,10,145,Ole Miss,SEC,0,1027
+2023,regular,11,AP Top 25,,6,2483,Oregon,Pac-12,0,1240
+2023,regular,11,AP Top 25,,5,264,Washington,Pac-12,0,1333
+2023,regular,11,AP Top 25,,13,254,Utah,Pac-12,0,734
+2023,regular,11,AP Top 25,,16,142,Missouri,SEC,0,644
+2023,regular,11,AP Top 25,,3,194,Ohio State,Big Ten,3,1453
+2023,regular,11,AP Top 25,,2,130,Michigan,Big Ten,9,1485
+2023,regular,11,AP Top 25,,9,213,Penn State,Big Ten,0,1075
+2023,regular,11,AP Top 25,,25,2335,Liberty,Conference USA,0,85
+2023,regular,11,AP Top 25,,7,251,Texas,Big 12,0,1190
+2023,regular,11,AP Top 25,,17,201,Oklahoma,Big 12,0,547
+2023,regular,11,AP Top 25,,22,87,Notre Dame,FBS Independents,0,270
+2023,regular,11,AP Top 25,,20,2655,Tulane,American Athletic,0,351
+2023,regular,11,AP Top 25,,4,52,Florida State,ACC,2,1411
+2023,regular,11,AP Top 25,,11,97,Louisville,ACC,0,926
+2023,regular,11,AP Top 25,,24,153,North Carolina,ACC,0,95
+2023,regular,11,Coaches Poll,,1,61,Georgia,SEC,55,1587
+2023,regular,11,Coaches Poll,,12,2633,Tennessee,SEC,0,785
+2023,regular,11,Coaches Poll,,17,197,Oklahoma State,Big 12,0,543
+2023,regular,11,Coaches Poll,,18,2305,Kansas,Big 12,0,481
+2023,regular,11,Coaches Poll,,19,99,LSU,SEC,0,468
+2023,regular,11,Coaches Poll,,13,204,Oregon State,Pac-12,0,756
+2023,regular,11,Coaches Poll,,21,256,James Madison,Sun Belt,0,279
+2023,regular,11,Coaches Poll,,24,12,Arizona,Pac-12,0,118
+2023,regular,11,Coaches Poll,,8,333,Alabama,SEC,0,1187
+2023,regular,11,Coaches Poll,,10,145,Ole Miss,SEC,0,1052
+2023,regular,11,Coaches Poll,,6,2483,Oregon,Pac-12,0,1235
+2023,regular,11,Coaches Poll,,5,264,Washington,Pac-12,0,1357
+2023,regular,11,Coaches Poll,,14,254,Utah,Pac-12,0,747
+2023,regular,11,Coaches Poll,,15,142,Missouri,SEC,0,658
+2023,regular,11,Coaches Poll,,3,194,Ohio State,Big Ten,5,1468
+2023,regular,11,Coaches Poll,,2,130,Michigan,Big Ten,4,1479
+2023,regular,11,Coaches Poll,,9,213,Penn State,Big Ten,0,1093
+2023,regular,11,Coaches Poll,,7,251,Texas,Big 12,0,1209
+2023,regular,11,Coaches Poll,,16,201,Oklahoma,Big 12,0,552
+2023,regular,11,Coaches Poll,,22,87,Notre Dame,FBS Independents,0,264
+2023,regular,11,Coaches Poll,,20,2655,Tulane,American Athletic,0,377
+2023,regular,11,Coaches Poll,,4,52,Florida State,ACC,0,1433
+2023,regular,11,Coaches Poll,,11,97,Louisville,ACC,0,938
+2023,regular,11,Coaches Poll,,23,153,North Carolina,ACC,0,233
+2023,regular,11,Coaches Poll,,25,278,Fresno State,Mountain West,0,113
+2023,regular,11,AFCA Division II Coaches Poll,,23,2120,Central Washington,Lone Star,0,106
+2023,regular,11,AFCA Division II Coaches Poll,,12,132,Bemidji State,Northern Sun,0,415
+2023,regular,11,AFCA Division II Coaches Poll,,24,134,Minnesota Duluth,Northern Sun,0,26
+2023,regular,11,AFCA Division II Coaches Poll,,20,2043,Augustana (SD),Northern Sun,0,177
+2023,regular,11,AFCA Division II Coaches Poll,,9,2364,Minnesota State,Northern Sun,0,509
+2023,regular,11,AFCA Division II Coaches Poll,,18,2676,Virginia Union,CIAA,1,243
+2023,regular,11,AFCA Division II Coaches Poll,,16,110254,Davenport,GLIAC,0,287
+2023,regular,11,AFCA Division II Coaches Poll,,17,110243,UT Permian Basin,Lone Star,0,278
+2023,regular,11,AFCA Division II Coaches Poll,,4,215,Slippery Rock,Pennsylvania State Athletic,1,598
+2023,regular,11,AFCA Division II Coaches Poll,,5,490,Benedict,SIAC,0,591
+2023,regular,11,AFCA Division II Coaches Poll,,14,2838,Tiffin,Great Midwest Athletic,0,325
+2023,regular,11,AFCA Division II Coaches Poll,,15,2331,Lenoir Rhyne,South Atlantic,0,294
+2023,regular,11,AFCA Division II Coaches Poll,,1,2146,Colorado School of Mines,Rocky Mountain,26,729
+2023,regular,11,AFCA Division II Coaches Poll,,13,2714,Western Colorado,Rocky Mountain,0,353
+2023,regular,11,AFCA Division II Coaches Poll,,6,2222,Ferris State,GLIAC,0,562
+2023,regular,11,AFCA Division II Coaches Poll,,2,125,Grand Valley State,GLIAC,0,665
+2023,regular,11,AFCA Division II Coaches Poll,,2,2264,Harding,Great American,1,665
+2023,regular,11,AFCA Division II Coaches Poll,,10,2888,Ouachita Baptist,Great American,0,440
+2023,regular,11,AFCA Division II Coaches Poll,,22,2292,Indianapolis,Great Lakes,0,175
+2023,regular,11,AFCA Division II Coaches Poll,,11,2170,Delta State,Gulf South,0,426
+2023,regular,11,AFCA Division II Coaches Poll,,19,2673,Valdosta State,Gulf South,0,230
+2023,regular,11,AFCA Division II Coaches Poll,,7,2118,Central Missouri,Mid America,0,514
+2023,regular,11,AFCA Division II Coaches Poll,,21,137,Missouri Western,Mid America,0,176
+2023,regular,11,AFCA Division II Coaches Poll,,8,90,Pittsburg State,Mid America,0,513
+2023,regular,11,AFCA Division II Coaches Poll,,25,110242,West Florida,Gulf South,0,25
+2023,regular,11,AFCA Division III Coaches Poll,,11,216,Susquehanna,Landmark Conference,0,717
+2023,regular,11,AFCA Division III Coaches Poll,,14,175,Ithaca,Liberty League,0,545
+2023,regular,11,AFCA Division III Coaches Poll,,16,2782,SUNY Cortland,Empire 8,0,484
+2023,regular,11,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1119
+2023,regular,11,AFCA Division III Coaches Poll,,18,2810,Hardin Simmons,American Southwest,0,383
+2023,regular,11,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,11,AFCA Division III Coaches Poll,,12,396,Wheaton (IL),CCIW,0,623
+2023,regular,11,AFCA Division III Coaches Poll,,13,2800,Alma,Michigan,0,613
+2023,regular,11,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,973
+2023,regular,11,AFCA Division III Coaches Poll,,24,2757,Berry,Southern Athletic,0,144
+2023,regular,11,AFCA Division III Coaches Poll,,7,2740,Wisconsin La Crosse,Wisconsin,0,944
+2023,regular,11,AFCA Division III Coaches Poll,,15,2723,Wisconsin River Falls,Wisconsin,0,514
+2023,regular,11,AFCA Division III Coaches Poll,,6,2745,Wisconsin Whitewater,Wisconsin,0,960
+2023,regular,11,AFCA Division III Coaches Poll,,19,146,Grove City,Presidents',0,336
+2023,regular,11,AFCA Division III Coaches Poll,,8,118,Johns Hopkins,Centennial,0,904
+2023,regular,11,AFCA Division III Coaches Poll,,21,2422,Muhlenberg,Centennial,0,232
+2023,regular,11,AFCA Division III Coaches Poll,,17,452,Endicott,Commonwealth Coast,0,413
+2023,regular,11,AFCA Division III Coaches Poll,,25,2808,Delaware Valley,Mid Atlantic,0,134
+2023,regular,11,AFCA Division III Coaches Poll,,20,2600,Saint John's (MN),Minnesota,0,281
+2023,regular,11,AFCA Division III Coaches Poll,,22,83,DePauw,North Coast,0,210
+2023,regular,11,AFCA Division III Coaches Poll,,10,2044,Aurora,NACC,0,748
+2023,regular,11,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,0,1023
+2023,regular,11,AFCA Division III Coaches Poll,,23,2302,John Carroll,Ohio,0,181
+2023,regular,11,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1176
+2023,regular,11,AFCA Division III Coaches Poll,,9,2516,Randolph Macon,Old Dominion,0,831
+2023,regular,10,FCS Coaches Poll,,19,108,Harvard,Ivy,0,137
+2023,regular,10,FCS Coaches Poll,,5,70,Idaho,Big Sky,0,515
+2023,regular,10,FCS Coaches Poll,,17,2046,Austin Peay,UAC,0,218
+2023,regular,10,FCS Coaches Poll,,25,2110,Central Arkansas,UAC,0,73
+2023,regular,10,FCS Coaches Poll,,21,107,Holy Cross,Patriot,0,120
+2023,regular,10,FCS Coaches Poll,,16,322,Lafayette,Patriot,0,241
+2023,regular,10,FCS Coaches Poll,,6,48,Delaware,CAA,0,507
+2023,regular,10,FCS Coaches Poll,,10,2449,North Dakota State,MVFC,0,398
+2023,regular,10,FCS Coaches Poll,,23,2460,Northern Iowa,MVFC,0,105
+2023,regular,10,FCS Coaches Poll,,11,79,Southern Illinois,MVFC,0,380
+2023,regular,10,FCS Coaches Poll,,9,2428,North Carolina Central,MEAC,0,407
+2023,regular,10,FCS Coaches Poll,,15,155,North Dakota,MVFC,0,260
+2023,regular,10,FCS Coaches Poll,,12,233,South Dakota,MVFC,0,330
+2023,regular,10,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,25,625
+2023,regular,10,FCS Coaches Poll,,4,2916,Incarnate Word,Southland,0,533
+2023,regular,10,FCS Coaches Poll,,7,16,Sacramento State,Big Sky,0,471
+2023,regular,10,FCS Coaches Poll,,13,236,Chattanooga,Southern,0,296
+2023,regular,10,FCS Coaches Poll,,13,50,Florida A&M,SWAC,0,296
+2023,regular,10,FCS Coaches Poll,,2,231,Furman,Southern,0,577
+2023,regular,10,FCS Coaches Poll,,3,149,Montana,Big Sky,0,544
+2023,regular,10,FCS Coaches Poll,,8,147,Montana State,Big Sky,0,458
+2023,regular,10,FCS Coaches Poll,,18,2630,UT Martin,Big South-OVC,0,179
+2023,regular,10,FCS Coaches Poll,,22,222,Villanova,Coastal Athletic,0,107
+2023,regular,10,FCS Coaches Poll,,20,2717,Western Carolina,Southern,0,124
+2023,regular,10,FCS Coaches Poll,,24,2729,William & Mary,Coastal Athletic,0,83
+2023,regular,10,Playoff Committee Rankings,False,2,61,Georgia,SEC,0,0
+2023,regular,10,Playoff Committee Rankings,False,17,2633,Tennessee,SEC,0,0
+2023,regular,10,Playoff Committee Rankings,False,22,197,Oklahoma State,Big 12,0,0
+2023,regular,10,Playoff Committee Rankings,False,23,2306,Kansas State,Big 12,0,0
+2023,regular,10,Playoff Committee Rankings,False,21,2305,Kansas,Big 12,0,0
+2023,regular,10,Playoff Committee Rankings,False,14,99,LSU,SEC,0,0
+2023,regular,10,Playoff Committee Rankings,False,16,204,Oregon State,Pac-12,0,0
+2023,regular,10,Playoff Committee Rankings,False,20,30,USC,Pac-12,0,0
+2023,regular,10,Playoff Committee Rankings,False,19,26,UCLA,Pac-12,0,0
+2023,regular,10,Playoff Committee Rankings,False,8,333,Alabama,SEC,0,0
+2023,regular,10,Playoff Committee Rankings,False,10,145,Ole Miss,SEC,0,0
+2023,regular,10,Playoff Committee Rankings,False,6,2483,Oregon,Pac-12,0,0
+2023,regular,10,Playoff Committee Rankings,False,5,264,Washington,Pac-12,0,0
+2023,regular,10,Playoff Committee Rankings,False,18,254,Utah,Pac-12,0,0
+2023,regular,10,Playoff Committee Rankings,False,12,142,Missouri,SEC,0,0
+2023,regular,10,Playoff Committee Rankings,False,1,194,Ohio State,Big Ten,0,0
+2023,regular,10,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2023,regular,10,Playoff Committee Rankings,False,11,213,Penn State,Big Ten,0,0
+2023,regular,10,Playoff Committee Rankings,False,7,251,Texas,Big 12,0,0
+2023,regular,10,Playoff Committee Rankings,False,9,201,Oklahoma,Big 12,0,0
+2023,regular,10,Playoff Committee Rankings,False,15,87,Notre Dame,FBS Independents,0,0
+2023,regular,10,Playoff Committee Rankings,False,24,2655,Tulane,American Athletic,0,0
+2023,regular,10,Playoff Committee Rankings,False,4,52,Florida State,ACC,0,0
+2023,regular,10,Playoff Committee Rankings,False,13,97,Louisville,ACC,0,0
+2023,regular,10,Playoff Committee Rankings,False,25,2005,Air Force,Mountain West,0,0
+2023,regular,10,AP Top 25,,1,61,Georgia,SEC,48,1553
+2023,regular,10,AP Top 25,,19,2633,Tennessee,SEC,0,473
+2023,regular,10,AP Top 25,,25,2306,Kansas State,Big 12,0,112
+2023,regular,10,AP Top 25,,22,2305,Kansas,Big 12,0,250
+2023,regular,10,AP Top 25,,13,99,LSU,SEC,0,816
+2023,regular,10,AP Top 25,,16,204,Oregon State,Pac-12,0,557
+2023,regular,10,AP Top 25,,23,256,James Madison,Sun Belt,0,192
+2023,regular,10,AP Top 25,,24,30,USC,Pac-12,0,139
+2023,regular,10,AP Top 25,,20,26,UCLA,Pac-12,0,331
+2023,regular,10,AP Top 25,,8,333,Alabama,SEC,0,1114
+2023,regular,10,AP Top 25,,11,145,Ole Miss,SEC,0,990
+2023,regular,10,AP Top 25,,6,2483,Oregon,Pac-12,0,1235
+2023,regular,10,AP Top 25,,5,264,Washington,Pac-12,0,1327
+2023,regular,10,AP Top 25,,18,254,Utah,Pac-12,0,510
+2023,regular,10,AP Top 25,,14,142,Missouri,SEC,0,714
+2023,regular,10,AP Top 25,,3,194,Ohio State,Big Ten,3,1446
+2023,regular,10,AP Top 25,,2,130,Michigan,Big Ten,9,1494
+2023,regular,10,AP Top 25,,9,213,Penn State,Big Ten,0,1044
+2023,regular,10,AP Top 25,,7,251,Texas,Big 12,0,1189
+2023,regular,10,AP Top 25,,10,201,Oklahoma,Big 12,0,1010
+2023,regular,10,AP Top 25,,12,87,Notre Dame,FBS Independents,0,847
+2023,regular,10,AP Top 25,,21,2655,Tulane,American Athletic,0,303
+2023,regular,10,AP Top 25,,4,52,Florida State,ACC,3,1421
+2023,regular,10,AP Top 25,,15,97,Louisville,ACC,0,666
+2023,regular,10,AP Top 25,,17,2005,Air Force,Mountain West,0,526
+2023,regular,10,Coaches Poll,,1,61,Georgia,SEC,58,1590
+2023,regular,10,Coaches Poll,,16,2633,Tennessee,SEC,0,553
+2023,regular,10,Coaches Poll,,23,2305,Kansas,Big 12,0,182
+2023,regular,10,Coaches Poll,,13,99,LSU,SEC,0,809
+2023,regular,10,Coaches Poll,,19,204,Oregon State,Pac-12,0,465
+2023,regular,10,Coaches Poll,,24,256,James Madison,Sun Belt,0,169
+2023,regular,10,Coaches Poll,,22,30,USC,Pac-12,0,239
+2023,regular,10,Coaches Poll,,20,26,UCLA,Pac-12,0,309
+2023,regular,10,Coaches Poll,,8,333,Alabama,SEC,0,1187
+2023,regular,10,Coaches Poll,,10,145,Ole Miss,SEC,0,1021
+2023,regular,10,Coaches Poll,,7,2483,Oregon,Pac-12,0,1211
+2023,regular,10,Coaches Poll,,5,264,Washington,Pac-12,0,1344
+2023,regular,10,Coaches Poll,,18,254,Utah,Pac-12,0,509
+2023,regular,10,Coaches Poll,,14,142,Missouri,SEC,0,741
+2023,regular,10,Coaches Poll,,3,194,Ohio State,Big Ten,3,1454
+2023,regular,10,Coaches Poll,,2,130,Michigan,Big Ten,3,1520
+2023,regular,10,Coaches Poll,,9,213,Penn State,Big Ten,0,1072
+2023,regular,10,Coaches Poll,,6,251,Texas,Big 12,0,1212
+2023,regular,10,Coaches Poll,,11,201,Oklahoma,Big 12,0,948
+2023,regular,10,Coaches Poll,,12,87,Notre Dame,FBS Independents,0,847
+2023,regular,10,Coaches Poll,,21,2655,Tulane,American Athletic,0,304
+2023,regular,10,Coaches Poll,,4,52,Florida State,ACC,0,1439
+2023,regular,10,Coaches Poll,,15,97,Louisville,ACC,0,701
+2023,regular,10,Coaches Poll,,25,153,North Carolina,ACC,0,120
+2023,regular,10,Coaches Poll,,17,2005,Air Force,Mountain West,0,523
+2023,regular,10,AFCA Division II Coaches Poll,,24,2120,Central Washington,Lone Star,0,54
+2023,regular,10,AFCA Division II Coaches Poll,,13,132,Bemidji State,Northern Sun,0,353
+2023,regular,10,AFCA Division II Coaches Poll,,21,2043,Augustana (SD),Northern Sun,0,183
+2023,regular,10,AFCA Division II Coaches Poll,,10,2364,Minnesota State,Northern Sun,0,437
+2023,regular,10,AFCA Division II Coaches Poll,,22,330,Virginia State,CIAA,0,86
+2023,regular,10,AFCA Division II Coaches Poll,,19,2676,Virginia Union,CIAA,0,210
+2023,regular,10,AFCA Division II Coaches Poll,,9,110254,Davenport,GLIAC,0,484
+2023,regular,10,AFCA Division II Coaches Poll,,18,110243,UT Permian Basin,Lone Star,0,228
+2023,regular,10,AFCA Division II Coaches Poll,,5,215,Slippery Rock,Pennsylvania State Athletic,1,582
+2023,regular,10,AFCA Division II Coaches Poll,,6,490,Benedict,SIAC,0,573
+2023,regular,10,AFCA Division II Coaches Poll,,17,2838,Tiffin,Great Midwest Athletic,0,282
+2023,regular,10,AFCA Division II Coaches Poll,,16,2331,Lenoir Rhyne,South Atlantic,0,291
+2023,regular,10,AFCA Division II Coaches Poll,,25,2369,Mars Hill,South Atlantic,0,43
+2023,regular,10,AFCA Division II Coaches Poll,,1,2146,Colorado School of Mines,Rocky Mountain,26,720
+2023,regular,10,AFCA Division II Coaches Poll,,15,2714,Western Colorado,Rocky Mountain,0,321
+2023,regular,10,AFCA Division II Coaches Poll,,7,2222,Ferris State,GLIAC,0,534
+2023,regular,10,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,1,662
+2023,regular,10,AFCA Division II Coaches Poll,,4,2264,Harding,Great American,0,637
+2023,regular,10,AFCA Division II Coaches Poll,,12,2888,Ouachita Baptist,Great American,0,399
+2023,regular,10,AFCA Division II Coaches Poll,,8,2292,Indianapolis,Great Lakes,0,503
+2023,regular,10,AFCA Division II Coaches Poll,,14,2170,Delta State,Gulf South,0,322
+2023,regular,10,AFCA Division II Coaches Poll,,20,2673,Valdosta State,Gulf South,0,207
+2023,regular,10,AFCA Division II Coaches Poll,,11,2118,Central Missouri,Mid America,0,406
+2023,regular,10,AFCA Division II Coaches Poll,,23,137,Missouri Western,Mid America,0,69
+2023,regular,10,AFCA Division II Coaches Poll,,2,90,Pittsburg State,Mid America,1,694
+2023,regular,10,AFCA Division III Coaches Poll,,12,216,Susquehanna,Landmark Conference,0,688
+2023,regular,10,AFCA Division III Coaches Poll,,16,175,Ithaca,Liberty League,0,457
+2023,regular,10,AFCA Division III Coaches Poll,,17,2782,SUNY Cortland,Empire 8,0,413
+2023,regular,10,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1120
+2023,regular,10,AFCA Division III Coaches Poll,,19,2810,Hardin Simmons,American Southwest,0,288
+2023,regular,10,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,10,AFCA Division III Coaches Poll,,13,396,Wheaton (IL),CCIW,0,619
+2023,regular,10,AFCA Division III Coaches Poll,,14,2800,Alma,Michigan,0,577
+2023,regular,10,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,986
+2023,regular,10,AFCA Division III Coaches Poll,,25,2757,Berry,Southern Athletic,0,99
+2023,regular,10,AFCA Division III Coaches Poll,,7,2740,Wisconsin La Crosse,Wisconsin,0,909
+2023,regular,10,AFCA Division III Coaches Poll,,10,2723,Wisconsin River Falls,Wisconsin,0,779
+2023,regular,10,AFCA Division III Coaches Poll,,6,2745,Wisconsin Whitewater,Wisconsin,0,958
+2023,regular,10,AFCA Division III Coaches Poll,,20,146,Grove City,Presidents',0,275
+2023,regular,10,AFCA Division III Coaches Poll,,8,118,Johns Hopkins,Centennial,0,903
+2023,regular,10,AFCA Division III Coaches Poll,,22,2422,Muhlenberg,Centennial,0,230
+2023,regular,10,AFCA Division III Coaches Poll,,18,452,Endicott,Commonwealth Coast,0,342
+2023,regular,10,AFCA Division III Coaches Poll,,24,2808,Delaware Valley,Mid Atlantic,0,114
+2023,regular,10,AFCA Division III Coaches Poll,,21,2600,Saint John's (MN),Minnesota,0,262
+2023,regular,10,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,183
+2023,regular,10,AFCA Division III Coaches Poll,,11,2044,Aurora,NACC,0,724
+2023,regular,10,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,0,1024
+2023,regular,10,AFCA Division III Coaches Poll,,15,2302,John Carroll,Ohio,0,549
+2023,regular,10,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1173
+2023,regular,10,AFCA Division III Coaches Poll,,9,2516,Randolph Macon,Old Dominion,0,817
+2023,regular,9,FCS Coaches Poll,,23,108,Harvard,Ivy,0,87
+2023,regular,9,FCS Coaches Poll,,8,70,Idaho,Big Sky,0,471
+2023,regular,9,FCS Coaches Poll,,20,2046,Austin Peay,UAC,0,116
+2023,regular,9,FCS Coaches Poll,,18,2110,Central Arkansas,UAC,0,197
+2023,regular,9,FCS Coaches Poll,,22,107,Holy Cross,Patriot,0,108
+2023,regular,9,FCS Coaches Poll,,19,322,Lafayette,Patriot,0,120
+2023,regular,9,FCS Coaches Poll,,6,48,Delaware,CAA,0,510
+2023,regular,9,FCS Coaches Poll,,25,302,UC Davis,Big Sky,0,82
+2023,regular,9,FCS Coaches Poll,,11,2449,North Dakota State,MVFC,0,388
+2023,regular,9,FCS Coaches Poll,,12,79,Southern Illinois,MVFC,0,343
+2023,regular,9,FCS Coaches Poll,,10,2428,North Carolina Central,MEAC,0,418
+2023,regular,9,FCS Coaches Poll,,17,155,North Dakota,MVFC,0,198
+2023,regular,9,FCS Coaches Poll,,9,233,South Dakota,MVFC,0,423
+2023,regular,9,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,9,FCS Coaches Poll,,4,2916,Incarnate Word,Southland,0,545
+2023,regular,9,FCS Coaches Poll,,7,16,Sacramento State,Big Sky,0,475
+2023,regular,9,FCS Coaches Poll,,15,236,Chattanooga,Southern,0,266
+2023,regular,9,FCS Coaches Poll,,14,50,Florida A&M,SWAC,0,304
+2023,regular,9,FCS Coaches Poll,,3,231,Furman,Southern,0,587
+2023,regular,9,FCS Coaches Poll,,5,149,Montana,Big Sky,0,537
+2023,regular,9,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,623
+2023,regular,9,FCS Coaches Poll,,20,160,New Hampshire,Coastal Athletic,0,116
+2023,regular,9,FCS Coaches Poll,,13,2630,UT Martin,Big South-OVC,0,314
+2023,regular,9,FCS Coaches Poll,,16,2717,Western Carolina,Southern,0,253
+2023,regular,9,FCS Coaches Poll,,24,2729,William & Mary,Coastal Athletic,0,83
+2023,regular,9,AP Top 25,,1,61,Georgia,SEC,38,1536
+2023,regular,9,AP Top 25,,21,2633,Tennessee,SEC,0,306
+2023,regular,9,AP Top 25,,15,99,LSU,SEC,0,687
+2023,regular,9,AP Top 25,,11,204,Oregon State,Pac-12,0,922
+2023,regular,9,AP Top 25,,25,256,James Madison,Sun Belt,0,167
+2023,regular,9,AP Top 25,,24,30,USC,Pac-12,0,193
+2023,regular,9,AP Top 25,,23,26,UCLA,Pac-12,0,243
+2023,regular,9,AP Top 25,,9,333,Alabama,SEC,0,1071
+2023,regular,9,AP Top 25,,12,145,Ole Miss,SEC,0,889
+2023,regular,9,AP Top 25,,8,2483,Oregon,Pac-12,0,1133
+2023,regular,9,AP Top 25,,5,264,Washington,Pac-12,0,1325
+2023,regular,9,AP Top 25,,13,254,Utah,Pac-12,0,868
+2023,regular,9,AP Top 25,,16,142,Missouri,SEC,0,594
+2023,regular,9,AP Top 25,,3,194,Ohio State,Big Ten,3,1454
+2023,regular,9,AP Top 25,,2,130,Michigan,Big Ten,19,1504
+2023,regular,9,AP Top 25,,10,213,Penn State,Big Ten,0,999
+2023,regular,9,AP Top 25,,7,251,Texas,Big 12,0,1150
+2023,regular,9,AP Top 25,,6,201,Oklahoma,Big 12,0,1267
+2023,regular,9,AP Top 25,,14,87,Notre Dame,FBS Independents,0,718
+2023,regular,9,AP Top 25,,22,2655,Tulane,American Athletic,0,248
+2023,regular,9,AP Top 25,,4,52,Florida State,ACC,3,1408
+2023,regular,9,AP Top 25,,18,97,Louisville,ACC,0,420
+2023,regular,9,AP Top 25,,20,150,Duke,ACC,0,371
+2023,regular,9,AP Top 25,,17,153,North Carolina,ACC,0,506
+2023,regular,9,AP Top 25,,19,2005,Air Force,Mountain West,0,395
+2023,regular,9,Coaches Poll,,1,61,Georgia,SEC,58,1586
+2023,regular,9,Coaches Poll,,20,2633,Tennessee,SEC,0,356
+2023,regular,9,Coaches Poll,,15,99,LSU,SEC,0,677
+2023,regular,9,Coaches Poll,,12,204,Oregon State,Pac-12,0,892
+2023,regular,9,Coaches Poll,,25,256,James Madison,Sun Belt,0,101
+2023,regular,9,Coaches Poll,,22,30,USC,Pac-12,0,269
+2023,regular,9,Coaches Poll,,24,26,UCLA,Pac-12,0,195
+2023,regular,9,Coaches Poll,,8,333,Alabama,SEC,0,1141
+2023,regular,9,Coaches Poll,,11,145,Ole Miss,SEC,0,931
+2023,regular,9,Coaches Poll,,9,2483,Oregon,Pac-12,0,1089
+2023,regular,9,Coaches Poll,,5,264,Washington,Pac-12,0,1333
+2023,regular,9,Coaches Poll,,13,254,Utah,Pac-12,0,866
+2023,regular,9,Coaches Poll,,16,142,Missouri,SEC,0,604
+2023,regular,9,Coaches Poll,,3,194,Ohio State,Big Ten,2,1459
+2023,regular,9,Coaches Poll,,2,130,Michigan,Big Ten,4,1522
+2023,regular,9,Coaches Poll,,10,213,Penn State,Big Ten,0,1056
+2023,regular,9,Coaches Poll,,7,251,Texas,Big 12,0,1150
+2023,regular,9,Coaches Poll,,6,201,Oklahoma,Big 12,0,1283
+2023,regular,9,Coaches Poll,,14,87,Notre Dame,FBS Independents,0,688
+2023,regular,9,Coaches Poll,,23,2655,Tulane,American Athletic,0,202
+2023,regular,9,Coaches Poll,,4,52,Florida State,ACC,0,1426
+2023,regular,9,Coaches Poll,,18,97,Louisville,ACC,0,451
+2023,regular,9,Coaches Poll,,21,150,Duke,ACC,0,350
+2023,regular,9,Coaches Poll,,17,153,North Carolina,ACC,0,574
+2023,regular,9,Coaches Poll,,19,2005,Air Force,Mountain West,0,374
+2023,regular,9,AFCA Division III Coaches Poll,,12,216,Susquehanna,Landmark Conference,0,677
+2023,regular,9,AFCA Division III Coaches Poll,,17,175,Ithaca,Liberty League,0,417
+2023,regular,9,AFCA Division III Coaches Poll,,18,2782,SUNY Cortland,Empire 8,0,375
+2023,regular,9,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1100
+2023,regular,9,AFCA Division III Coaches Poll,,22,2810,Hardin Simmons,American Southwest,0,217
+2023,regular,9,AFCA Division III Coaches Poll,,25,2371,Mary Hardin Baylor,American Southwest,0,88
+2023,regular,9,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,47,1199
+2023,regular,9,AFCA Division III Coaches Poll,,13,396,Wheaton (IL),CCIW,0,605
+2023,regular,9,AFCA Division III Coaches Poll,,14,2800,Alma,Michigan,0,546
+2023,regular,9,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,954
+2023,regular,9,AFCA Division III Coaches Poll,,8,2740,Wisconsin La Crosse,Wisconsin,0,875
+2023,regular,9,AFCA Division III Coaches Poll,,10,2723,Wisconsin River Falls,Wisconsin,0,770
+2023,regular,9,AFCA Division III Coaches Poll,,6,2745,Wisconsin Whitewater,Wisconsin,0,928
+2023,regular,9,AFCA Division III Coaches Poll,,21,146,Grove City,Presidents',0,224
+2023,regular,9,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,886
+2023,regular,9,AFCA Division III Coaches Poll,,16,2422,Muhlenberg,Centennial,0,433
+2023,regular,9,AFCA Division III Coaches Poll,,19,452,Endicott,Commonwealth Coast,0,300
+2023,regular,9,AFCA Division III Coaches Poll,,24,2808,Delaware Valley,Mid Atlantic,0,94
+2023,regular,9,AFCA Division III Coaches Poll,,20,2600,Saint John's (MN),Minnesota,0,255
+2023,regular,9,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,175
+2023,regular,9,AFCA Division III Coaches Poll,,11,2044,Aurora,NACC,0,707
+2023,regular,9,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,0,1003
+2023,regular,9,AFCA Division III Coaches Poll,,15,2302,John Carroll,Ohio,0,521
+2023,regular,9,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1152
+2023,regular,9,AFCA Division III Coaches Poll,,9,2516,Randolph Macon,Old Dominion,0,806
+2023,regular,9,AFCA Division II Coaches Poll,,16,132,Bemidji State,Northern Sun,0,295
+2023,regular,9,AFCA Division II Coaches Poll,,25,134,Minnesota Duluth,Northern Sun,0,56
+2023,regular,9,AFCA Division II Coaches Poll,,12,2043,Augustana (SD),Northern Sun,0,397
+2023,regular,9,AFCA Division II Coaches Poll,,13,2364,Minnesota State,Northern Sun,0,333
+2023,regular,9,AFCA Division II Coaches Poll,,23,2676,Virginia Union,CIAA,0,113
+2023,regular,9,AFCA Division II Coaches Poll,,11,110254,Davenport,GLIAC,0,408
+2023,regular,9,AFCA Division II Coaches Poll,,22,110243,UT Permian Basin,Lone Star,0,115
+2023,regular,9,AFCA Division II Coaches Poll,,20,2974,Shepherd,Pennsylvania State Athletic,0,192
+2023,regular,9,AFCA Division II Coaches Poll,,6,215,Slippery Rock,Pennsylvania State Athletic,1,552
+2023,regular,9,AFCA Division II Coaches Poll,,5,490,Benedict,SIAC,0,567
+2023,regular,9,AFCA Division II Coaches Poll,,19,2838,Tiffin,Great Midwest Athletic,0,196
+2023,regular,9,AFCA Division II Coaches Poll,,7,2331,Lenoir Rhyne,South Atlantic,0,520
+2023,regular,9,AFCA Division II Coaches Poll,,1,2146,Colorado School of Mines,Rocky Mountain,28,724
+2023,regular,9,AFCA Division II Coaches Poll,,9,2714,Western Colorado,Rocky Mountain,0,475
+2023,regular,9,AFCA Division II Coaches Poll,,8,2222,Ferris State,GLIAC,0,505
+2023,regular,9,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,0,652
+2023,regular,9,AFCA Division II Coaches Poll,,4,2264,Harding,Great American,0,635
+2023,regular,9,AFCA Division II Coaches Poll,,14,2888,Ouachita Baptist,Great American,0,329
+2023,regular,9,AFCA Division II Coaches Poll,,10,2292,Indianapolis,Great Lakes,0,459
+2023,regular,9,AFCA Division II Coaches Poll,,21,2654,Truman State,Great Lakes,0,133
+2023,regular,9,AFCA Division II Coaches Poll,,16,2170,Delta State,Gulf South,0,295
+2023,regular,9,AFCA Division II Coaches Poll,,24,2673,Valdosta State,Gulf South,0,81
+2023,regular,9,AFCA Division II Coaches Poll,,15,2118,Central Missouri,Mid America,0,321
+2023,regular,9,AFCA Division II Coaches Poll,,2,90,Pittsburg State,Mid America,0,693
+2023,regular,9,AFCA Division II Coaches Poll,,18,110242,West Florida,Gulf South,0,292
+2023,regular,8,FCS Coaches Poll,,17,108,Harvard,Ivy,0,234
+2023,regular,8,FCS Coaches Poll,,8,70,Idaho,Big Sky,0,418
+2023,regular,8,FCS Coaches Poll,,24,2046,Austin Peay,UAC,0,59
+2023,regular,8,FCS Coaches Poll,,21,2110,Central Arkansas,UAC,0,120
+2023,regular,8,FCS Coaches Poll,,11,107,Holy Cross,Patriot,0,365
+2023,regular,8,FCS Coaches Poll,,7,48,Delaware,CAA,0,464
+2023,regular,8,FCS Coaches Poll,,23,302,UC Davis,Big Sky,0,67
+2023,regular,8,FCS Coaches Poll,,15,2449,North Dakota State,MVFC,0,320
+2023,regular,8,FCS Coaches Poll,,25,2287,Illinois State,MVFC,0,58
+2023,regular,8,FCS Coaches Poll,,12,79,Southern Illinois,MVFC,0,349
+2023,regular,8,FCS Coaches Poll,,10,2428,North Carolina Central,MEAC,0,408
+2023,regular,8,FCS Coaches Poll,,9,155,North Dakota,MVFC,0,409
+2023,regular,8,FCS Coaches Poll,,16,233,South Dakota,MVFC,0,305
+2023,regular,8,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,8,FCS Coaches Poll,,5,2916,Incarnate Word,Southland,0,511
+2023,regular,8,FCS Coaches Poll,,4,16,Sacramento State,Big Sky,0,566
+2023,regular,8,FCS Coaches Poll,,20,236,Chattanooga,Southern,0,151
+2023,regular,8,FCS Coaches Poll,,18,50,Florida A&M,SWAC,0,227
+2023,regular,8,FCS Coaches Poll,,3,231,Furman,Southern,0,570
+2023,regular,8,FCS Coaches Poll,,6,149,Montana,Big Sky,0,495
+2023,regular,8,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,623
+2023,regular,8,FCS Coaches Poll,,22,160,New Hampshire,Coastal Athletic,0,81
+2023,regular,8,FCS Coaches Poll,,19,2630,UT Martin,Big South-OVC,0,190
+2023,regular,8,FCS Coaches Poll,,14,2717,Western Carolina,Southern,0,329
+2023,regular,8,FCS Coaches Poll,,13,2729,William & Mary,Coastal Athletic,0,335
+2023,regular,8,AP Top 25,,1,61,Georgia,SEC,43,1541
+2023,regular,8,AP Top 25,,17,2633,Tennessee,SEC,0,557
+2023,regular,8,AP Top 25,,19,99,LSU,SEC,0,493
+2023,regular,8,AP Top 25,,12,204,Oregon State,Pac-12,0,834
+2023,regular,8,AP Top 25,,18,30,USC,Pac-12,0,530
+2023,regular,8,AP Top 25,,25,26,UCLA,Pac-12,0,122
+2023,regular,8,AP Top 25,,11,333,Alabama,SEC,0,987
+2023,regular,8,AP Top 25,,13,145,Ole Miss,SEC,0,825
+2023,regular,8,AP Top 25,,9,2483,Oregon,Pac-12,0,1034
+2023,regular,8,AP Top 25,,5,264,Washington,Pac-12,2,1355
+2023,regular,8,AP Top 25,,14,254,Utah,Pac-12,0,695
+2023,regular,8,AP Top 25,,20,142,Missouri,SEC,0,365
+2023,regular,8,AP Top 25,,3,194,Ohio State,Big Ten,1,1393
+2023,regular,8,AP Top 25,,2,130,Michigan,Big Ten,16,1492
+2023,regular,8,AP Top 25,,7,213,Penn State,Big Ten,0,1253
+2023,regular,8,AP Top 25,,24,2294,Iowa,Big Ten,0,125
+2023,regular,8,AP Top 25,,8,251,Texas,Big 12,0,1098
+2023,regular,8,AP Top 25,,6,201,Oklahoma,Big 12,0,1277
+2023,regular,8,AP Top 25,,15,87,Notre Dame,FBS Independents,0,664
+2023,regular,8,AP Top 25,,23,2655,Tulane,American Athletic,0,137
+2023,regular,8,AP Top 25,,4,52,Florida State,ACC,1,1388
+2023,regular,8,AP Top 25,,21,97,Louisville,ACC,0,309
+2023,regular,8,AP Top 25,,16,150,Duke,ACC,0,593
+2023,regular,8,AP Top 25,,10,153,North Carolina,ACC,0,1011
+2023,regular,8,AP Top 25,,22,2005,Air Force,Mountain West,0,245
+2023,regular,8,Coaches Poll,,1,61,Georgia,SEC,58,1590
+2023,regular,8,Coaches Poll,,15,2633,Tennessee,SEC,0,663
+2023,regular,8,Coaches Poll,,19,99,LSU,SEC,0,482
+2023,regular,8,Coaches Poll,,13,204,Oregon State,Pac-12,0,809
+2023,regular,8,Coaches Poll,,16,30,USC,Pac-12,0,606
+2023,regular,8,Coaches Poll,,25,26,UCLA,Pac-12,0,70
+2023,regular,8,Coaches Poll,,8,333,Alabama,SEC,0,1078
+2023,regular,8,Coaches Poll,,12,145,Ole Miss,SEC,0,849
+2023,regular,8,Coaches Poll,,11,2483,Oregon,Pac-12,0,989
+2023,regular,8,Coaches Poll,,5,264,Washington,Pac-12,0,1325
+2023,regular,8,Coaches Poll,,14,254,Utah,Pac-12,0,704
+2023,regular,8,Coaches Poll,,20,142,Missouri,SEC,0,368
+2023,regular,8,Coaches Poll,,3,194,Ohio State,Big Ten,1,1429
+2023,regular,8,Coaches Poll,,2,130,Michigan,Big Ten,4,1516
+2023,regular,8,Coaches Poll,,6,213,Penn State,Big Ten,0,1302
+2023,regular,8,Coaches Poll,,23,2294,Iowa,Big Ten,0,192
+2023,regular,8,Coaches Poll,,8,251,Texas,Big 12,0,1078
+2023,regular,8,Coaches Poll,,7,201,Oklahoma,Big 12,1,1260
+2023,regular,8,Coaches Poll,,18,87,Notre Dame,FBS Independents,0,572
+2023,regular,8,Coaches Poll,,24,2655,Tulane,American Athletic,0,112
+2023,regular,8,Coaches Poll,,4,52,Florida State,ACC,0,1390
+2023,regular,8,Coaches Poll,,21,97,Louisville,ACC,0,309
+2023,regular,8,Coaches Poll,,17,150,Duke,ACC,0,590
+2023,regular,8,Coaches Poll,,10,153,North Carolina,ACC,0,1038
+2023,regular,8,Coaches Poll,,22,2005,Air Force,Mountain West,0,196
+2023,regular,8,AFCA Division III Coaches Poll,,13,216,Susquehanna,Landmark Conference,0,662
+2023,regular,8,AFCA Division III Coaches Poll,,18,175,Ithaca,Liberty League,0,376
+2023,regular,8,AFCA Division III Coaches Poll,,19,2782,SUNY Cortland,Empire 8,0,323
+2023,regular,8,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1125
+2023,regular,8,AFCA Division III Coaches Poll,,21,2810,Hardin Simmons,American Southwest,0,203
+2023,regular,8,AFCA Division III Coaches Poll,,25,2371,Mary Hardin Baylor,American Southwest,0,66
+2023,regular,8,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,8,AFCA Division III Coaches Poll,,14,396,Wheaton (IL),CCIW,0,588
+2023,regular,8,AFCA Division III Coaches Poll,,15,2800,Alma,Michigan,0,520
+2023,regular,8,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,957
+2023,regular,8,AFCA Division III Coaches Poll,,8,2740,Wisconsin La Crosse,Wisconsin,0,855
+2023,regular,8,AFCA Division III Coaches Poll,,11,2723,Wisconsin River Falls,Wisconsin,0,746
+2023,regular,8,AFCA Division III Coaches Poll,,6,2745,Wisconsin Whitewater,Wisconsin,0,898
+2023,regular,8,AFCA Division III Coaches Poll,,22,146,Grove City,Presidents',0,191
+2023,regular,8,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,889
+2023,regular,8,AFCA Division III Coaches Poll,,17,2422,Muhlenberg,Centennial,0,412
+2023,regular,8,AFCA Division III Coaches Poll,,20,452,Endicott,Commonwealth Coast,0,270
+2023,regular,8,AFCA Division III Coaches Poll,,24,2808,Delaware Valley,Mid Atlantic,0,93
+2023,regular,8,AFCA Division III Coaches Poll,,9,2600,Saint John's (MN),Minnesota,0,851
+2023,regular,8,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,188
+2023,regular,8,AFCA Division III Coaches Poll,,12,2044,Aurora,NACC,0,679
+2023,regular,8,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,0,1010
+2023,regular,8,AFCA Division III Coaches Poll,,16,2302,John Carroll,Ohio,0,504
+2023,regular,8,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1176
+2023,regular,8,AFCA Division III Coaches Poll,,10,2516,Randolph Macon,Old Dominion,0,777
+2023,regular,8,AFCA Division II Coaches Poll,,15,132,Bemidji State,Northern Sun,0,325
+2023,regular,8,AFCA Division II Coaches Poll,,17,2043,Augustana (SD),Northern Sun,0,222
+2023,regular,8,AFCA Division II Coaches Poll,,3,2364,Minnesota State,Northern Sun,0,655
+2023,regular,8,AFCA Division II Coaches Poll,,20,330,Virginia State,CIAA,1,173
+2023,regular,8,AFCA Division II Coaches Poll,,13,110254,Davenport,GLIAC,0,338
+2023,regular,8,AFCA Division II Coaches Poll,,22,2974,Shepherd,Pennsylvania State Athletic,0,131
+2023,regular,8,AFCA Division II Coaches Poll,,7,215,Slippery Rock,Pennsylvania State Athletic,0,519
+2023,regular,8,AFCA Division II Coaches Poll,,8,490,Benedict,SIAC,0,497
+2023,regular,8,AFCA Division II Coaches Poll,,23,2838,Tiffin,Great Midwest Athletic,0,97
+2023,regular,8,AFCA Division II Coaches Poll,,10,2331,Lenoir Rhyne,South Atlantic,0,451
+2023,regular,8,AFCA Division II Coaches Poll,,1,2146,Colorado School of Mines,Rocky Mountain,28,723
+2023,regular,8,AFCA Division II Coaches Poll,,12,2714,Western Colorado,Rocky Mountain,0,396
+2023,regular,8,AFCA Division II Coaches Poll,,9,2222,Ferris State,GLIAC,0,486
+2023,regular,8,AFCA Division II Coaches Poll,,4,125,Grand Valley State,GLIAC,0,618
+2023,regular,8,AFCA Division II Coaches Poll,,6,2264,Harding,Great American,0,577
+2023,regular,8,AFCA Division II Coaches Poll,,14,2888,Ouachita Baptist,Great American,0,329
+2023,regular,8,AFCA Division II Coaches Poll,,11,2292,Indianapolis,Great Lakes,0,427
+2023,regular,8,AFCA Division II Coaches Poll,,25,2654,Truman State,Great Lakes,0,62
+2023,regular,8,AFCA Division II Coaches Poll,,5,2170,Delta State,Gulf South,0,597
+2023,regular,8,AFCA Division II Coaches Poll,,19,2025,Angelo State,Lone Star,0,182
+2023,regular,8,AFCA Division II Coaches Poll,,16,2118,Central Missouri,Mid America,0,298
+2023,regular,8,AFCA Division II Coaches Poll,,24,2214,Emporia State,Mid America,0,70
+2023,regular,8,AFCA Division II Coaches Poll,,2,90,Pittsburg State,Mid America,0,691
+2023,regular,8,AFCA Division II Coaches Poll,,21,2038,Assumption,Northeast 10,0,151
+2023,regular,8,AFCA Division II Coaches Poll,,18,110242,West Florida,Gulf South,0,221
+2023,regular,7,FCS Coaches Poll,,18,108,Harvard,Ivy,0,208
+2023,regular,7,FCS Coaches Poll,,3,70,Idaho,Big Sky,0,600
+2023,regular,7,FCS Coaches Poll,,25,2110,Central Arkansas,UAC,0,52
+2023,regular,7,FCS Coaches Poll,,11,107,Holy Cross,Patriot,0,358
+2023,regular,7,FCS Coaches Poll,,8,48,Delaware,CAA,0,435
+2023,regular,7,FCS Coaches Poll,,7,2449,North Dakota State,MVFC,0,486
+2023,regular,7,FCS Coaches Poll,,13,79,Southern Illinois,MVFC,0,325
+2023,regular,7,FCS Coaches Poll,,20,2754,Youngstown State,MVFC,0,90
+2023,regular,7,FCS Coaches Poll,,9,2428,North Carolina Central,MEAC,0,394
+2023,regular,7,FCS Coaches Poll,,15,155,North Dakota,MVFC,0,312
+2023,regular,7,FCS Coaches Poll,,17,233,South Dakota,MVFC,0,246
+2023,regular,7,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,7,FCS Coaches Poll,,6,2916,Incarnate Word,Southland,0,488
+2023,regular,7,FCS Coaches Poll,,5,16,Sacramento State,Big Sky,0,519
+2023,regular,7,FCS Coaches Poll,,20,236,Chattanooga,Southern,0,90
+2023,regular,7,FCS Coaches Poll,,16,50,Florida A&M,SWAC,0,248
+2023,regular,7,FCS Coaches Poll,,4,231,Furman,Southern,0,554
+2023,regular,7,FCS Coaches Poll,,10,149,Montana,Big Sky,0,375
+2023,regular,7,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,621
+2023,regular,7,FCS Coaches Poll,,24,160,New Hampshire,Coastal Athletic,0,54
+2023,regular,7,FCS Coaches Poll,,22,227,Rhode Island,Coastal Athletic,0,83
+2023,regular,7,FCS Coaches Poll,,19,2630,UT Martin,Big South-OVC,0,177
+2023,regular,7,FCS Coaches Poll,,23,2692,Weber State,Big Sky,0,67
+2023,regular,7,FCS Coaches Poll,,14,2717,Western Carolina,Southern,0,317
+2023,regular,7,FCS Coaches Poll,,12,2729,William & Mary,Coastal Athletic,0,352
+2023,regular,7,AP Top 25,,1,61,Georgia,SEC,50,1559
+2023,regular,7,AP Top 25,,19,2633,Tennessee,SEC,0,412
+2023,regular,7,AP Top 25,,24,96,Kentucky,SEC,0,99
+2023,regular,7,AP Top 25,,23,2305,Kansas,Big 12,0,103
+2023,regular,7,AP Top 25,,22,99,LSU,SEC,0,321
+2023,regular,7,AP Top 25,,15,204,Oregon State,Pac-12,0,725
+2023,regular,7,AP Top 25,,19,265,Washington State,Pac-12,0,412
+2023,regular,7,AP Top 25,,10,30,USC,Pac-12,0,999
+2023,regular,7,AP Top 25,,18,26,UCLA,Pac-12,0,438
+2023,regular,7,AP Top 25,,11,333,Alabama,SEC,0,971
+2023,regular,7,AP Top 25,,13,145,Ole Miss,SEC,0,748
+2023,regular,7,AP Top 25,,8,2483,Oregon,Pac-12,0,1150
+2023,regular,7,AP Top 25,,7,264,Washington,Pac-12,0,1239
+2023,regular,7,AP Top 25,,16,254,Utah,Pac-12,0,567
+2023,regular,7,AP Top 25,,3,194,Ohio State,Big Ten,1,1408
+2023,regular,7,AP Top 25,,2,130,Michigan,Big Ten,11,1489
+2023,regular,7,AP Top 25,,6,213,Penn State,Big Ten,0,1273
+2023,regular,7,AP Top 25,,9,251,Texas,Big 12,0,1052
+2023,regular,7,AP Top 25,,5,201,Oklahoma,Big 12,0,1278
+2023,regular,7,AP Top 25,,21,87,Notre Dame,FBS Independents,0,374
+2023,regular,7,AP Top 25,,4,52,Florida State,ACC,1,1389
+2023,regular,7,AP Top 25,,14,97,Louisville,ACC,0,731
+2023,regular,7,AP Top 25,,17,150,Duke,ACC,0,479
+2023,regular,7,AP Top 25,,12,153,North Carolina,ACC,0,894
+2023,regular,7,AP Top 25,,25,2390,Miami,ACC,0,74
+2023,regular,7,Coaches Poll,,1,61,Georgia,SEC,61,1597
+2023,regular,7,Coaches Poll,,17,2633,Tennessee,SEC,0,587
+2023,regular,7,Coaches Poll,,23,96,Kentucky,SEC,0,159
+2023,regular,7,Coaches Poll,,24,2305,Kansas,Big 12,0,120
+2023,regular,7,Coaches Poll,,20,99,LSU,SEC,0,355
+2023,regular,7,Coaches Poll,,14,204,Oregon State,Pac-12,0,713
+2023,regular,7,Coaches Poll,,19,265,Washington State,Pac-12,0,370
+2023,regular,7,Coaches Poll,,9,30,USC,Pac-12,0,1121
+2023,regular,7,Coaches Poll,,22,26,UCLA,Pac-12,0,276
+2023,regular,7,Coaches Poll,,10,333,Alabama,SEC,0,1025
+2023,regular,7,Coaches Poll,,13,145,Ole Miss,SEC,0,764
+2023,regular,7,Coaches Poll,,8,2483,Oregon,Pac-12,0,1168
+2023,regular,7,Coaches Poll,,6,264,Washington,Pac-12,1,1246
+2023,regular,7,Coaches Poll,,16,254,Utah,Pac-12,0,600
+2023,regular,7,Coaches Poll,,25,142,Missouri,SEC,0,78
+2023,regular,7,Coaches Poll,,3,194,Ohio State,Big Ten,2,1443
+2023,regular,7,Coaches Poll,,2,130,Michigan,Big Ten,0,1512
+2023,regular,7,Coaches Poll,,5,213,Penn State,Big Ten,0,1300
+2023,regular,7,Coaches Poll,,11,251,Texas,Big 12,0,982
+2023,regular,7,Coaches Poll,,7,201,Oklahoma,Big 12,0,1200
+2023,regular,7,Coaches Poll,,21,87,Notre Dame,FBS Independents,0,324
+2023,regular,7,Coaches Poll,,4,52,Florida State,ACC,0,1411
+2023,regular,7,Coaches Poll,,15,97,Louisville,ACC,0,651
+2023,regular,7,Coaches Poll,,18,150,Duke,ACC,0,451
+2023,regular,7,Coaches Poll,,12,153,North Carolina,ACC,0,912
+2023,regular,7,AFCA Division III Coaches Poll,,13,216,Susquehanna,Landmark Conference,0,671
+2023,regular,7,AFCA Division III Coaches Poll,,25,143,Washington St. Louis,CCIW,0,54
+2023,regular,7,AFCA Division III Coaches Poll,,18,175,Ithaca,Liberty League,0,384
+2023,regular,7,AFCA Division III Coaches Poll,,19,2782,SUNY Cortland,Empire 8,0,346
+2023,regular,7,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1118
+2023,regular,7,AFCA Division III Coaches Poll,,21,2810,Hardin Simmons,American Southwest,0,230
+2023,regular,7,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,7,AFCA Division III Coaches Poll,,14,396,Wheaton (IL),CCIW,0,570
+2023,regular,7,AFCA Division III Coaches Poll,,15,2800,Alma,Michigan,0,516
+2023,regular,7,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,934
+2023,regular,7,AFCA Division III Coaches Poll,,9,2740,Wisconsin La Crosse,Wisconsin,0,809
+2023,regular,7,AFCA Division III Coaches Poll,,4,2723,Wisconsin River Falls,Wisconsin,0,1071
+2023,regular,7,AFCA Division III Coaches Poll,,11,2745,Wisconsin Whitewater,Wisconsin,0,746
+2023,regular,7,AFCA Division III Coaches Poll,,23,146,Grove City,Presidents',0,149
+2023,regular,7,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,882
+2023,regular,7,AFCA Division III Coaches Poll,,17,2422,Muhlenberg,Centennial,0,417
+2023,regular,7,AFCA Division III Coaches Poll,,20,452,Endicott,Commonwealth Coast,0,270
+2023,regular,7,AFCA Division III Coaches Poll,,24,2808,Delaware Valley,Mid Atlantic,0,122
+2023,regular,7,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,823
+2023,regular,7,AFCA Division III Coaches Poll,,22,83,DePauw,North Coast,0,180
+2023,regular,7,AFCA Division III Coaches Poll,,12,2044,Aurora,NACC,0,704
+2023,regular,7,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,0,983
+2023,regular,7,AFCA Division III Coaches Poll,,16,2302,John Carroll,Ohio,0,444
+2023,regular,7,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1175
+2023,regular,7,AFCA Division III Coaches Poll,,10,2516,Randolph Macon,Old Dominion,0,790
+2023,regular,7,AFCA Division II Coaches Poll,,15,132,Bemidji State,Northern Sun,0,329
+2023,regular,7,AFCA Division II Coaches Poll,,22,2043,Augustana (SD),Northern Sun,0,103
+2023,regular,7,AFCA Division II Coaches Poll,,4,2364,Minnesota State,Northern Sun,0,639
+2023,regular,7,AFCA Division II Coaches Poll,,24,330,Virginia State,CIAA,0,83
+2023,regular,7,AFCA Division II Coaches Poll,,16,110254,Davenport,GLIAC,0,305
+2023,regular,7,AFCA Division II Coaches Poll,,23,2974,Shepherd,Pennsylvania State Athletic,0,98
+2023,regular,7,AFCA Division II Coaches Poll,,10,215,Slippery Rock,Pennsylvania State Athletic,0,476
+2023,regular,7,AFCA Division II Coaches Poll,,11,490,Benedict,SIAC,1,420
+2023,regular,7,AFCA Division II Coaches Poll,,12,2331,Lenoir Rhyne,South Atlantic,0,384
+2023,regular,7,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,3,720
+2023,regular,7,AFCA Division II Coaches Poll,,14,2714,Western Colorado,Rocky Mountain,0,358
+2023,regular,7,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,27,747
+2023,regular,7,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,566
+2023,regular,7,AFCA Division II Coaches Poll,,9,2264,Harding,Great American,0,525
+2023,regular,7,AFCA Division II Coaches Poll,,18,2271,Henderson State,Great American,0,180
+2023,regular,7,AFCA Division II Coaches Poll,,5,2888,Ouachita Baptist,Great American,0,622
+2023,regular,7,AFCA Division II Coaches Poll,,13,2292,Indianapolis,Great Lakes,0,373
+2023,regular,7,AFCA Division II Coaches Poll,,19,2654,Truman State,Great Lakes,0,163
+2023,regular,7,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,556
+2023,regular,7,AFCA Division II Coaches Poll,,20,2025,Angelo State,Lone Star,0,127
+2023,regular,7,AFCA Division II Coaches Poll,,17,2118,Central Missouri,Mid America,0,266
+2023,regular,7,AFCA Division II Coaches Poll,,25,2214,Emporia State,Mid America,0,79
+2023,regular,7,AFCA Division II Coaches Poll,,3,90,Pittsburg State,Mid America,0,667
+2023,regular,7,AFCA Division II Coaches Poll,,21,2038,Assumption,Northeast 10,0,109
+2023,regular,7,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,583
+2023,regular,6,FCS Coaches Poll,,19,108,Harvard,Ivy,0,200
+2023,regular,6,FCS Coaches Poll,,3,70,Idaho,Big Sky,0,595
+2023,regular,6,FCS Coaches Poll,,12,107,Holy Cross,Patriot,0,333
+2023,regular,6,FCS Coaches Poll,,10,48,Delaware,CAA,0,390
+2023,regular,6,FCS Coaches Poll,,18,302,UC Davis,Big Sky,0,215
+2023,regular,6,FCS Coaches Poll,,8,2449,North Dakota State,MVFC,0,497
+2023,regular,6,FCS Coaches Poll,,22,2287,Illinois State,MVFC,0,62
+2023,regular,6,FCS Coaches Poll,,5,79,Southern Illinois,MVFC,0,514
+2023,regular,6,FCS Coaches Poll,,11,2428,North Carolina Central,MEAC,0,336
+2023,regular,6,FCS Coaches Poll,,15,155,North Dakota,MVFC,0,244
+2023,regular,6,FCS Coaches Poll,,21,233,South Dakota,MVFC,0,100
+2023,regular,6,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,6,FCS Coaches Poll,,6,2916,Incarnate Word,Southland,0,509
+2023,regular,6,FCS Coaches Poll,,7,16,Sacramento State,Big Sky,0,505
+2023,regular,6,FCS Coaches Poll,,20,236,Chattanooga,Southern,0,188
+2023,regular,6,FCS Coaches Poll,,25,2197,Eastern Illinois,Big South-OVC,0,45
+2023,regular,6,FCS Coaches Poll,,16,50,Florida A&M,SWAC,0,234
+2023,regular,6,FCS Coaches Poll,,4,231,Furman,Southern,0,533
+2023,regular,6,FCS Coaches Poll,,13,149,Montana,Big Sky,0,297
+2023,regular,6,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,621
+2023,regular,6,FCS Coaches Poll,,24,160,New Hampshire,Coastal Athletic,0,51
+2023,regular,6,FCS Coaches Poll,,25,227,Rhode Island,Coastal Athletic,0,45
+2023,regular,6,FCS Coaches Poll,,23,2630,UT Martin,Big South-OVC,0,60
+2023,regular,6,FCS Coaches Poll,,14,2692,Weber State,Big Sky,0,292
+2023,regular,6,FCS Coaches Poll,,17,2717,Western Carolina,Southern,0,228
+2023,regular,6,FCS Coaches Poll,,9,2729,William & Mary,Coastal Athletic,0,393
+2023,regular,6,AP Top 25,,1,61,Georgia,SEC,35,1501
+2023,regular,6,AP Top 25,,22,2633,Tennessee,SEC,0,306
+2023,regular,6,AP Top 25,,20,96,Kentucky,SEC,0,344
+2023,regular,6,AP Top 25,,23,99,LSU,SEC,0,149
+2023,regular,6,AP Top 25,,15,204,Oregon State,Pac-12,0,633
+2023,regular,6,AP Top 25,,13,265,Washington State,Pac-12,0,765
+2023,regular,6,AP Top 25,,9,30,USC,Pac-12,0,1077
+2023,regular,6,AP Top 25,,11,333,Alabama,SEC,0,921
+2023,regular,6,AP Top 25,,16,145,Ole Miss,SEC,0,616
+2023,regular,6,AP Top 25,,8,2483,Oregon,Pac-12,0,1113
+2023,regular,6,AP Top 25,,7,264,Washington,Pac-12,0,1213
+2023,regular,6,AP Top 25,,18,254,Utah,Pac-12,0,454
+2023,regular,6,AP Top 25,,21,142,Missouri,SEC,0,329
+2023,regular,6,AP Top 25,,4,194,Ohio State,Big Ten,1,1357
+2023,regular,6,AP Top 25,,2,130,Michigan,Big Ten,12,1436
+2023,regular,6,AP Top 25,,6,213,Penn State,Big Ten,0,1227
+2023,regular,6,AP Top 25,,3,251,Texas,Big 12,10,1426
+2023,regular,6,AP Top 25,,12,201,Oklahoma,Big 12,0,840
+2023,regular,6,AP Top 25,,10,87,Notre Dame,FBS Independents,0,975
+2023,regular,6,AP Top 25,,5,52,Florida State,ACC,4,1336
+2023,regular,6,AP Top 25,,25,97,Louisville,ACC,0,90
+2023,regular,6,AP Top 25,,19,150,Duke,ACC,0,384
+2023,regular,6,AP Top 25,,14,153,North Carolina,ACC,0,726
+2023,regular,6,AP Top 25,,17,2390,Miami,ACC,0,589
+2023,regular,6,AP Top 25,,24,278,Fresno State,Mountain West,0,130
+2023,regular,6,Coaches Poll,,1,61,Georgia,SEC,59,1589
+2023,regular,6,Coaches Poll,,18,2633,Tennessee,SEC,0,490
+2023,regular,6,Coaches Poll,,20,96,Kentucky,SEC,0,356
+2023,regular,6,Coaches Poll,,23,99,LSU,SEC,0,169
+2023,regular,6,Coaches Poll,,16,204,Oregon State,Pac-12,0,606
+2023,regular,6,Coaches Poll,,14,265,Washington State,Pac-12,0,711
+2023,regular,6,Coaches Poll,,7,30,USC,Pac-12,0,1227
+2023,regular,6,Coaches Poll,,10,333,Alabama,SEC,0,996
+2023,regular,6,Coaches Poll,,15,145,Ole Miss,SEC,0,617
+2023,regular,6,Coaches Poll,,9,2483,Oregon,Pac-12,0,1118
+2023,regular,6,Coaches Poll,,8,264,Washington,Pac-12,1,1199
+2023,regular,6,Coaches Poll,,19,254,Utah,Pac-12,0,428
+2023,regular,6,Coaches Poll,,22,142,Missouri,SEC,0,283
+2023,regular,6,Coaches Poll,,3,194,Ohio State,Big Ten,2,1405
+2023,regular,6,Coaches Poll,,2,130,Michigan,Big Ten,1,1503
+2023,regular,6,Coaches Poll,,6,213,Penn State,Big Ten,0,1241
+2023,regular,6,Coaches Poll,,4,251,Texas,Big 12,1,1381
+2023,regular,6,Coaches Poll,,12,201,Oklahoma,Big 12,0,888
+2023,regular,6,Coaches Poll,,11,87,Notre Dame,FBS Independents,0,925
+2023,regular,6,Coaches Poll,,5,52,Florida State,ACC,0,1374
+2023,regular,6,Coaches Poll,,25,97,Louisville,ACC,0,99
+2023,regular,6,Coaches Poll,,21,150,Duke,ACC,0,319
+2023,regular,6,Coaches Poll,,13,153,North Carolina,ACC,0,795
+2023,regular,6,Coaches Poll,,17,2390,Miami,ACC,0,566
+2023,regular,6,Coaches Poll,,24,278,Fresno State,Mountain West,0,144
+2023,regular,6,AFCA Division III Coaches Poll,,12,216,Susquehanna,Landmark Conference,0,660
+2023,regular,6,AFCA Division III Coaches Poll,,18,175,Ithaca,Liberty League,0,361
+2023,regular,6,AFCA Division III Coaches Poll,,19,2782,SUNY Cortland,Empire 8,0,305
+2023,regular,6,AFCA Division III Coaches Poll,,4,2685,Wartburg,American Rivers,0,1068
+2023,regular,6,AFCA Division III Coaches Poll,,20,2810,Hardin Simmons,American Southwest,0,271
+2023,regular,6,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,6,AFCA Division III Coaches Poll,,13,396,Wheaton (IL),CCIW,0,573
+2023,regular,6,AFCA Division III Coaches Poll,,15,2800,Alma,Michigan,0,549
+2023,regular,6,AFCA Division III Coaches Poll,,7,386,Trinity (TX),Southern Athletic,0,904
+2023,regular,6,AFCA Division III Coaches Poll,,14,2740,Wisconsin La Crosse,Wisconsin,0,555
+2023,regular,6,AFCA Division III Coaches Poll,,5,2723,Wisconsin River Falls,Wisconsin,0,1017
+2023,regular,6,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,0,1128
+2023,regular,6,AFCA Division III Coaches Poll,,25,146,Grove City,Presidents',0,94
+2023,regular,6,AFCA Division III Coaches Poll,,8,118,Johns Hopkins,Centennial,0,833
+2023,regular,6,AFCA Division III Coaches Poll,,17,2422,Muhlenberg,Centennial,0,403
+2023,regular,6,AFCA Division III Coaches Poll,,21,452,Endicott,Commonwealth Coast,0,242
+2023,regular,6,AFCA Division III Coaches Poll,,22,390,Utica,Empire 8,0,170
+2023,regular,6,AFCA Division III Coaches Poll,,24,2808,Delaware Valley,Mid Atlantic,0,106
+2023,regular,6,AFCA Division III Coaches Poll,,9,2600,Saint John's (MN),Minnesota,0,807
+2023,regular,6,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,132
+2023,regular,6,AFCA Division III Coaches Poll,,11,2044,Aurora,NACC,0,703
+2023,regular,6,AFCA Division III Coaches Poll,,6,203,Linfield,Northwest,0,964
+2023,regular,6,AFCA Division III Coaches Poll,,16,2302,John Carroll,Ohio,0,473
+2023,regular,6,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1168
+2023,regular,6,AFCA Division III Coaches Poll,,10,2516,Randolph Macon,Old Dominion,0,773
+2023,regular,6,AFCA Division II Coaches Poll,,14,132,Bemidji State,Northern Sun,0,352
+2023,regular,6,AFCA Division II Coaches Poll,,17,134,Minnesota Duluth,Northern Sun,0,272
+2023,regular,6,AFCA Division II Coaches Poll,,4,2364,Minnesota State,Northern Sun,0,633
+2023,regular,6,AFCA Division II Coaches Poll,,16,110254,Davenport,GLIAC,0,275
+2023,regular,6,AFCA Division II Coaches Poll,,25,2974,Shepherd,Pennsylvania State Athletic,0,54
+2023,regular,6,AFCA Division II Coaches Poll,,10,215,Slippery Rock,Pennsylvania State Athletic,0,469
+2023,regular,6,AFCA Division II Coaches Poll,,11,490,Benedict,SIAC,0,418
+2023,regular,6,AFCA Division II Coaches Poll,,13,2331,Lenoir Rhyne,South Atlantic,0,359
+2023,regular,6,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,3,721
+2023,regular,6,AFCA Division II Coaches Poll,,15,2714,Western Colorado,Rocky Mountain,0,344
+2023,regular,6,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,26,745
+2023,regular,6,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,579
+2023,regular,6,AFCA Division II Coaches Poll,,9,2264,Harding,Great American,0,501
+2023,regular,6,AFCA Division II Coaches Poll,,22,2271,Henderson State,Great American,0,90
+2023,regular,6,AFCA Division II Coaches Poll,,5,2888,Ouachita Baptist,Great American,0,610
+2023,regular,6,AFCA Division II Coaches Poll,,12,2292,Indianapolis,Great Lakes,0,394
+2023,regular,6,AFCA Division II Coaches Poll,,24,2654,Truman State,Great Lakes,0,75
+2023,regular,6,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,548
+2023,regular,6,AFCA Division II Coaches Poll,,19,2673,Valdosta State,Gulf South,0,186
+2023,regular,6,AFCA Division II Coaches Poll,,21,2025,Angelo State,Lone Star,0,131
+2023,regular,6,AFCA Division II Coaches Poll,,18,2118,Central Missouri,Mid America,0,208
+2023,regular,6,AFCA Division II Coaches Poll,,20,2214,Emporia State,Mid America,0,156
+2023,regular,6,AFCA Division II Coaches Poll,,3,90,Pittsburg State,Mid America,0,688
+2023,regular,6,AFCA Division II Coaches Poll,,23,2038,Assumption,Northeast 10,0,80
+2023,regular,6,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,590
+2023,regular,5,FCS Coaches Poll,,24,108,Harvard,Ivy,0,81
+2023,regular,5,FCS Coaches Poll,,6,70,Idaho,Big Sky,0,505
+2023,regular,5,FCS Coaches Poll,,15,2230,Fordham,Patriot,0,241
+2023,regular,5,FCS Coaches Poll,,5,107,Holy Cross,Patriot,0,528
+2023,regular,5,FCS Coaches Poll,,12,48,Delaware,CAA,0,364
+2023,regular,5,FCS Coaches Poll,,20,302,UC Davis,Big Sky,0,123
+2023,regular,5,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,624
+2023,regular,5,FCS Coaches Poll,,10,79,Southern Illinois,MVFC,0,409
+2023,regular,5,FCS Coaches Poll,,19,2754,Youngstown State,MVFC,0,149
+2023,regular,5,FCS Coaches Poll,,13,2428,North Carolina Central,MEAC,0,282
+2023,regular,5,FCS Coaches Poll,,11,155,North Dakota,MVFC,0,373
+2023,regular,5,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,5,FCS Coaches Poll,,8,2916,Incarnate Word,Southland,0,456
+2023,regular,5,FCS Coaches Poll,,9,16,Sacramento State,Big Sky,0,453
+2023,regular,5,FCS Coaches Poll,,22,236,Chattanooga,Southern,0,110
+2023,regular,5,FCS Coaches Poll,,25,331,Eastern Washington,Big Sky,0,70
+2023,regular,5,FCS Coaches Poll,,18,50,Florida A&M,SWAC,0,177
+2023,regular,5,FCS Coaches Poll,,7,231,Furman,Southern,0,477
+2023,regular,5,FCS Coaches Poll,,16,149,Montana,Big Sky,0,237
+2023,regular,5,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,593
+2023,regular,5,FCS Coaches Poll,,17,160,New Hampshire,Coastal Athletic,0,223
+2023,regular,5,FCS Coaches Poll,,23,222,Villanova,Coastal Athletic,0,109
+2023,regular,5,FCS Coaches Poll,,14,2692,Weber State,Big Sky,0,254
+2023,regular,5,FCS Coaches Poll,,21,2717,Western Carolina,Southern,0,119
+2023,regular,5,FCS Coaches Poll,,4,2729,William & Mary,Coastal Athletic,0,558
+2023,regular,5,AP Top 25,,1,61,Georgia,SEC,55,1562
+2023,regular,5,AP Top 25,,22,57,Florida,SEC,0,235
+2023,regular,5,AP Top 25,,21,2633,Tennessee,SEC,0,260
+2023,regular,5,AP Top 25,,24,2305,Kansas,Big 12,0,132
+2023,regular,5,AP Top 25,,13,99,LSU,SEC,0,813
+2023,regular,5,AP Top 25,,19,204,Oregon State,Pac-12,0,366
+2023,regular,5,AP Top 25,,16,265,Washington State,Pac-12,0,652
+2023,regular,5,AP Top 25,,8,30,USC,Pac-12,0,1169
+2023,regular,5,AP Top 25,,12,333,Alabama,SEC,0,862
+2023,regular,5,AP Top 25,,20,145,Ole Miss,SEC,0,349
+2023,regular,5,AP Top 25,,9,2483,Oregon,Pac-12,0,1076
+2023,regular,5,AP Top 25,,7,264,Washington,Pac-12,1,1228
+2023,regular,5,AP Top 25,,10,254,Utah,Pac-12,0,981
+2023,regular,5,AP Top 25,,23,142,Missouri,SEC,0,197
+2023,regular,5,AP Top 25,,4,194,Ohio State,Big Ten,1,1370
+2023,regular,5,AP Top 25,,2,130,Michigan,Big Ten,1,1445
+2023,regular,5,AP Top 25,,6,213,Penn State,Big Ten,0,1244
+2023,regular,5,AP Top 25,,3,251,Texas,Big 12,2,1401
+2023,regular,5,AP Top 25,,14,201,Oklahoma,Big 12,0,716
+2023,regular,5,AP Top 25,,11,87,Notre Dame,FBS Independents,0,904
+2023,regular,5,AP Top 25,,5,52,Florida State,ACC,3,1351
+2023,regular,5,AP Top 25,,17,150,Duke,ACC,0,648
+2023,regular,5,AP Top 25,,15,153,North Carolina,ACC,0,659
+2023,regular,5,AP Top 25,,18,2390,Miami,ACC,0,523
+2023,regular,5,AP Top 25,,25,278,Fresno State,Mountain West,0,64
+2023,regular,5,Coaches Poll,,1,61,Georgia,SEC,61,1592
+2023,regular,5,Coaches Poll,,23,57,Florida,SEC,0,134
+2023,regular,5,Coaches Poll,,19,2633,Tennessee,SEC,0,404
+2023,regular,5,Coaches Poll,,25,2306,Kansas State,Big 12,0,109
+2023,regular,5,Coaches Poll,,24,2305,Kansas,Big 12,0,120
+2023,regular,5,Coaches Poll,,12,99,LSU,SEC,0,844
+2023,regular,5,Coaches Poll,,21,204,Oregon State,Pac-12,0,293
+2023,regular,5,Coaches Poll,,17,265,Washington State,Pac-12,0,555
+2023,regular,5,Coaches Poll,,6,30,USC,Pac-12,0,1288
+2023,regular,5,Coaches Poll,,11,333,Alabama,SEC,0,930
+2023,regular,5,Coaches Poll,,20,145,Ole Miss,SEC,0,305
+2023,regular,5,Coaches Poll,,9,2483,Oregon,Pac-12,0,1071
+2023,regular,5,Coaches Poll,,8,264,Washington,Pac-12,1,1194
+2023,regular,5,Coaches Poll,,10,254,Utah,Pac-12,0,1010
+2023,regular,5,Coaches Poll,,22,142,Missouri,SEC,0,140
+2023,regular,5,Coaches Poll,,3,194,Ohio State,Big Ten,2,1414
+2023,regular,5,Coaches Poll,,2,130,Michigan,Big Ten,0,1495
+2023,regular,5,Coaches Poll,,7,213,Penn State,Big Ten,0,1225
+2023,regular,5,Coaches Poll,,5,251,Texas,Big 12,0,1336
+2023,regular,5,Coaches Poll,,14,201,Oklahoma,Big 12,0,784
+2023,regular,5,Coaches Poll,,13,87,Notre Dame,FBS Independents,0,837
+2023,regular,5,Coaches Poll,,4,52,Florida State,ACC,0,1390
+2023,regular,5,Coaches Poll,,16,150,Duke,ACC,0,605
+2023,regular,5,Coaches Poll,,15,153,North Carolina,ACC,0,698
+2023,regular,5,Coaches Poll,,18,2390,Miami,ACC,0,485
+2023,regular,5,AFCA Division III Coaches Poll,,13,216,Susquehanna,Landmark Conference,0,599
+2023,regular,5,AFCA Division III Coaches Poll,,18,175,Ithaca,Liberty League,0,307
+2023,regular,5,AFCA Division III Coaches Poll,,20,2782,SUNY Cortland,Empire 8,0,296
+2023,regular,5,AFCA Division III Coaches Poll,,4,2685,Wartburg,American Rivers,0,1088
+2023,regular,5,AFCA Division III Coaches Poll,,19,2810,Hardin Simmons,American Southwest,0,304
+2023,regular,5,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,48,1224
+2023,regular,5,AFCA Division III Coaches Poll,,8,396,Wheaton (IL),CCIW,0,846
+2023,regular,5,AFCA Division III Coaches Poll,,15,2800,Alma,Michigan,0,491
+2023,regular,5,AFCA Division III Coaches Poll,,7,386,Trinity (TX),Southern Athletic,0,887
+2023,regular,5,AFCA Division III Coaches Poll,,14,2740,Wisconsin La Crosse,Wisconsin,0,569
+2023,regular,5,AFCA Division III Coaches Poll,,21,271,Wisconsin Oshkosh,Wisconsin,0,241
+2023,regular,5,AFCA Division III Coaches Poll,,5,2723,Wisconsin River Falls,Wisconsin,0,1005
+2023,regular,5,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,0,1118
+2023,regular,5,AFCA Division III Coaches Poll,,10,118,Johns Hopkins,Centennial,0,800
+2023,regular,5,AFCA Division III Coaches Poll,,17,2422,Muhlenberg,Centennial,0,381
+2023,regular,5,AFCA Division III Coaches Poll,,22,452,Endicott,Commonwealth Coast,0,139
+2023,regular,5,AFCA Division III Coaches Poll,,23,390,Utica,Empire 8,0,131
+2023,regular,5,AFCA Division III Coaches Poll,,24,2808,Delaware Valley,Mid Atlantic,0,120
+2023,regular,5,AFCA Division III Coaches Poll,,9,2600,Saint John's (MN),Minnesota,0,806
+2023,regular,5,AFCA Division III Coaches Poll,,25,83,DePauw,North Coast,0,112
+2023,regular,5,AFCA Division III Coaches Poll,,12,2044,Aurora,NACC,0,665
+2023,regular,5,AFCA Division III Coaches Poll,,6,203,Linfield,Northwest,0,947
+2023,regular,5,AFCA Division III Coaches Poll,,16,2302,John Carroll,Ohio,0,420
+2023,regular,5,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1169
+2023,regular,5,AFCA Division III Coaches Poll,,11,2516,Randolph Macon,Old Dominion,0,735
+2023,regular,5,AFCA Division II Coaches Poll,,9,132,Bemidji State,Northern Sun,0,494
+2023,regular,5,AFCA Division II Coaches Poll,,19,134,Minnesota Duluth,Northern Sun,0,166
+2023,regular,5,AFCA Division II Coaches Poll,,4,2364,Minnesota State,Northern Sun,0,614
+2023,regular,5,AFCA Division II Coaches Poll,,18,110254,Davenport,GLIAC,0,201
+2023,regular,5,AFCA Division II Coaches Poll,,25,2974,Shepherd,Pennsylvania State Athletic,0,52
+2023,regular,5,AFCA Division II Coaches Poll,,12,215,Slippery Rock,Pennsylvania State Athletic,0,408
+2023,regular,5,AFCA Division II Coaches Poll,,13,490,Benedict,SIAC,0,367
+2023,regular,5,AFCA Division II Coaches Poll,,15,2331,Lenoir Rhyne,South Atlantic,0,299
+2023,regular,5,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,6,702
+2023,regular,5,AFCA Division II Coaches Poll,,17,2714,Western Colorado,Rocky Mountain,0,277
+2023,regular,5,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,23,715
+2023,regular,5,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,557
+2023,regular,5,AFCA Division II Coaches Poll,,10,2264,Harding,Great American,0,468
+2023,regular,5,AFCA Division II Coaches Poll,,24,2271,Henderson State,Great American,0,53
+2023,regular,5,AFCA Division II Coaches Poll,,5,2888,Ouachita Baptist,Great American,0,612
+2023,regular,5,AFCA Division II Coaches Poll,,14,2292,Indianapolis,Great Lakes,0,331
+2023,regular,5,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,526
+2023,regular,5,AFCA Division II Coaches Poll,,22,2673,Valdosta State,Gulf South,0,83
+2023,regular,5,AFCA Division II Coaches Poll,,20,2025,Angelo State,Lone Star,0,143
+2023,regular,5,AFCA Division II Coaches Poll,,16,2658,Texas A&M-Kingsville,Lone Star,0,290
+2023,regular,5,AFCA Division II Coaches Poll,,21,2118,Central Missouri,Mid America,0,113
+2023,regular,5,AFCA Division II Coaches Poll,,11,2214,Emporia State,Mid America,0,444
+2023,regular,5,AFCA Division II Coaches Poll,,3,90,Pittsburg State,Mid America,0,667
+2023,regular,5,AFCA Division II Coaches Poll,,23,2038,Assumption,Northeast 10,0,68
+2023,regular,5,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,559
+2023,regular,4,FCS Coaches Poll,,25,108,Harvard,Ivy,0,42
+2023,regular,4,FCS Coaches Poll,,10,70,Idaho,Big Sky,0,375
+2023,regular,4,FCS Coaches Poll,,22,2230,Fordham,Patriot,0,133
+2023,regular,4,FCS Coaches Poll,,6,107,Holy Cross,Patriot,0,531
+2023,regular,4,FCS Coaches Poll,,16,48,Delaware,CAA,0,222
+2023,regular,4,FCS Coaches Poll,,15,302,UC Davis,Big Sky,0,275
+2023,regular,4,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,624
+2023,regular,4,FCS Coaches Poll,,13,79,Southern Illinois,MVFC,0,331
+2023,regular,4,FCS Coaches Poll,,24,2754,Youngstown State,MVFC,0,98
+2023,regular,4,FCS Coaches Poll,,19,2428,North Carolina Central,MEAC,0,159
+2023,regular,4,FCS Coaches Poll,,14,155,North Dakota,MVFC,0,296
+2023,regular,4,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,4,FCS Coaches Poll,,21,2382,Mercer,Southern,0,150
+2023,regular,4,FCS Coaches Poll,,9,2916,Incarnate Word,Southland,0,421
+2023,regular,4,FCS Coaches Poll,,17,2535,Samford,Southern,0,212
+2023,regular,4,FCS Coaches Poll,,4,16,Sacramento State,Big Sky,0,556
+2023,regular,4,FCS Coaches Poll,,23,50,Florida A&M,SWAC,0,121
+2023,regular,4,FCS Coaches Poll,,7,231,Furman,Southern,0,449
+2023,regular,4,FCS Coaches Poll,,11,149,Montana,Big Sky,0,353
+2023,regular,4,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,580
+2023,regular,4,FCS Coaches Poll,,12,160,New Hampshire,Coastal Athletic,0,349
+2023,regular,4,FCS Coaches Poll,,18,227,Rhode Island,Coastal Athletic,0,211
+2023,regular,4,FCS Coaches Poll,,20,2546,Southeast Missouri State,Big South-OVC,0,153
+2023,regular,4,FCS Coaches Poll,,8,2692,Weber State,Big Sky,0,435
+2023,regular,4,FCS Coaches Poll,,5,2729,William & Mary,Coastal Athletic,0,549
+2023,regular,4,AP Top 25,,1,61,Georgia,SEC,57,1566
+2023,regular,4,AP Top 25,,25,57,Florida,SEC,0,103
+2023,regular,4,AP Top 25,,23,2633,Tennessee,SEC,0,198
+2023,regular,4,AP Top 25,,12,99,LSU,SEC,0,805
+2023,regular,4,AP Top 25,,14,204,Oregon State,Pac-12,0,715
+2023,regular,4,AP Top 25,,21,265,Washington State,Pac-12,0,278
+2023,regular,4,AP Top 25,,5,30,USC,Pac-12,0,1296
+2023,regular,4,AP Top 25,,22,26,UCLA,Pac-12,0,204
+2023,regular,4,AP Top 25,,13,333,Alabama,SEC,0,796
+2023,regular,4,AP Top 25,,15,145,Ole Miss,SEC,0,657
+2023,regular,4,AP Top 25,,10,2483,Oregon,Pac-12,0,942
+2023,regular,4,AP Top 25,,8,264,Washington,Pac-12,0,1194
+2023,regular,4,AP Top 25,,11,254,Utah,Pac-12,0,921
+2023,regular,4,AP Top 25,,19,38,Colorado,Pac-12,0,509
+2023,regular,4,AP Top 25,,6,194,Ohio State,Big Ten,0,1291
+2023,regular,4,AP Top 25,,2,130,Michigan,Big Ten,2,1481
+2023,regular,4,AP Top 25,,7,213,Penn State,Big Ten,0,1217
+2023,regular,4,AP Top 25,,24,2294,Iowa,Big Ten,0,125
+2023,regular,4,AP Top 25,,3,251,Texas,Big 12,3,1380
+2023,regular,4,AP Top 25,,16,201,Oklahoma,Big 12,0,606
+2023,regular,4,AP Top 25,,9,87,Notre Dame,FBS Independents,0,1066
+2023,regular,4,AP Top 25,,4,52,Florida State,ACC,1,1378
+2023,regular,4,AP Top 25,,18,150,Duke,ACC,0,530
+2023,regular,4,AP Top 25,,17,153,North Carolina,ACC,0,567
+2023,regular,4,AP Top 25,,20,2390,Miami,ACC,0,359
+2023,regular,4,Coaches Poll,,1,61,Georgia,SEC,62,1598
+2023,regular,4,Coaches Poll,,20,2633,Tennessee,SEC,0,362
+2023,regular,4,Coaches Poll,,13,99,LSU,SEC,0,808
+2023,regular,4,Coaches Poll,,15,204,Oregon State,Pac-12,0,660
+2023,regular,4,Coaches Poll,,24,265,Washington State,Pac-12,0,160
+2023,regular,4,Coaches Poll,,5,30,USC,Pac-12,0,1325
+2023,regular,4,Coaches Poll,,25,26,UCLA,Pac-12,0,156
+2023,regular,4,Coaches Poll,,12,333,Alabama,SEC,0,886
+2023,regular,4,Coaches Poll,,16,145,Ole Miss,SEC,0,602
+2023,regular,4,Coaches Poll,,11,2483,Oregon,Pac-12,0,946
+2023,regular,4,Coaches Poll,,8,264,Washington,Pac-12,0,1164
+2023,regular,4,Coaches Poll,,10,254,Utah,Pac-12,0,967
+2023,regular,4,Coaches Poll,,19,38,Colorado,Pac-12,0,435
+2023,regular,4,Coaches Poll,,4,194,Ohio State,Big Ten,1,1394
+2023,regular,4,Coaches Poll,,2,130,Michigan,Big Ten,1,1514
+2023,regular,4,Coaches Poll,,7,213,Penn State,Big Ten,0,1224
+2023,regular,4,Coaches Poll,,22,2294,Iowa,Big Ten,0,206
+2023,regular,4,Coaches Poll,,6,251,Texas,Big 12,0,1312
+2023,regular,4,Coaches Poll,,14,201,Oklahoma,Big 12,0,683
+2023,regular,4,Coaches Poll,,9,87,Notre Dame,FBS Independents,0,1044
+2023,regular,4,Coaches Poll,,3,52,Florida State,ACC,0,1396
+2023,regular,4,Coaches Poll,,18,150,Duke,ACC,0,469
+2023,regular,4,Coaches Poll,,17,153,North Carolina,ACC,0,592
+2023,regular,4,Coaches Poll,,23,228,Clemson,ACC,0,193
+2023,regular,4,Coaches Poll,,21,2390,Miami,ACC,0,298
+2023,regular,4,AFCA Division III Coaches Poll,,16,216,Susquehanna,Landmark Conference,0,515
+2023,regular,4,AFCA Division III Coaches Poll,,22,175,Ithaca,Liberty League,0,218
+2023,regular,4,AFCA Division III Coaches Poll,,21,2782,SUNY Cortland,Empire 8,0,228
+2023,regular,4,AFCA Division III Coaches Poll,,4,2685,Wartburg,American Rivers,0,1088
+2023,regular,4,AFCA Division III Coaches Poll,,5,2810,Hardin Simmons,American Southwest,0,997
+2023,regular,4,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,49,1225
+2023,regular,4,AFCA Division III Coaches Poll,,8,396,Wheaton (IL),CCIW,0,809
+2023,regular,4,AFCA Division III Coaches Poll,,17,2800,Alma,Michigan,0,335
+2023,regular,4,AFCA Division III Coaches Poll,,9,386,Trinity (TX),Southern Athletic,0,793
+2023,regular,4,AFCA Division III Coaches Poll,,15,2740,Wisconsin La Crosse,Wisconsin,0,544
+2023,regular,4,AFCA Division III Coaches Poll,,23,271,Wisconsin Oshkosh,Wisconsin,0,194
+2023,regular,4,AFCA Division III Coaches Poll,,6,2723,Wisconsin River Falls,Wisconsin,0,914
+2023,regular,4,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,0,1093
+2023,regular,4,AFCA Division III Coaches Poll,,13,2102,Carnegie Mellon,Presidents',0,553
+2023,regular,4,AFCA Division III Coaches Poll,,10,118,Johns Hopkins,Centennial,0,726
+2023,regular,4,AFCA Division III Coaches Poll,,20,2422,Muhlenberg,Centennial,0,254
+2023,regular,4,AFCA Division III Coaches Poll,,24,390,Utica,Empire 8,0,112
+2023,regular,4,AFCA Division III Coaches Poll,,25,2808,Delaware Valley,Mid Atlantic,0,106
+2023,regular,4,AFCA Division III Coaches Poll,,18,2802,Bethel (MN),Minnesota,0,313
+2023,regular,4,AFCA Division III Coaches Poll,,11,2600,Saint John's (MN),Minnesota,0,692
+2023,regular,4,AFCA Division III Coaches Poll,,25,83,DePauw,North Coast,0,106
+2023,regular,4,AFCA Division III Coaches Poll,,14,2044,Aurora,NACC,0,547
+2023,regular,4,AFCA Division III Coaches Poll,,7,203,Linfield,Northwest,0,846
+2023,regular,4,AFCA Division III Coaches Poll,,19,2302,John Carroll,Ohio,0,302
+2023,regular,4,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,0,1166
+2023,regular,4,AFCA Division III Coaches Poll,,12,2516,Randolph Macon,Old Dominion,0,681
+2023,regular,4,AFCA Division II Coaches Poll,,9,132,Bemidji State,Northern Sun,0,510
+2023,regular,4,AFCA Division II Coaches Poll,,23,134,Minnesota Duluth,Northern Sun,0,96
+2023,regular,4,AFCA Division II Coaches Poll,,5,2364,Minnesota State,Northern Sun,0,590
+2023,regular,4,AFCA Division II Coaches Poll,,15,2676,Virginia Union,CIAA,0,307
+2023,regular,4,AFCA Division II Coaches Poll,,21,110254,Davenport,GLIAC,0,134
+2023,regular,4,AFCA Division II Coaches Poll,,13,2974,Shepherd,Pennsylvania State Athletic,0,366
+2023,regular,4,AFCA Division II Coaches Poll,,12,215,Slippery Rock,Pennsylvania State Athletic,0,407
+2023,regular,4,AFCA Division II Coaches Poll,,14,490,Benedict,SIAC,0,354
+2023,regular,4,AFCA Division II Coaches Poll,,17,2331,Lenoir Rhyne,South Atlantic,0,250
+2023,regular,4,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,7,726
+2023,regular,4,AFCA Division II Coaches Poll,,19,2714,Western Colorado,Rocky Mountain,0,194
+2023,regular,4,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,23,740
+2023,regular,4,AFCA Division II Coaches Poll,,6,125,Grand Valley State,GLIAC,0,568
+2023,regular,4,AFCA Division II Coaches Poll,,10,2264,Harding,Great American,0,475
+2023,regular,4,AFCA Division II Coaches Poll,,20,2271,Henderson State,Great American,0,177
+2023,regular,4,AFCA Division II Coaches Poll,,4,2888,Ouachita Baptist,Great American,0,622
+2023,regular,4,AFCA Division II Coaches Poll,,16,2292,Indianapolis,Great Lakes,0,280
+2023,regular,4,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,555
+2023,regular,4,AFCA Division II Coaches Poll,,22,2025,Angelo State,Lone Star,0,110
+2023,regular,4,AFCA Division II Coaches Poll,,18,2658,Texas A&M-Kingsville,Lone Star,0,249
+2023,regular,4,AFCA Division II Coaches Poll,,25,2118,Central Missouri,Mid America,0,35
+2023,regular,4,AFCA Division II Coaches Poll,,11,2214,Emporia State,Mid America,0,450
+2023,regular,4,AFCA Division II Coaches Poll,,3,90,Pittsburg State,Mid America,0,687
+2023,regular,4,AFCA Division II Coaches Poll,,24,2038,Assumption,Northeast 10,0,64
+2023,regular,4,AFCA Division II Coaches Poll,,7,110242,West Florida,Gulf South,0,564
+2023,regular,13,FCS Coaches Poll,,4,70,Idaho,Big Sky,0,479
+2023,regular,13,FCS Coaches Poll,,10,2046,Austin Peay,UAC,0,382
+2023,regular,13,FCS Coaches Poll,,22,107,Holy Cross,Patriot,0,75
+2023,regular,13,FCS Coaches Poll,,18,322,Lafayette,Patriot,0,186
+2023,regular,13,FCS Coaches Poll,,12,48,Delaware,CAA,0,310
+2023,regular,13,FCS Coaches Poll,,7,2449,North Dakota State,MVFC,0,443
+2023,regular,13,FCS Coaches Poll,,17,79,Southern Illinois,MVFC,0,204
+2023,regular,13,FCS Coaches Poll,,23,2754,Youngstown State,MVFC,0,68
+2023,regular,13,FCS Coaches Poll,,13,2428,North Carolina Central,MEAC,0,290
+2023,regular,13,FCS Coaches Poll,,14,155,North Dakota,MVFC,0,260
+2023,regular,13,FCS Coaches Poll,,3,233,South Dakota,MVFC,0,552
+2023,regular,13,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,24,600
+2023,regular,13,FCS Coaches Poll,,20,2382,Mercer,Southern,0,169
+2023,regular,13,FCS Coaches Poll,,11,2916,Incarnate Word,Southland,0,317
+2023,regular,13,FCS Coaches Poll,,16,16,Sacramento State,Big Sky,0,209
+2023,regular,13,FCS Coaches Poll,,19,236,Chattanooga,Southern,0,182
+2023,regular,13,FCS Coaches Poll,,24,2197,Eastern Illinois,Big South-OVC,0,59
+2023,regular,13,FCS Coaches Poll,,5,50,Florida A&M,SWAC,0,454
+2023,regular,13,FCS Coaches Poll,,6,231,Furman,Southern,0,447
+2023,regular,13,FCS Coaches Poll,,2,149,Montana,Big Sky,0,570
+2023,regular,13,FCS Coaches Poll,,8,147,Montana State,Big Sky,0,413
+2023,regular,13,FCS Coaches Poll,,25,257,Richmond,Coastal Athletic,0,57
+2023,regular,13,FCS Coaches Poll,,15,399,UAlbany,Coastal Athletic,0,257
+2023,regular,13,FCS Coaches Poll,,21,2630,UT Martin,Big South-OVC,0,162
+2023,regular,13,FCS Coaches Poll,,9,222,Villanova,Coastal Athletic,0,399
+2023,regular,13,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2023,regular,13,Playoff Committee Rankings,False,21,2633,Tennessee,SEC,0,0
+2023,regular,13,Playoff Committee Rankings,False,20,197,Oklahoma State,Big 12,0,0
+2023,regular,13,Playoff Committee Rankings,False,19,2306,Kansas State,Big 12,0,0
+2023,regular,13,Playoff Committee Rankings,False,14,99,LSU,SEC,0,0
+2023,regular,13,Playoff Committee Rankings,False,16,204,Oregon State,Pac-12,0,0
+2023,regular,13,Playoff Committee Rankings,False,15,12,Arizona,Pac-12,0,0
+2023,regular,13,Playoff Committee Rankings,False,8,333,Alabama,SEC,0,0
+2023,regular,13,Playoff Committee Rankings,False,12,145,Ole Miss,SEC,0,0
+2023,regular,13,Playoff Committee Rankings,False,6,2483,Oregon,Pac-12,0,0
+2023,regular,13,Playoff Committee Rankings,False,4,264,Washington,Pac-12,0,0
+2023,regular,13,Playoff Committee Rankings,False,9,142,Missouri,SEC,0,0
+2023,regular,13,Playoff Committee Rankings,False,2,194,Ohio State,Big Ten,0,0
+2023,regular,13,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2023,regular,13,Playoff Committee Rankings,False,11,213,Penn State,Big Ten,0,0
+2023,regular,13,Playoff Committee Rankings,False,25,2335,Liberty,Conference USA,0,0
+2023,regular,13,Playoff Committee Rankings,False,17,2294,Iowa,Big Ten,0,0
+2023,regular,13,Playoff Committee Rankings,False,7,251,Texas,Big 12,0,0
+2023,regular,13,Playoff Committee Rankings,False,13,201,Oklahoma,Big 12,0,0
+2023,regular,13,Playoff Committee Rankings,False,18,87,Notre Dame,FBS Independents,0,0
+2023,regular,13,Playoff Committee Rankings,False,23,2655,Tulane,American Athletic,0,0
+2023,regular,13,Playoff Committee Rankings,False,5,52,Florida State,ACC,0,0
+2023,regular,13,Playoff Committee Rankings,False,10,97,Louisville,ACC,0,0
+2023,regular,13,Playoff Committee Rankings,False,22,152,NC State,ACC,0,0
+2023,regular,13,Playoff Committee Rankings,False,24,228,Clemson,ACC,0,0
+2023,regular,13,AP Top 25,,1,61,Georgia,SEC,61,1549
+2023,regular,13,AP Top 25,,25,2633,Tennessee,SEC,0,72
+2023,regular,13,AP Top 25,,21,197,Oklahoma State,Big 12,0,329
+2023,regular,13,AP Top 25,,19,2306,Kansas State,Big 12,0,418
+2023,regular,13,AP Top 25,,14,99,LSU,SEC,0,748
+2023,regular,13,AP Top 25,,23,2649,Toledo,Mid-American,0,118
+2023,regular,13,AP Top 25,,15,204,Oregon State,Pac-12,0,714
+2023,regular,13,AP Top 25,,24,256,James Madison,Sun Belt,0,75
+2023,regular,13,AP Top 25,,16,12,Arizona,Pac-12,0,625
+2023,regular,13,AP Top 25,,8,333,Alabama,SEC,0,1138
+2023,regular,13,AP Top 25,,12,145,Ole Miss,SEC,0,878
+2023,regular,13,AP Top 25,,6,2483,Oregon,Pac-12,0,1219
+2023,regular,13,AP Top 25,,4,264,Washington,Pac-12,0,1367
+2023,regular,13,AP Top 25,,10,142,Missouri,SEC,0,964
+2023,regular,13,AP Top 25,,2,194,Ohio State,Big Ten,1,1447
+2023,regular,13,AP Top 25,,3,130,Michigan,Big Ten,0,1440
+2023,regular,13,AP Top 25,,11,213,Penn State,Big Ten,0,894
+2023,regular,13,AP Top 25,,22,2335,Liberty,Conference USA,0,229
+2023,regular,13,AP Top 25,,20,2294,Iowa,Big Ten,0,332
+2023,regular,13,AP Top 25,,7,251,Texas,Big 12,0,1180
+2023,regular,13,AP Top 25,,13,201,Oklahoma,Big 12,0,766
+2023,regular,13,AP Top 25,,17,87,Notre Dame,FBS Independents,0,503
+2023,regular,13,AP Top 25,,18,2655,Tulane,American Athletic,0,499
+2023,regular,13,AP Top 25,,5,52,Florida State,ACC,0,1324
+2023,regular,13,AP Top 25,,9,97,Louisville,ACC,0,1017
+2023,regular,13,Coaches Poll,,1,61,Georgia,SEC,61,1571
+2023,regular,13,Coaches Poll,,23,2633,Tennessee,SEC,0,109
+2023,regular,13,Coaches Poll,,21,197,Oklahoma State,Big 12,0,299
+2023,regular,13,Coaches Poll,,20,2306,Kansas State,Big 12,0,424
+2023,regular,13,Coaches Poll,,14,99,LSU,SEC,0,726
+2023,regular,13,Coaches Poll,,15,204,Oregon State,Pac-12,0,684
+2023,regular,13,Coaches Poll,,16,12,Arizona,Pac-12,0,568
+2023,regular,13,Coaches Poll,,8,333,Alabama,SEC,0,1174
+2023,regular,13,Coaches Poll,,12,145,Ole Miss,SEC,0,863
+2023,regular,13,Coaches Poll,,6,2483,Oregon,Pac-12,0,1234
+2023,regular,13,Coaches Poll,,5,264,Washington,Pac-12,0,1367
+2023,regular,13,Coaches Poll,,10,142,Missouri,SEC,0,981
+2023,regular,13,Coaches Poll,,2,194,Ohio State,Big Ten,1,1460
+2023,regular,13,Coaches Poll,,3,130,Michigan,Big Ten,1,1458
+2023,regular,13,Coaches Poll,,11,213,Penn State,Big Ten,0,908
+2023,regular,13,Coaches Poll,,22,2335,Liberty,Conference USA,0,158
+2023,regular,13,Coaches Poll,,19,2294,Iowa,Big Ten,0,447
+2023,regular,13,Coaches Poll,,7,251,Texas,Big 12,0,1193
+2023,regular,13,Coaches Poll,,13,201,Oklahoma,Big 12,0,840
+2023,regular,13,Coaches Poll,,17,87,Notre Dame,FBS Independents,0,536
+2023,regular,13,Coaches Poll,,25,2567,SMU,American Athletic,0,84
+2023,regular,13,Coaches Poll,,18,2655,Tulane,American Athletic,0,493
+2023,regular,13,Coaches Poll,,4,52,Florida State,ACC,0,1375
+2023,regular,13,Coaches Poll,,9,97,Louisville,ACC,0,1035
+2023,regular,13,Coaches Poll,,24,152,NC State,ACC,0,97
+2023,regular,3,FCS Coaches Poll,,10,70,Idaho,Big Sky,0,393
+2023,regular,3,FCS Coaches Poll,,22,2230,Fordham,Patriot,0,97
+2023,regular,3,FCS Coaches Poll,,5,107,Holy Cross,Patriot,0,523
+2023,regular,3,FCS Coaches Poll,,19,48,Delaware,CAA,0,161
+2023,regular,3,FCS Coaches Poll,,16,302,UC Davis,Big Sky,0,241
+2023,regular,3,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,624
+2023,regular,3,FCS Coaches Poll,,25,2287,Illinois State,MVFC,0,50
+2023,regular,3,FCS Coaches Poll,,18,79,Southern Illinois,MVFC,0,214
+2023,regular,3,FCS Coaches Poll,,17,2428,North Carolina Central,MEAC,0,239
+2023,regular,3,FCS Coaches Poll,,13,155,North Dakota,MVFC,0,329
+2023,regular,3,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2023,regular,3,FCS Coaches Poll,,21,2382,Mercer,Southern,0,114
+2023,regular,3,FCS Coaches Poll,,9,2916,Incarnate Word,Southland,0,424
+2023,regular,3,FCS Coaches Poll,,14,2535,Samford,Southern,0,289
+2023,regular,3,FCS Coaches Poll,,22,2545,SE Louisiana,Southland,0,97
+2023,regular,3,FCS Coaches Poll,,6,16,Sacramento State,Big Sky,0,500
+2023,regular,3,FCS Coaches Poll,,24,50,Florida A&M,SWAC,0,91
+2023,regular,3,FCS Coaches Poll,,8,231,Furman,Southern,0,445
+2023,regular,3,FCS Coaches Poll,,11,149,Montana,Big Sky,0,343
+2023,regular,3,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,555
+2023,regular,3,FCS Coaches Poll,,12,160,New Hampshire,Coastal Athletic,0,343
+2023,regular,3,FCS Coaches Poll,,20,227,Rhode Island,Coastal Athletic,0,159
+2023,regular,3,FCS Coaches Poll,,15,2546,Southeast Missouri State,Big South-OVC,0,287
+2023,regular,3,FCS Coaches Poll,,7,2692,Weber State,Big Sky,0,486
+2023,regular,3,FCS Coaches Poll,,4,2729,William & Mary,Coastal Athletic,0,545
+2023,regular,3,AP Top 25,,1,61,Georgia,SEC,55,1540
+2023,regular,3,AP Top 25,,11,2633,Tennessee,SEC,0,929
+2023,regular,3,AP Top 25,,15,2306,Kansas State,Big 12,0,636
+2023,regular,3,AP Top 25,,14,99,LSU,SEC,0,667
+2023,regular,3,AP Top 25,,16,204,Oregon State,Pac-12,0,605
+2023,regular,3,AP Top 25,,23,265,Washington State,Pac-12,0,129
+2023,regular,3,AP Top 25,,5,30,USC,Pac-12,0,1269
+2023,regular,3,AP Top 25,,24,26,UCLA,Pac-12,0,107
+2023,regular,3,AP Top 25,,10,333,Alabama,SEC,0,953
+2023,regular,3,AP Top 25,,17,145,Ole Miss,SEC,0,505
+2023,regular,3,AP Top 25,,13,2483,Oregon,Pac-12,0,827
+2023,regular,3,AP Top 25,,8,264,Washington,Pac-12,0,1102
+2023,regular,3,AP Top 25,,12,254,Utah,Pac-12,0,847
+2023,regular,3,AP Top 25,,18,38,Colorado,Pac-12,0,481
+2023,regular,3,AP Top 25,,6,194,Ohio State,Big Ten,0,1265
+2023,regular,3,AP Top 25,,2,130,Michigan,Big Ten,2,1458
+2023,regular,3,AP Top 25,,7,213,Penn State,Big Ten,0,1204
+2023,regular,3,AP Top 25,,25,2294,Iowa,Big Ten,0,106
+2023,regular,3,AP Top 25,,4,251,Texas,Big 12,2,1338
+2023,regular,3,AP Top 25,,19,201,Oklahoma,Big 12,0,453
+2023,regular,3,AP Top 25,,9,87,Notre Dame,FBS Independents,0,1015
+2023,regular,3,AP Top 25,,3,52,Florida State,ACC,3,1413
+2023,regular,3,AP Top 25,,21,150,Duke,ACC,0,421
+2023,regular,3,AP Top 25,,20,153,North Carolina,ACC,0,444
+2023,regular,3,AP Top 25,,22,2390,Miami,ACC,0,230
+2023,regular,3,Coaches Poll,,1,61,Georgia,SEC,64,1624
+2023,regular,3,Coaches Poll,,9,2633,Tennessee,SEC,0,1039
+2023,regular,3,Coaches Poll,,15,2306,Kansas State,Big 12,0,675
+2023,regular,3,Coaches Poll,,14,99,LSU,SEC,0,714
+2023,regular,3,Coaches Poll,,17,204,Oregon State,Pac-12,0,562
+2023,regular,3,Coaches Poll,,5,30,USC,Pac-12,0,1319
+2023,regular,3,Coaches Poll,,25,26,UCLA,Pac-12,0,101
+2023,regular,3,Coaches Poll,,10,333,Alabama,SEC,0,1016
+2023,regular,3,Coaches Poll,,19,145,Ole Miss,SEC,0,503
+2023,regular,3,Coaches Poll,,13,2483,Oregon,Pac-12,0,870
+2023,regular,3,Coaches Poll,,8,264,Washington,Pac-12,0,1129
+2023,regular,3,Coaches Poll,,12,254,Utah,Pac-12,0,893
+2023,regular,3,Coaches Poll,,21,38,Colorado,Pac-12,0,357
+2023,regular,3,Coaches Poll,,4,194,Ohio State,Big Ten,0,1401
+2023,regular,3,Coaches Poll,,2,130,Michigan,Big Ten,1,1533
+2023,regular,3,Coaches Poll,,7,213,Penn State,Big Ten,0,1229
+2023,regular,3,Coaches Poll,,24,2294,Iowa,Big Ten,0,166
+2023,regular,3,Coaches Poll,,6,251,Texas,Big 12,0,1318
+2023,regular,3,Coaches Poll,,16,201,Oklahoma,Big 12,0,584
+2023,regular,3,Coaches Poll,,11,87,Notre Dame,FBS Independents,0,1004
+2023,regular,3,Coaches Poll,,3,52,Florida State,ACC,0,1441
+2023,regular,3,Coaches Poll,,20,150,Duke,ACC,0,363
+2023,regular,3,Coaches Poll,,18,153,North Carolina,ACC,0,506
+2023,regular,3,Coaches Poll,,22,228,Clemson,ACC,0,207
+2023,regular,3,Coaches Poll,,23,2390,Miami,ACC,0,195
+2023,regular,3,AFCA Division II Coaches Poll,,10,132,Bemidji State,Northern Sun,0,474
+2023,regular,3,AFCA Division II Coaches Poll,,6,2364,Minnesota State,Northern Sun,0,562
+2023,regular,3,AFCA Division II Coaches Poll,,17,2676,Virginia Union,CIAA,1,277
+2023,regular,3,AFCA Division II Coaches Poll,,24,110254,Davenport,GLIAC,0,63
+2023,regular,3,AFCA Division II Coaches Poll,,14,2974,Shepherd,Pennsylvania State Athletic,0,358
+2023,regular,3,AFCA Division II Coaches Poll,,13,215,Slippery Rock,Pennsylvania State Athletic,0,360
+2023,regular,3,AFCA Division II Coaches Poll,,16,490,Benedict,SIAC,0,321
+2023,regular,3,AFCA Division II Coaches Poll,,20,2331,Lenoir Rhyne,South Atlantic,0,176
+2023,regular,3,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,2,719
+2023,regular,3,AFCA Division II Coaches Poll,,22,2570,CSU Pueblo,Rocky Mountain,0,91
+2023,regular,3,AFCA Division II Coaches Poll,,25,2714,Western Colorado,Rocky Mountain,0,56
+2023,regular,3,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,27,745
+2023,regular,3,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,557
+2023,regular,3,AFCA Division II Coaches Poll,,11,2264,Harding,Great American,0,428
+2023,regular,3,AFCA Division II Coaches Poll,,23,2271,Henderson State,Great American,0,79
+2023,regular,3,AFCA Division II Coaches Poll,,5,2888,Ouachita Baptist,Great American,0,572
+2023,regular,3,AFCA Division II Coaches Poll,,18,2292,Indianapolis,Great Lakes,0,215
+2023,regular,3,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,522
+2023,regular,3,AFCA Division II Coaches Poll,,9,2025,Angelo State,Lone Star,0,493
+2023,regular,3,AFCA Division II Coaches Poll,,21,2658,Texas A&M-Kingsville,Lone Star,0,99
+2023,regular,3,AFCA Division II Coaches Poll,,12,2214,Emporia State,Mid America,0,406
+2023,regular,3,AFCA Division II Coaches Poll,,15,138,Northwest Missouri State,Mid America,0,352
+2023,regular,3,AFCA Division II Coaches Poll,,3,90,Pittsburg State,Mid America,0,689
+2023,regular,3,AFCA Division II Coaches Poll,,19,2038,Assumption,Northeast 10,0,185
+2023,regular,3,AFCA Division II Coaches Poll,,4,110242,West Florida,Gulf South,0,631
+2023,regular,2,FCS Coaches Poll,,12,70,Idaho,Big Sky,0,334
+2023,regular,2,FCS Coaches Poll,,5,107,Holy Cross,Patriot,0,503
+2023,regular,2,FCS Coaches Poll,,19,48,Delaware,CAA,0,181
+2023,regular,2,FCS Coaches Poll,,14,302,UC Davis,Big Sky,0,286
+2023,regular,2,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,599
+2023,regular,2,FCS Coaches Poll,,20,2460,Northern Iowa,MVFC,0,127
+2023,regular,2,FCS Coaches Poll,,23,79,Southern Illinois,MVFC,0,64
+2023,regular,2,FCS Coaches Poll,,25,2754,Youngstown State,MVFC,0,58
+2023,regular,2,FCS Coaches Poll,,18,2428,North Carolina Central,MEAC,0,191
+2023,regular,2,FCS Coaches Poll,,15,155,North Dakota,MVFC,0,258
+2023,regular,2,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,25,625
+2023,regular,2,FCS Coaches Poll,,24,2382,Mercer,Southern,0,62
+2023,regular,2,FCS Coaches Poll,,10,2916,Incarnate Word,Southland,0,376
+2023,regular,2,FCS Coaches Poll,,7,2535,Samford,Southern,0,449
+2023,regular,2,FCS Coaches Poll,,17,2545,SE Louisiana,Southland,0,224
+2023,regular,2,FCS Coaches Poll,,8,16,Sacramento State,Big Sky,0,444
+2023,regular,2,FCS Coaches Poll,,21,50,Florida A&M,SWAC,0,124
+2023,regular,2,FCS Coaches Poll,,6,231,Furman,Southern,0,500
+2023,regular,2,FCS Coaches Poll,,13,149,Montana,Big Sky,0,293
+2023,regular,2,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,573
+2023,regular,2,FCS Coaches Poll,,11,160,New Hampshire,Coastal Athletic,0,346
+2023,regular,2,FCS Coaches Poll,,22,227,Rhode Island,Coastal Athletic,0,65
+2023,regular,2,FCS Coaches Poll,,16,2546,Southeast Missouri State,Big South-OVC,0,238
+2023,regular,2,FCS Coaches Poll,,9,2692,Weber State,Big Sky,0,388
+2023,regular,2,FCS Coaches Poll,,4,2729,William & Mary,Coastal Athletic,0,524
+2023,regular,2,AP Top 25,,1,61,Georgia,SEC,58,1569
+2023,regular,2,AP Top 25,,9,2633,Tennessee,SEC,0,975
+2023,regular,2,AP Top 25,,15,2306,Kansas State,Big 12,0,579
+2023,regular,2,AP Top 25,,14,99,LSU,SEC,0,706
+2023,regular,2,AP Top 25,,16,204,Oregon State,Pac-12,0,558
+2023,regular,2,AP Top 25,,6,30,USC,Pac-12,0,1255
+2023,regular,2,AP Top 25,,3,333,Alabama,SEC,0,1424
+2023,regular,2,AP Top 25,,20,145,Ole Miss,SEC,0,379
+2023,regular,2,AP Top 25,,13,2483,Oregon,Pac-12,0,823
+2023,regular,2,AP Top 25,,8,264,Washington,Pac-12,0,1107
+2023,regular,2,AP Top 25,,12,254,Utah,Pac-12,0,919
+2023,regular,2,AP Top 25,,22,38,Colorado,Pac-12,0,269
+2023,regular,2,AP Top 25,,23,245,Texas A&M,SEC,0,267
+2023,regular,2,AP Top 25,,5,194,Ohio State,Big Ten,0,1308
+2023,regular,2,AP Top 25,,2,130,Michigan,Big Ten,2,1485
+2023,regular,2,AP Top 25,,7,213,Penn State,Big Ten,0,1212
+2023,regular,2,AP Top 25,,19,275,Wisconsin,Big Ten,0,407
+2023,regular,2,AP Top 25,,11,251,Texas,Big 12,0,935
+2023,regular,2,AP Top 25,,18,201,Oklahoma,Big 12,0,426
+2023,regular,2,AP Top 25,,10,87,Notre Dame,FBS Independents,0,967
+2023,regular,2,AP Top 25,,24,2655,Tulane,American Athletic,0,241
+2023,regular,2,AP Top 25,,4,52,Florida State,ACC,3,1384
+2023,regular,2,AP Top 25,,21,150,Duke,ACC,0,343
+2023,regular,2,AP Top 25,,17,153,North Carolina,ACC,0,551
+2023,regular,2,AP Top 25,,25,228,Clemson,ACC,0,141
+2023,regular,2,Coaches Poll,,1,61,Georgia,SEC,63,1647
+2023,regular,2,Coaches Poll,,9,2633,Tennessee,SEC,0,1099
+2023,regular,2,Coaches Poll,,15,2306,Kansas State,Big 12,0,630
+2023,regular,2,Coaches Poll,,14,99,LSU,SEC,0,738
+2023,regular,2,Coaches Poll,,18,204,Oregon State,Pac-12,0,499
+2023,regular,2,Coaches Poll,,6,30,USC,Pac-12,0,1283
+2023,regular,2,Coaches Poll,,3,333,Alabama,SEC,2,1515
+2023,regular,2,Coaches Poll,,20,145,Ole Miss,SEC,0,411
+2023,regular,2,Coaches Poll,,13,2483,Oregon,Pac-12,0,904
+2023,regular,2,Coaches Poll,,8,264,Washington,Pac-12,0,1115
+2023,regular,2,Coaches Poll,,12,254,Utah,Pac-12,0,924
+2023,regular,2,Coaches Poll,,25,38,Colorado,Pac-12,0,161
+2023,regular,2,Coaches Poll,,23,245,Texas A&M,SEC,0,236
+2023,regular,2,Coaches Poll,,4,194,Ohio State,Big Ten,0,1422
+2023,regular,2,Coaches Poll,,2,130,Michigan,Big Ten,1,1534
+2023,regular,2,Coaches Poll,,7,213,Penn State,Big Ten,0,1216
+2023,regular,2,Coaches Poll,,19,275,Wisconsin,Big Ten,0,445
+2023,regular,2,Coaches Poll,,10,251,Texas,Big 12,0,957
+2023,regular,2,Coaches Poll,,17,201,Oklahoma,Big 12,0,543
+2023,regular,2,Coaches Poll,,11,87,Notre Dame,FBS Independents,0,950
+2023,regular,2,Coaches Poll,,22,2655,Tulane,American Athletic,0,255
+2023,regular,2,Coaches Poll,,5,52,Florida State,ACC,0,1388
+2023,regular,2,Coaches Poll,,24,150,Duke,ACC,0,222
+2023,regular,2,Coaches Poll,,16,153,North Carolina,ACC,0,546
+2023,regular,2,Coaches Poll,,21,228,Clemson,ACC,0,287
+2023,regular,2,AFCA Division II Coaches Poll,,11,132,Bemidji State,Northern Sun,0,441
+2023,regular,2,AFCA Division II Coaches Poll,,9,2364,Minnesota State,Northern Sun,0,505
+2023,regular,2,AFCA Division II Coaches Poll,,17,2676,Virginia Union,CIAA,0,249
+2023,regular,2,AFCA Division II Coaches Poll,,14,2974,Shepherd,Pennsylvania State Athletic,0,341
+2023,regular,2,AFCA Division II Coaches Poll,,15,215,Slippery Rock,Pennsylvania State Athletic,0,309
+2023,regular,2,AFCA Division II Coaches Poll,,13,2291,IU Pennsylvania,Pennsylvania State Athletic,0,346
+2023,regular,2,AFCA Division II Coaches Poll,,16,490,Benedict,SIAC,1,274
+2023,regular,2,AFCA Division II Coaches Poll,,21,308,Ashland,Great Midwest Athletic,0,133
+2023,regular,2,AFCA Division II Coaches Poll,,24,2331,Lenoir Rhyne,South Atlantic,0,76
+2023,regular,2,AFCA Division II Coaches Poll,,22,351,Wingate,South Atlantic,0,130
+2023,regular,2,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,1,693
+2023,regular,2,AFCA Division II Coaches Poll,,25,2570,CSU Pueblo,Rocky Mountain,0,62
+2023,regular,2,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,27,721
+2023,regular,2,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,536
+2023,regular,2,AFCA Division II Coaches Poll,,12,2264,Harding,Great American,0,371
+2023,regular,2,AFCA Division II Coaches Poll,,8,2888,Ouachita Baptist,Great American,0,510
+2023,regular,2,AFCA Division II Coaches Poll,,19,2292,Indianapolis,Great Lakes,0,170
+2023,regular,2,AFCA Division II Coaches Poll,,10,2170,Delta State,Gulf South,0,472
+2023,regular,2,AFCA Division II Coaches Poll,,4,2025,Angelo State,Lone Star,0,616
+2023,regular,2,AFCA Division II Coaches Poll,,18,2214,Emporia State,Mid America,0,235
+2023,regular,2,AFCA Division II Coaches Poll,,5,138,Northwest Missouri State,Mid America,0,583
+2023,regular,2,AFCA Division II Coaches Poll,,3,90,Pittsburg State,Mid America,0,663
+2023,regular,2,AFCA Division II Coaches Poll,,23,2038,Assumption,Northeast 10,0,84
+2023,regular,2,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,558
+2023,regular,2,AFCA Division II Coaches Poll,,20,2698,West Georgia,Gulf South,0,140
+2023,regular,1,FCS Coaches Poll,,13,70,Idaho,Big Sky,0,288
+2023,regular,1,FCS Coaches Poll,,5,107,Holy Cross,Patriot,0,459
+2023,regular,1,FCS Coaches Poll,,21,48,Delaware,CAA,0,124
+2023,regular,1,FCS Coaches Poll,,17,302,UC Davis,Big Sky,0,226
+2023,regular,1,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,1,596
+2023,regular,1,FCS Coaches Poll,,20,2460,Northern Iowa,MVFC,0,137
+2023,regular,1,FCS Coaches Poll,,19,2428,North Carolina Central,MEAC,0,139
+2023,regular,1,FCS Coaches Poll,,18,155,North Dakota,MVFC,0,188
+2023,regular,1,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,24,624
+2023,regular,1,FCS Coaches Poll,,22,2382,Mercer,Southern,0,123
+2023,regular,1,FCS Coaches Poll,,7,2916,Incarnate Word,Southland,0,424
+2023,regular,1,FCS Coaches Poll,,9,2535,Samford,Southern,0,414
+2023,regular,1,FCS Coaches Poll,,15,2545,SE Louisiana,Southland,0,259
+2023,regular,1,FCS Coaches Poll,,8,16,Sacramento State,Big Sky,0,421
+2023,regular,1,FCS Coaches Poll,,25,50,Florida A&M,SWAC,0,70
+2023,regular,1,FCS Coaches Poll,,6,231,Furman,Southern,0,438
+2023,regular,1,FCS Coaches Poll,,24,2241,Gardner-Webb,Big South-OVC,0,72
+2023,regular,1,FCS Coaches Poll,,14,149,Montana,Big Sky,0,285
+2023,regular,1,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,567
+2023,regular,1,FCS Coaches Poll,,12,160,New Hampshire,Coastal Athletic,0,304
+2023,regular,1,FCS Coaches Poll,,23,227,Rhode Island,Coastal Athletic,0,73
+2023,regular,1,FCS Coaches Poll,,16,257,Richmond,Coastal Athletic,0,235
+2023,regular,1,FCS Coaches Poll,,11,2546,Southeast Missouri State,Big South-OVC,0,322
+2023,regular,1,FCS Coaches Poll,,10,2692,Weber State,Big Sky,0,325
+2023,regular,1,FCS Coaches Poll,,4,2729,William & Mary,Coastal Athletic,0,510
+2023,regular,1,Coaches Poll,,1,61,Georgia,SEC,61,1643
+2023,regular,1,Coaches Poll,,10,2633,Tennessee,SEC,0,991
+2023,regular,1,Coaches Poll,,17,2306,Kansas State,Big 12,0,440
+2023,regular,1,Coaches Poll,,24,2641,Texas Tech,Big 12,0,200
+2023,regular,1,Coaches Poll,,16,2628,TCU,Big 12,0,655
+2023,regular,1,Coaches Poll,,5,99,LSU,SEC,0,1294
+2023,regular,1,Coaches Poll,,18,204,Oregon State,Pac-12,0,365
+2023,regular,1,Coaches Poll,,6,30,USC,Pac-12,0,1228
+2023,regular,1,Coaches Poll,,3,333,Alabama,SEC,4,1489
+2023,regular,1,Coaches Poll,,22,145,Ole Miss,SEC,0,303
+2023,regular,1,Coaches Poll,,15,2483,Oregon,Pac-12,0,820
+2023,regular,1,Coaches Poll,,11,264,Washington,Pac-12,0,941
+2023,regular,1,Coaches Poll,,14,254,Utah,Pac-12,0,839
+2023,regular,1,Coaches Poll,,25,245,Texas A&M,SEC,0,196
+2023,regular,1,Coaches Poll,,4,194,Ohio State,Big Ten,1,1485
+2023,regular,1,Coaches Poll,,2,130,Michigan,Big Ten,0,1510
+2023,regular,1,Coaches Poll,,7,213,Penn State,Big Ten,0,1181
+2023,regular,1,Coaches Poll,,21,275,Wisconsin,Big Ten,0,309
+2023,regular,1,Coaches Poll,,12,251,Texas,Big 12,0,848
+2023,regular,1,Coaches Poll,,19,201,Oklahoma,Big 12,0,320
+2023,regular,1,Coaches Poll,,13,87,Notre Dame,FBS Independents,0,841
+2023,regular,1,Coaches Poll,,23,2655,Tulane,American Athletic,0,225
+2023,regular,1,Coaches Poll,,8,52,Florida State,ACC,0,1145
+2023,regular,1,Coaches Poll,,20,153,North Carolina,ACC,0,315
+2023,regular,1,Coaches Poll,,9,228,Clemson,ACC,0,1078
+2023,regular,1,AP Top 25,,1,61,Georgia,SEC,60,1572
+2023,regular,1,AP Top 25,,12,2633,Tennessee,SEC,0,868
+2023,regular,1,AP Top 25,,16,2306,Kansas State,Big 12,0,501
+2023,regular,1,AP Top 25,,17,2628,TCU,Big 12,0,416
+2023,regular,1,AP Top 25,,5,99,LSU,SEC,0,1276
+2023,regular,1,AP Top 25,,18,204,Oregon State,Pac-12,0,406
+2023,regular,1,AP Top 25,,6,30,USC,Pac-12,0,1245
+2023,regular,1,AP Top 25,,4,333,Alabama,SEC,0,1398
+2023,regular,1,AP Top 25,,22,145,Ole Miss,SEC,0,281
+2023,regular,1,AP Top 25,,15,2483,Oregon,Pac-12,0,732
+2023,regular,1,AP Top 25,,10,264,Washington,Pac-12,0,977
+2023,regular,1,AP Top 25,,14,254,Utah,Pac-12,0,811
+2023,regular,1,AP Top 25,,23,245,Texas A&M,SEC,0,227
+2023,regular,1,AP Top 25,,3,194,Ohio State,Big Ten,1,1400
+2023,regular,1,AP Top 25,,2,130,Michigan,Big Ten,2,1490
+2023,regular,1,AP Top 25,,7,213,Penn State,Big Ten,0,1177
+2023,regular,1,AP Top 25,,19,275,Wisconsin,Big Ten,0,386
+2023,regular,1,AP Top 25,,25,2294,Iowa,Big Ten,0,131
+2023,regular,1,AP Top 25,,11,251,Texas,Big 12,0,882
+2023,regular,1,AP Top 25,,20,201,Oklahoma,Big 12,0,296
+2023,regular,1,AP Top 25,,13,87,Notre Dame,FBS Independents,0,863
+2023,regular,1,AP Top 25,,24,2655,Tulane,American Athletic,0,224
+2023,regular,1,AP Top 25,,8,52,Florida State,ACC,0,1147
+2023,regular,1,AP Top 25,,21,153,North Carolina,ACC,0,292
+2023,regular,1,AP Top 25,,9,228,Clemson,ACC,0,1032
+2023,regular,1,AFCA Division II Coaches Poll,,11,132,Bemidji State,Northern Sun,0,420
+2023,regular,1,AFCA Division II Coaches Poll,,9,2364,Minnesota State,Northern Sun,0,450
+2023,regular,1,AFCA Division II Coaches Poll,,18,2676,Virginia Union,CIAA,0,200
+2023,regular,1,AFCA Division II Coaches Poll,,13,2974,Shepherd,Pennsylvania State Athletic,0,359
+2023,regular,1,AFCA Division II Coaches Poll,,15,215,Slippery Rock,Pennsylvania State Athletic,0,304
+2023,regular,1,AFCA Division II Coaches Poll,,16,2291,IU Pennsylvania,Pennsylvania State Athletic,0,300
+2023,regular,1,AFCA Division II Coaches Poll,,17,490,Benedict,SIAC,1,232
+2023,regular,1,AFCA Division II Coaches Poll,,12,308,Ashland,Great Midwest Athletic,0,387
+2023,regular,1,AFCA Division II Coaches Poll,,25,2331,Lenoir Rhyne,South Atlantic,0,129
+2023,regular,1,AFCA Division II Coaches Poll,,24,2444,Newberry,South Atlantic,0,131
+2023,regular,1,AFCA Division II Coaches Poll,,21,351,Wingate,South Atlantic,0,147
+2023,regular,1,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,0,642
+2023,regular,1,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,29,725
+2023,regular,1,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,0,641
+2023,regular,1,AFCA Division II Coaches Poll,,14,2264,Harding,Great American,0,305
+2023,regular,1,AFCA Division II Coaches Poll,,8,2888,Ouachita Baptist,Great American,0,455
+2023,regular,1,AFCA Division II Coaches Poll,,20,2292,Indianapolis,Great Lakes,0,149
+2023,regular,1,AFCA Division II Coaches Poll,,10,2170,Delta State,Gulf South,0,438
+2023,regular,1,AFCA Division II Coaches Poll,,5,2025,Angelo State,Lone Star,0,590
+2023,regular,1,AFCA Division II Coaches Poll,,19,2214,Emporia State,Mid America,0,187
+2023,regular,1,AFCA Division II Coaches Poll,,6,138,Northwest Missouri State,Mid America,0,560
+2023,regular,1,AFCA Division II Coaches Poll,,4,90,Pittsburg State,Mid America,0,633
+2023,regular,1,AFCA Division II Coaches Poll,,23,2038,Assumption,Northeast 10,0,132
+2023,regular,1,AFCA Division II Coaches Poll,,7,110242,West Florida,Gulf South,0,482
+2023,regular,1,AFCA Division II Coaches Poll,,22,2698,West Georgia,Gulf South,0,146
+2023,regular,15,Playoff Committee Rankings,True,5,61,Georgia,SEC,0,0
+2023,regular,15,Playoff Committee Rankings,True,21,2633,Tennessee,SEC,0,0
+2023,regular,15,Playoff Committee Rankings,True,20,197,Oklahoma State,Big 12,0,0
+2023,regular,15,Playoff Committee Rankings,True,25,2306,Kansas State,Big 12,0,0
+2023,regular,15,Playoff Committee Rankings,True,13,99,LSU,SEC,0,0
+2023,regular,15,Playoff Committee Rankings,True,19,204,Oregon State,Pac-12,0,0
+2023,regular,15,Playoff Committee Rankings,True,14,12,Arizona,Pac-12,0,0
+2023,regular,15,Playoff Committee Rankings,True,4,333,Alabama,SEC,0,0
+2023,regular,15,Playoff Committee Rankings,True,11,145,Ole Miss,SEC,0,0
+2023,regular,15,Playoff Committee Rankings,True,8,2483,Oregon,Pac-12,0,0
+2023,regular,15,Playoff Committee Rankings,True,2,264,Washington,Pac-12,0,0
+2023,regular,15,Playoff Committee Rankings,True,9,142,Missouri,SEC,0,0
+2023,regular,15,Playoff Committee Rankings,True,7,194,Ohio State,Big Ten,0,0
+2023,regular,15,Playoff Committee Rankings,True,1,130,Michigan,Big Ten,0,0
+2023,regular,15,Playoff Committee Rankings,True,10,213,Penn State,Big Ten,0,0
+2023,regular,15,Playoff Committee Rankings,True,23,2335,Liberty,Conference USA,0,0
+2023,regular,15,Playoff Committee Rankings,True,17,2294,Iowa,Big Ten,0,0
+2023,regular,15,Playoff Committee Rankings,True,3,251,Texas,Big 12,0,0
+2023,regular,15,Playoff Committee Rankings,True,12,201,Oklahoma,Big 12,0,0
+2023,regular,15,Playoff Committee Rankings,True,16,87,Notre Dame,FBS Independents,0,0
+2023,regular,15,Playoff Committee Rankings,True,24,2567,SMU,American Athletic,0,0
+2023,regular,15,Playoff Committee Rankings,True,5,52,Florida State,ACC,0,0
+2023,regular,15,Playoff Committee Rankings,True,15,97,Louisville,ACC,0,0
+2023,regular,15,Playoff Committee Rankings,True,18,152,NC State,ACC,0,0
+2023,regular,15,Playoff Committee Rankings,True,22,228,Clemson,ACC,0,0
+2023,regular,15,Coaches Poll,,6,61,Georgia,SEC,0,1275
+2023,regular,15,Coaches Poll,,23,2633,Tennessee,SEC,0,226
+2023,regular,15,Coaches Poll,,21,197,Oklahoma State,Big 12,0,299
+2023,regular,15,Coaches Poll,,13,99,LSU,SEC,0,796
+2023,regular,15,Coaches Poll,,22,204,Oregon State,Pac-12,0,295
+2023,regular,15,Coaches Poll,,25,256,James Madison,Sun Belt,0,114
+2023,regular,15,Coaches Poll,,14,12,Arizona,Pac-12,0,707
+2023,regular,15,Coaches Poll,,4,333,Alabama,SEC,3,1351
+2023,regular,15,Coaches Poll,,11,145,Ole Miss,SEC,0,932
+2023,regular,15,Coaches Poll,,8,2483,Oregon,Pac-12,0,1092
+2023,regular,15,Coaches Poll,,2,264,Washington,Pac-12,8,1482
+2023,regular,15,Coaches Poll,,9,142,Missouri,SEC,0,1023
+2023,regular,15,Coaches Poll,,7,194,Ohio State,Big Ten,0,1187
+2023,regular,15,Coaches Poll,,1,130,Michigan,Big Ten,51,1535
+2023,regular,15,Coaches Poll,,10,213,Penn State,Big Ten,0,952
+2023,regular,15,Coaches Poll,,20,2335,Liberty,Conference USA,0,315
+2023,regular,15,Coaches Poll,,17,2294,Iowa,Big Ten,0,426
+2023,regular,15,Coaches Poll,,4,251,Texas,Big 12,0,1351
+2023,regular,15,Coaches Poll,,12,201,Oklahoma,Big 12,0,898
+2023,regular,15,Coaches Poll,,16,87,Notre Dame,FBS Independents,0,633
+2023,regular,15,Coaches Poll,,19,2567,SMU,American Athletic,0,375
+2023,regular,15,Coaches Poll,,24,2655,Tulane,American Athletic,0,139
+2023,regular,15,Coaches Poll,,3,52,Florida State,ACC,0,1358
+2023,regular,15,Coaches Poll,,15,97,Louisville,ACC,0,642
+2023,regular,15,Coaches Poll,,18,152,NC State,ACC,0,423
+2023,regular,15,AP Top 25,,6,61,Georgia,SEC,0,1256
+2023,regular,15,AP Top 25,,25,2633,Tennessee,SEC,0,98
+2023,regular,15,AP Top 25,,22,197,Oklahoma State,Big 12,0,256
+2023,regular,15,AP Top 25,,13,99,LSU,SEC,0,823
+2023,regular,15,AP Top 25,,21,204,Oregon State,Pac-12,0,309
+2023,regular,15,AP Top 25,,24,256,James Madison,Sun Belt,0,177
+2023,regular,15,AP Top 25,,14,12,Arizona,Pac-12,0,740
+2023,regular,15,AP Top 25,,5,333,Alabama,SEC,0,1329
+2023,regular,15,AP Top 25,,11,145,Ole Miss,SEC,0,944
+2023,regular,15,AP Top 25,,8,2483,Oregon,Pac-12,0,1119
+2023,regular,15,AP Top 25,,2,264,Washington,Pac-12,11,1499
+2023,regular,15,AP Top 25,,9,142,Missouri,SEC,0,1014
+2023,regular,15,AP Top 25,,7,194,Ohio State,Big Ten,0,1185
+2023,regular,15,AP Top 25,,1,130,Michigan,Big Ten,51,1539
+2023,regular,15,AP Top 25,,10,213,Penn State,Big Ten,0,960
+2023,regular,15,AP Top 25,,18,2335,Liberty,Conference USA,0,424
+2023,regular,15,AP Top 25,,20,2294,Iowa,Big Ten,0,356
+2023,regular,15,AP Top 25,,3,251,Texas,Big 12,0,1375
+2023,regular,15,AP Top 25,,12,201,Oklahoma,Big 12,0,867
+2023,regular,15,AP Top 25,,15,87,Notre Dame,FBS Independents,0,634
+2023,regular,15,AP Top 25,,17,2567,SMU,American Athletic,0,432
+2023,regular,15,AP Top 25,,23,2655,Tulane,American Athletic,0,201
+2023,regular,15,AP Top 25,,4,52,Florida State,ACC,0,1358
+2023,regular,15,AP Top 25,,16,97,Louisville,ACC,0,584
+2023,regular,15,AP Top 25,,19,152,NC State,ACC,0,377
+2023,regular,14,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2023,regular,14,Playoff Committee Rankings,False,21,2633,Tennessee,SEC,0,0
+2023,regular,14,Playoff Committee Rankings,False,18,197,Oklahoma State,Big 12,0,0
+2023,regular,14,Playoff Committee Rankings,False,25,2306,Kansas State,Big 12,0,0
+2023,regular,14,Playoff Committee Rankings,False,13,99,LSU,SEC,0,0
+2023,regular,14,Playoff Committee Rankings,False,20,204,Oregon State,Pac-12,0,0
+2023,regular,14,Playoff Committee Rankings,False,15,12,Arizona,Pac-12,0,0
+2023,regular,14,Playoff Committee Rankings,False,8,333,Alabama,SEC,0,0
+2023,regular,14,Playoff Committee Rankings,False,11,145,Ole Miss,SEC,0,0
+2023,regular,14,Playoff Committee Rankings,False,5,2483,Oregon,Pac-12,0,0
+2023,regular,14,Playoff Committee Rankings,False,3,264,Washington,Pac-12,0,0
+2023,regular,14,Playoff Committee Rankings,False,9,142,Missouri,SEC,0,0
+2023,regular,14,Playoff Committee Rankings,False,6,194,Ohio State,Big Ten,0,0
+2023,regular,14,Playoff Committee Rankings,False,2,130,Michigan,Big Ten,0,0
+2023,regular,14,Playoff Committee Rankings,False,10,213,Penn State,Big Ten,0,0
+2023,regular,14,Playoff Committee Rankings,False,24,2335,Liberty,Conference USA,0,0
+2023,regular,14,Playoff Committee Rankings,False,16,2294,Iowa,Big Ten,0,0
+2023,regular,14,Playoff Committee Rankings,False,7,251,Texas,Big 12,0,0
+2023,regular,14,Playoff Committee Rankings,False,12,201,Oklahoma,Big 12,0,0
+2023,regular,14,Playoff Committee Rankings,False,17,87,Notre Dame,FBS Independents,0,0
+2023,regular,14,Playoff Committee Rankings,False,22,2655,Tulane,American Athletic,0,0
+2023,regular,14,Playoff Committee Rankings,False,4,52,Florida State,ACC,0,0
+2023,regular,14,Playoff Committee Rankings,False,14,97,Louisville,ACC,0,0
+2023,regular,14,Playoff Committee Rankings,False,19,152,NC State,ACC,0,0
+2023,regular,14,Playoff Committee Rankings,False,23,228,Clemson,ACC,0,0
+2023,regular,14,AP Top 25,,1,61,Georgia,SEC,52,1540
+2023,regular,14,AP Top 25,,19,197,Oklahoma State,Big 12,0,407
+2023,regular,14,AP Top 25,,13,99,LSU,SEC,0,809
+2023,regular,14,AP Top 25,,23,2649,Toledo,Mid-American,0,176
+2023,regular,14,AP Top 25,,21,204,Oregon State,Pac-12,0,269
+2023,regular,14,AP Top 25,,24,256,James Madison,Sun Belt,0,121
+2023,regular,14,AP Top 25,,14,12,Arizona,Pac-12,0,712
+2023,regular,14,AP Top 25,,8,333,Alabama,SEC,0,1125
+2023,regular,14,AP Top 25,,11,145,Ole Miss,SEC,0,936
+2023,regular,14,AP Top 25,,5,2483,Oregon,Pac-12,0,1277
+2023,regular,14,AP Top 25,,3,264,Washington,Pac-12,0,1413
+2023,regular,14,AP Top 25,,9,142,Missouri,SEC,0,1011
+2023,regular,14,AP Top 25,,6,194,Ohio State,Big Ten,0,1251
+2023,regular,14,AP Top 25,,2,130,Michigan,Big Ten,10,1495
+2023,regular,14,AP Top 25,,10,213,Penn State,Big Ten,0,961
+2023,regular,14,AP Top 25,,20,2335,Liberty,Conference USA,0,293
+2023,regular,14,AP Top 25,,18,2294,Iowa,Big Ten,0,458
+2023,regular,14,AP Top 25,,7,251,Texas,Big 12,0,1205
+2023,regular,14,AP Top 25,,12,201,Oklahoma,Big 12,0,857
+2023,regular,14,AP Top 25,,16,87,Notre Dame,FBS Independents,0,592
+2023,regular,14,AP Top 25,,25,2567,SMU,American Athletic,0,108
+2023,regular,14,AP Top 25,,17,2655,Tulane,American Athletic,0,557
+2023,regular,14,AP Top 25,,4,52,Florida State,ACC,0,1358
+2023,regular,14,AP Top 25,,15,97,Louisville,ACC,0,689
+2023,regular,14,AP Top 25,,21,152,NC State,ACC,0,269
+2023,regular,14,Coaches Poll,,1,61,Georgia,SEC,59,1571
+2023,regular,14,Coaches Poll,,23,2633,Tennessee,SEC,0,209
+2023,regular,14,Coaches Poll,,19,197,Oklahoma State,Big 12,0,417
+2023,regular,14,Coaches Poll,,13,99,LSU,SEC,0,780
+2023,regular,14,Coaches Poll,,21,204,Oregon State,Pac-12,0,253
+2023,regular,14,Coaches Poll,,25,256,James Madison,Sun Belt,0,79
+2023,regular,14,Coaches Poll,,15,12,Arizona,Pac-12,0,681
+2023,regular,14,Coaches Poll,,8,333,Alabama,SEC,0,1182
+2023,regular,14,Coaches Poll,,11,145,Ole Miss,SEC,0,937
+2023,regular,14,Coaches Poll,,5,2483,Oregon,Pac-12,0,1278
+2023,regular,14,Coaches Poll,,3,264,Washington,Pac-12,0,1417
+2023,regular,14,Coaches Poll,,9,142,Missouri,SEC,0,1034
+2023,regular,14,Coaches Poll,,6,194,Ohio State,Big Ten,0,1250
+2023,regular,14,Coaches Poll,,2,130,Michigan,Big Ten,4,1506
+2023,regular,14,Coaches Poll,,10,213,Penn State,Big Ten,0,967
+2023,regular,14,Coaches Poll,,22,2335,Liberty,Conference USA,0,236
+2023,regular,14,Coaches Poll,,17,2294,Iowa,Big Ten,0,553
+2023,regular,14,Coaches Poll,,7,251,Texas,Big 12,0,1226
+2023,regular,14,Coaches Poll,,12,201,Oklahoma,Big 12,0,895
+2023,regular,14,Coaches Poll,,16,87,Notre Dame,FBS Independents,0,602
+2023,regular,14,Coaches Poll,,24,2567,SMU,American Athletic,0,135
+2023,regular,14,Coaches Poll,,18,2655,Tulane,American Athletic,0,549
+2023,regular,14,Coaches Poll,,4,52,Florida State,ACC,0,1403
+2023,regular,14,Coaches Poll,,14,97,Louisville,ACC,0,716
+2023,regular,14,Coaches Poll,,20,152,NC State,ACC,0,303
+2023,postseason,1,FCS Coaches Poll,,4,70,Idaho,Big Sky,0,448
+2023,postseason,1,FCS Coaches Poll,,12,2046,Austin Peay,UAC,0,264
+2023,postseason,1,FCS Coaches Poll,,25,107,Holy Cross,Patriot,0,56
+2023,postseason,1,FCS Coaches Poll,,19,322,Lafayette,Patriot,0,178
+2023,postseason,1,FCS Coaches Poll,,11,48,Delaware,CAA,0,278
+2023,postseason,1,FCS Coaches Poll,,3,2449,North Dakota State,MVFC,0,513
+2023,postseason,1,FCS Coaches Poll,,13,79,Southern Illinois,MVFC,0,258
+2023,postseason,1,FCS Coaches Poll,,21,2754,Youngstown State,MVFC,0,138
+2023,postseason,1,FCS Coaches Poll,,18,2428,North Carolina Central,MEAC,0,185
+2023,postseason,1,FCS Coaches Poll,,16,155,North Dakota,MVFC,0,223
+2023,postseason,1,FCS Coaches Poll,,4,233,South Dakota,MVFC,0,448
+2023,postseason,1,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,23,575
+2023,postseason,1,FCS Coaches Poll,,20,2382,Mercer,Southern,0,175
+2023,postseason,1,FCS Coaches Poll,,14,2916,Incarnate Word,Southland,0,254
+2023,postseason,1,FCS Coaches Poll,,15,16,Sacramento State,Big Sky,0,238
+2023,postseason,1,FCS Coaches Poll,,17,236,Chattanooga,Southern,0,203
+2023,postseason,1,FCS Coaches Poll,,24,2197,Eastern Illinois,Big South-OVC,0,65
+2023,postseason,1,FCS Coaches Poll,,10,50,Florida A&M,SWAC,0,400
+2023,postseason,1,FCS Coaches Poll,,6,231,Furman,Southern,0,447
+2023,postseason,1,FCS Coaches Poll,,2,149,Montana,Big Sky,0,552
+2023,postseason,1,FCS Coaches Poll,,8,147,Montana State,Big Sky,0,411
+2023,postseason,1,FCS Coaches Poll,,22,257,Richmond,Coastal Athletic,0,130
+2023,postseason,1,FCS Coaches Poll,,7,399,UAlbany,Coastal Athletic,0,429
+2023,postseason,1,FCS Coaches Poll,,23,2630,UT Martin,Big South-OVC,0,100
+2023,postseason,1,FCS Coaches Poll,,9,222,Villanova,Coastal Athletic,0,407
+2023,postseason,1,Coaches Poll,,3,61,Georgia,SEC,0,1389
+2023,postseason,1,Coaches Poll,,17,2633,Tennessee,SEC,0,529
+2023,postseason,1,Coaches Poll,,16,197,Oklahoma State,Big 12,0,575
+2023,postseason,1,Coaches Poll,,19,2306,Kansas State,Big 12,0,386
+2023,postseason,1,Coaches Poll,,23,2305,Kansas,Big 12,0,158
+2023,postseason,1,Coaches Poll,,25,277,West Virginia,Big 12,0,117
+2023,postseason,1,Coaches Poll,,12,99,LSU,SEC,0,890
+2023,postseason,1,Coaches Poll,,11,12,Arizona,Pac-12,0,898
+2023,postseason,1,Coaches Poll,,5,333,Alabama,SEC,0,1356
+2023,postseason,1,Coaches Poll,,9,145,Ole Miss,SEC,0,1082
+2023,postseason,1,Coaches Poll,,7,2483,Oregon,Pac-12,0,1213
+2023,postseason,1,Coaches Poll,,2,264,Washington,Pac-12,0,1507
+2023,postseason,1,Coaches Poll,,8,142,Missouri,SEC,0,1143
+2023,postseason,1,Coaches Poll,,10,194,Ohio State,Big Ten,0,1014
+2023,postseason,1,Coaches Poll,,1,130,Michigan,Big Ten,63,1575
+2023,postseason,1,Coaches Poll,,13,213,Penn State,Big Ten,0,811
+2023,postseason,1,Coaches Poll,,22,2294,Iowa,Big Ten,0,249
+2023,postseason,1,Coaches Poll,,4,251,Texas,Big 12,0,1382
+2023,postseason,1,Coaches Poll,,15,201,Oklahoma,Big 12,0,691
+2023,postseason,1,Coaches Poll,,14,87,Notre Dame,FBS Independents,0,772
+2023,postseason,1,Coaches Poll,,24,2567,SMU,American Athletic,0,119
+2023,postseason,1,Coaches Poll,,6,52,Florida State,ACC,0,1218
+2023,postseason,1,Coaches Poll,,18,97,Louisville,ACC,0,460
+2023,postseason,1,Coaches Poll,,21,152,NC State,ACC,0,271
+2023,postseason,1,Coaches Poll,,20,228,Clemson,ACC,0,334
+2023,postseason,1,AP Top 25,,4,61,Georgia,SEC,0,1328
+2023,postseason,1,AP Top 25,,17,2633,Tennessee,SEC,0,442
+2023,postseason,1,AP Top 25,,16,197,Oklahoma State,Big 12,0,528
+2023,postseason,1,AP Top 25,,18,2306,Kansas State,Big 12,0,402
+2023,postseason,1,AP Top 25,,23,2305,Kansas,Big 12,0,153
+2023,postseason,1,AP Top 25,,12,99,LSU,SEC,0,853
+2023,postseason,1,AP Top 25,,11,12,Arizona,Pac-12,0,861
+2023,postseason,1,AP Top 25,,5,333,Alabama,SEC,0,1321
+2023,postseason,1,AP Top 25,,9,344,Mississippi State,SEC,0,1030
+2023,postseason,1,AP Top 25,,6,2483,Oregon,Pac-12,0,1175
+2023,postseason,1,AP Top 25,,2,264,Washington,Pac-12,0,1459
+2023,postseason,1,AP Top 25,,8,142,Missouri,SEC,0,1092
+2023,postseason,1,AP Top 25,,10,194,Ohio State,Big Ten,0,1006
+2023,postseason,1,AP Top 25,,1,130,Michigan,Big Ten,61,1525
+2023,postseason,1,AP Top 25,,13,213,Penn State,Big Ten,0,796
+2023,postseason,1,AP Top 25,,25,2335,Liberty,Conference USA,0,139
+2023,postseason,1,AP Top 25,,24,2294,Iowa,Big Ten,0,150
+2023,postseason,1,AP Top 25,,3,251,Texas,Big 12,0,1356
+2023,postseason,1,AP Top 25,,15,201,Oklahoma,Big 12,0,691
+2023,postseason,1,AP Top 25,,14,87,Notre Dame,FBS Independents,0,745
+2023,postseason,1,AP Top 25,,22,2567,SMU,American Athletic,0,183
+2023,postseason,1,AP Top 25,,6,52,Florida State,ACC,0,1175
+2023,postseason,1,AP Top 25,,19,97,Louisville,ACC,0,398
+2023,postseason,1,AP Top 25,,21,152,NC State,ACC,0,244
+2023,postseason,1,AP Top 25,,20,228,Clemson,ACC,0,327
+2023,postseason,1,Playoff Committee Rankings,False,4,61,Georgia,SEC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,17,2633,Tennessee,SEC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,16,197,Oklahoma State,Big 12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,18,2306,Kansas State,Big 12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,23,2305,Kansas,Big 12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,12,99,LSU,SEC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,11,12,Arizona,Pac-12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,5,333,Alabama,SEC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,9,145,Ole Miss,SEC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,6,2483,Oregon,Pac-12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,2,264,Washington,Pac-12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,8,142,Missouri,SEC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,10,194,Ohio State,Big Ten,0,0
+2023,postseason,1,Playoff Committee Rankings,False,1,130,Michigan,Big Ten,61,0
+2023,postseason,1,Playoff Committee Rankings,False,13,213,Penn State,Big Ten,0,0
+2023,postseason,1,Playoff Committee Rankings,False,25,2335,Liberty,Conference USA,0,0
+2023,postseason,1,Playoff Committee Rankings,False,24,2294,Iowa,Big Ten,0,0
+2023,postseason,1,Playoff Committee Rankings,False,3,251,Texas,Big 12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,15,201,Oklahoma,Big 12,0,0
+2023,postseason,1,Playoff Committee Rankings,False,14,87,Notre Dame,FBS Independents,0,0
+2023,postseason,1,Playoff Committee Rankings,False,22,2567,SMU,American Athletic,0,0
+2023,postseason,1,Playoff Committee Rankings,False,6,52,Florida State,ACC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,19,97,Louisville,ACC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,21,152,NC State,ACC,0,0
+2023,postseason,1,Playoff Committee Rankings,False,20,228,Clemson,ACC,0,0
+2023,postseason,1,AFCA Division II Coaches Poll,,17,2120,Central Washington,Lone Star,0,262
+2023,postseason,1,AFCA Division II Coaches Poll,,16,132,Bemidji State,Northern Sun,0,264
+2023,postseason,1,AFCA Division II Coaches Poll,,25,134,Minnesota Duluth,Northern Sun,0,69
+2023,postseason,1,AFCA Division II Coaches Poll,,13,2043,Augustana (SD),Northern Sun,0,307
+2023,postseason,1,AFCA Division II Coaches Poll,,21,2364,Minnesota State,Northern Sun,0,147
+2023,postseason,1,AFCA Division II Coaches Poll,,20,2676,Virginia Union,CIAA,0,161
+2023,postseason,1,AFCA Division II Coaches Poll,,18,110243,UT Permian Basin,Lone Star,0,213
+2023,postseason,1,AFCA Division II Coaches Poll,,7,2315,Kutztown,Pennsylvania State Athletic,0,506
+2023,postseason,1,AFCA Division II Coaches Poll,,10,215,Slippery Rock,Pennsylvania State Athletic,0,431
+2023,postseason,1,AFCA Division II Coaches Poll,,12,490,Benedict,SIAC,0,404
+2023,postseason,1,AFCA Division II Coaches Poll,,14,2838,Tiffin,Great Midwest Athletic,0,302
+2023,postseason,1,AFCA Division II Coaches Poll,,4,2331,Lenoir Rhyne,South Atlantic,0,571
+2023,postseason,1,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,0,672
+2023,postseason,1,AFCA Division II Coaches Poll,,15,2714,Western Colorado,Rocky Mountain,0,266
+2023,postseason,1,AFCA Division II Coaches Poll,,9,2222,Ferris State,GLIAC,0,436
+2023,postseason,1,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,0,612
+2023,postseason,1,AFCA Division II Coaches Poll,,1,2264,Harding,Great American,28,700
+2023,postseason,1,AFCA Division II Coaches Poll,,24,2271,Henderson State,Great American,0,80
+2023,postseason,1,AFCA Division II Coaches Poll,,22,2292,Indianapolis,Great Lakes,0,141
+2023,postseason,1,AFCA Division II Coaches Poll,,11,2170,Delta State,Gulf South,0,407
+2023,postseason,1,AFCA Division II Coaches Poll,,8,2673,Valdosta State,Gulf South,0,464
+2023,postseason,1,AFCA Division II Coaches Poll,,6,2118,Central Missouri,Mid America,0,523
+2023,postseason,1,AFCA Division II Coaches Poll,,5,90,Pittsburg State,Mid America,0,525
+2023,postseason,1,AFCA Division II Coaches Poll,,19,2128,Charleston (WV),Mountain East,0,179
+2023,postseason,1,AFCA Division II Coaches Poll,,23,110242,West Florida,Gulf South,0,113
+2023,postseason,1,AFCA Division III Coaches Poll,,14,216,Susquehanna,Landmark Conference,0,548
+2023,postseason,1,AFCA Division III Coaches Poll,,18,175,Ithaca,Liberty League,0,316
+2023,postseason,1,AFCA Division III Coaches Poll,,1,2782,SUNY Cortland,Empire 8,49,1225
+2023,postseason,1,AFCA Division III Coaches Poll,,3,2685,Wartburg,American Rivers,0,1122
+2023,postseason,1,AFCA Division III Coaches Poll,,17,2810,Hardin Simmons,American Southwest,0,372
+2023,postseason,1,AFCA Division III Coaches Poll,,2,3071,North Central College,CCIW,0,1176
+2023,postseason,1,AFCA Division III Coaches Poll,,13,396,Wheaton (IL),CCIW,0,659
+2023,postseason,1,AFCA Division III Coaches Poll,,7,2800,Alma,Michigan,0,889
+2023,postseason,1,AFCA Division III Coaches Poll,,11,386,Trinity (TX),Southern Athletic,0,723
+2023,postseason,1,AFCA Division III Coaches Poll,,23,2757,Berry,Southern Athletic,0,177
+2023,postseason,1,AFCA Division III Coaches Poll,,4,2740,Wisconsin La Crosse,Wisconsin,0,994
+2023,postseason,1,AFCA Division III Coaches Poll,,5,2745,Wisconsin Whitewater,Wisconsin,0,988
+2023,postseason,1,AFCA Division III Coaches Poll,,10,146,Grove City,Presidents',0,731
+2023,postseason,1,AFCA Division III Coaches Poll,,8,118,Johns Hopkins,Centennial,0,866
+2023,postseason,1,AFCA Division III Coaches Poll,,19,2422,Muhlenberg,Centennial,0,273
+2023,postseason,1,AFCA Division III Coaches Poll,,15,452,Endicott,Commonwealth Coast,0,512
+2023,postseason,1,AFCA Division III Coaches Poll,,20,237,Union,Liberty League,0,244
+2023,postseason,1,AFCA Division III Coaches Poll,,22,2600,Saint John's (MN),Minnesota,0,195
+2023,postseason,1,AFCA Division III Coaches Poll,,21,83,DePauw,North Coast,0,220
+2023,postseason,1,AFCA Division III Coaches Poll,,12,2044,Aurora,NACC,0,687
+2023,postseason,1,AFCA Division III Coaches Poll,,24,203,Linfield,Northwest,0,172
+2023,postseason,1,AFCA Division III Coaches Poll,,16,2721,Whitworth,Northwest,0,467
+2023,postseason,1,AFCA Division III Coaches Poll,,25,2302,John Carroll,Ohio,0,96
+2023,postseason,1,AFCA Division III Coaches Poll,,9,426,Mount Union,Ohio,0,818
+2023,postseason,1,AFCA Division III Coaches Poll,,6,2516,Randolph Macon,Old Dominion,0,987

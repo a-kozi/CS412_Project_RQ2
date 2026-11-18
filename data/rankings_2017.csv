@@ -1,0 +1,1601 @@
+season,seasonType,week,poll,isFinal,rank,teamId,school,conference,firstPlaceVotes,points
+2017,postseason,1,Coaches Poll,,2,61,Georgia,SEC,0,1485
+2017,postseason,1,Coaches Poll,,14,197,Oklahoma State,Big 12,0,757
+2017,postseason,1,Coaches Poll,,9,2628,TCU,Big 12,0,1013
+2017,postseason,1,Coaches Poll,,19,24,Stanford,Pac-12,0,354
+2017,postseason,1,Coaches Poll,,15,264,Washington,Pac-12,0,706
+2017,postseason,1,Coaches Poll,,10,30,USC,Pac-12,0,904
+2017,postseason,1,Coaches Poll,,12,2,Auburn,SEC,0,885
+2017,postseason,1,Coaches Poll,,18,99,LSU,SEC,0,424
+2017,postseason,1,Coaches Poll,,1,333,Alabama,SEC,62,1550
+2017,postseason,1,Coaches Poll,,20,344,Mississippi State,SEC,0,349
+2017,postseason,1,Coaches Poll,,5,194,Ohio State,Big Ten,0,1304
+2017,postseason,1,Coaches Poll,,16,127,Michigan State,Big Ten,0,682
+2017,postseason,1,Coaches Poll,,8,213,Penn State,Big Ten,0,1134
+2017,postseason,1,Coaches Poll,,6,275,Wisconsin,Big Ten,0,1223
+2017,postseason,1,Coaches Poll,,17,77,Northwestern,Big Ten,0,543
+2017,postseason,1,Coaches Poll,,3,201,Oklahoma,Big 12,0,1414
+2017,postseason,1,Coaches Poll,,11,87,Notre Dame,FBS Independents,0,888
+2017,postseason,1,Coaches Poll,,21,58,South Florida,American Athletic,0,285
+2017,postseason,1,Coaches Poll,,7,2116,UCF,American Athletic,0,1202
+2017,postseason,1,Coaches Poll,,24,235,Memphis,American Athletic,0,149
+2017,postseason,1,Coaches Poll,,4,228,Clemson,ACC,0,1329
+2017,postseason,1,Coaches Poll,,23,152,NC State,ACC,0,198
+2017,postseason,1,Coaches Poll,,25,259,Virginia Tech,ACC,0,96
+2017,postseason,1,Coaches Poll,,13,2390,Miami,ACC,0,769
+2017,postseason,1,Coaches Poll,,22,68,Boise State,Mountain West,0,242
+2017,postseason,1,AP Top 25,,2,61,Georgia,SEC,0,1454
+2017,postseason,1,AP Top 25,,14,197,Oklahoma State,Big 12,0,758
+2017,postseason,1,AP Top 25,,9,2628,TCU,Big 12,0,974
+2017,postseason,1,AP Top 25,,20,24,Stanford,Pac-12,0,336
+2017,postseason,1,AP Top 25,,16,264,Washington,Pac-12,0,668
+2017,postseason,1,AP Top 25,,12,30,USC,Pac-12,0,839
+2017,postseason,1,AP Top 25,,10,2,Auburn,SEC,0,917
+2017,postseason,1,AP Top 25,,18,99,LSU,SEC,0,368
+2017,postseason,1,AP Top 25,,1,333,Alabama,SEC,57,1521
+2017,postseason,1,AP Top 25,,19,344,Mississippi State,SEC,0,359
+2017,postseason,1,AP Top 25,,5,194,Ohio State,Big Ten,0,1286
+2017,postseason,1,AP Top 25,,15,127,Michigan State,Big Ten,0,705
+2017,postseason,1,AP Top 25,,8,213,Penn State,Big Ten,0,1120
+2017,postseason,1,AP Top 25,,7,275,Wisconsin,Big Ten,0,1194
+2017,postseason,1,AP Top 25,,17,77,Northwestern,Big Ten,0,528
+2017,postseason,1,AP Top 25,,3,201,Oklahoma,Big 12,0,1374
+2017,postseason,1,AP Top 25,,11,87,Notre Dame,FBS Independents,0,857
+2017,postseason,1,AP Top 25,,21,58,South Florida,American Athletic,0,267
+2017,postseason,1,AP Top 25,,6,2116,UCF,American Athletic,4,1248
+2017,postseason,1,AP Top 25,,25,235,Memphis,American Athletic,0,119
+2017,postseason,1,AP Top 25,,4,228,Clemson,ACC,0,1292
+2017,postseason,1,AP Top 25,,23,152,NC State,ACC,0,232
+2017,postseason,1,AP Top 25,,24,259,Virginia Tech,ACC,0,126
+2017,postseason,1,AP Top 25,,13,2390,Miami,ACC,0,769
+2017,postseason,1,AP Top 25,,22,68,Boise State,Mountain West,0,251
+2017,postseason,1,FCS Coaches Poll,,9,338,Kennesaw State,Big South,0,427
+2017,postseason,1,FCS Coaches Poll,,13,253,Southern Utah,Big Sky,0,329
+2017,postseason,1,FCS Coaches Poll,,14,2755,Grambling,SWAC,0,294
+2017,postseason,1,FCS Coaches Poll,,21,2210,Elon,CAA,0,162
+2017,postseason,1,FCS Coaches Poll,,11,2619,Stony Brook,CAA,0,375
+2017,postseason,1,FCS Coaches Poll,,15,160,New Hampshire,CAA,0,279
+2017,postseason,1,FCS Coaches Poll,,2,256,James Madison,CAA,1,623
+2017,postseason,1,FCS Coaches Poll,,8,2110,Central Arkansas,Southland,0,431
+2017,postseason,1,FCS Coaches Poll,,10,55,Jacksonville State,OVC,0,423
+2017,postseason,1,FCS Coaches Poll,,3,2534,Sam Houston,Southland,0,559
+2017,postseason,1,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,24,646
+2017,postseason,1,FCS Coaches Poll,,19,2460,Northern Iowa,MVFC,0,182
+2017,postseason,1,FCS Coaches Poll,,12,2710,Western Illinois,MVFC,0,356
+2017,postseason,1,FCS Coaches Poll,,16,233,South Dakota,MVFC,0,239
+2017,postseason,1,FCS Coaches Poll,,4,2571,South Dakota State,MVFC,0,557
+2017,postseason,1,FCS Coaches Poll,,17,2535,Samford,Southern,0,222
+2017,postseason,1,FCS Coaches Poll,,22,331,Eastern Washington,Big Sky,0,122
+2017,postseason,1,FCS Coaches Poll,,20,231,Furman,Southern,0,173
+2017,postseason,1,FCS Coaches Poll,,18,2377,McNeese,Southland,0,213
+2017,postseason,1,FCS Coaches Poll,,23,2447,Nicholls,Southland,0,110
+2017,postseason,1,FCS Coaches Poll,,6,2448,North Carolina A&T,MEAC,1,476
+2017,postseason,1,FCS Coaches Poll,,25,301,San Diego,Pioneer,0,72
+2017,postseason,1,FCS Coaches Poll,,5,2692,Weber State,Big Sky,0,503
+2017,postseason,1,FCS Coaches Poll,,7,2747,Wofford,Southern,0,445
+2017,postseason,1,FCS Coaches Poll,,24,43,Yale,Ivy,0,102
+2017,postseason,1,AFCA Division II Coaches Poll,,1,2837,East Texas A&M,Lone Star,33,825
+2017,postseason,1,AFCA Division II Coaches Poll,,2,110242,West Florida,Gulf South,0,774
+2017,postseason,1,AFCA Division II Coaches Poll,,23,2075,Bowie State,CIAA,0,176
+2017,postseason,1,AFCA Division II Coaches Poll,,18,330,Virginia State,CIAA,0,233
+2017,postseason,1,AFCA Division II Coaches Poll,,7,2120,Central Washington,Great Northwest,0,566
+2017,postseason,1,AFCA Division II Coaches Poll,,10,308,Ashland,GLIAC,0,493
+2017,postseason,1,AFCA Division II Coaches Poll,,14,2974,Shepherd,Mountain East,0,396
+2017,postseason,1,AFCA Division II Coaches Poll,,22,2224,Findlay,Great Midwest Athletic,0,186
+2017,postseason,1,AFCA Division II Coaches Poll,,24,351,Wingate,South Atlantic,0,159
+2017,postseason,1,AFCA Division II Coaches Poll,,20,2894,Sioux Falls,Northern Sun,0,229
+2017,postseason,1,AFCA Division II Coaches Poll,,17,2570,CSU Pueblo,Rocky Mountain,0,238
+2017,postseason,1,AFCA Division II Coaches Poll,,5,2222,Ferris State,GLIAC,0,612
+2017,postseason,1,AFCA Division II Coaches Poll,,6,2264,Harding,Great American,0,574
+2017,postseason,1,AFCA Division II Coaches Poll,,13,2292,Indianapolis,Great Lakes,0,409
+2017,postseason,1,AFCA Division II Coaches Poll,,21,2170,Delta State,Gulf South,0,212
+2017,postseason,1,AFCA Division II Coaches Poll,,4,2364,Minnesota State,Northern Sun,0,707
+2017,postseason,1,AFCA Division II Coaches Poll,,12,2695,West Alabama,Gulf South,0,456
+2017,postseason,1,AFCA Division II Coaches Poll,,11,2395,Midwestern State,Lone Star,0,472
+2017,postseason,1,AFCA Division II Coaches Poll,,8,2231,Fort Hays,Mid America,0,533
+2017,postseason,1,AFCA Division II Coaches Poll,,16,138,Northwest Missouri State,Mid America,0,272
+2017,postseason,1,AFCA Division II Coaches Poll,,9,2038,Assumption,Northeast 10,0,511
+2017,postseason,1,AFCA Division II Coaches Poll,,19,2698,West Georgia,Gulf South,0,230
+2017,postseason,1,AFCA Division II Coaches Poll,,15,2851,Winona State,Northern Sun,0,287
+2017,postseason,1,AFCA Division II Coaches Poll,,3,2291,IU Pennsylvania,Pennsylvania State Athletic,0,730
+2017,postseason,1,AFCA Division II Coaches Poll,,25,2559,Shippensburg,Pennsylvania State Athletic,0,101
+2017,regular,15,Coaches Poll,,3,61,Georgia,SEC,2,1416
+2017,regular,15,Coaches Poll,,17,197,Oklahoma State,Big 12,0,522
+2017,regular,15,Coaches Poll,,13,2628,TCU,Big 12,0,807
+2017,regular,15,Coaches Poll,,16,24,Stanford,Pac-12,0,607
+2017,regular,15,Coaches Poll,,12,264,Washington,Pac-12,0,855
+2017,regular,15,Coaches Poll,,21,265,Washington State,Pac-12,0,310
+2017,regular,15,Coaches Poll,,7,30,USC,Pac-12,0,1140
+2017,regular,15,Coaches Poll,,8,2,Auburn,SEC,0,1085
+2017,regular,15,Coaches Poll,,14,99,LSU,SEC,0,638
+2017,regular,15,Coaches Poll,,4,333,Alabama,SEC,0,1312
+2017,regular,15,Coaches Poll,,23,344,Mississippi State,SEC,0,134
+2017,regular,15,Coaches Poll,,5,194,Ohio State,Big Ten,0,1298
+2017,regular,15,Coaches Poll,,19,127,Michigan State,Big Ten,0,474
+2017,regular,15,Coaches Poll,,9,213,Penn State,Big Ten,0,1006
+2017,regular,15,Coaches Poll,,6,275,Wisconsin,Big Ten,0,1162
+2017,regular,15,Coaches Poll,,20,77,Northwestern,Big Ten,0,370
+2017,regular,15,Coaches Poll,,2,201,Oklahoma,Big 12,10,1462
+2017,regular,15,Coaches Poll,,15,87,Notre Dame,FBS Independents,0,628
+2017,regular,15,Coaches Poll,,24,58,South Florida,American Athletic,0,126
+2017,regular,15,Coaches Poll,,10,2116,UCF,American Athletic,0,986
+2017,regular,15,Coaches Poll,,18,235,Memphis,American Athletic,0,485
+2017,regular,15,Coaches Poll,,1,228,Clemson,ACC,49,1510
+2017,regular,15,Coaches Poll,,22,259,Virginia Tech,ACC,0,302
+2017,regular,15,Coaches Poll,,11,2390,Miami,ACC,0,934
+2017,regular,15,Coaches Poll,,25,68,Boise State,Mountain West,0,72
+2017,regular,15,AP Top 25,,3,61,Georgia,SEC,0,1409
+2017,regular,15,AP Top 25,,17,197,Oklahoma State,Big 12,0,549
+2017,regular,15,AP Top 25,,13,2628,TCU,Big 12,0,816
+2017,regular,15,AP Top 25,,15,24,Stanford,Pac-12,0,629
+2017,regular,15,AP Top 25,,12,264,Washington,Pac-12,0,820
+2017,regular,15,AP Top 25,,21,265,Washington State,Pac-12,0,342
+2017,regular,15,AP Top 25,,8,30,USC,Pac-12,0,1101
+2017,regular,15,AP Top 25,,7,2,Auburn,SEC,0,1123
+2017,regular,15,AP Top 25,,16,99,LSU,SEC,0,599
+2017,regular,15,AP Top 25,,4,333,Alabama,SEC,0,1307
+2017,regular,15,AP Top 25,,24,344,Mississippi State,SEC,0,103
+2017,regular,15,AP Top 25,,5,194,Ohio State,Big Ten,0,1300
+2017,regular,15,AP Top 25,,18,127,Michigan State,Big Ten,0,487
+2017,regular,15,AP Top 25,,9,213,Penn State,Big Ten,0,1008
+2017,regular,15,AP Top 25,,6,275,Wisconsin,Big Ten,0,1162
+2017,regular,15,AP Top 25,,20,77,Northwestern,Big Ten,0,398
+2017,regular,15,AP Top 25,,2,201,Oklahoma,Big 12,18,1474
+2017,regular,15,AP Top 25,,14,87,Notre Dame,FBS Independents,0,632
+2017,regular,15,AP Top 25,,23,58,South Florida,American Athletic,0,115
+2017,regular,15,AP Top 25,,10,2116,UCF,American Athletic,0,983
+2017,regular,15,AP Top 25,,19,235,Memphis,American Athletic,0,475
+2017,regular,15,AP Top 25,,1,228,Clemson,ACC,43,1506
+2017,regular,15,AP Top 25,,22,259,Virginia Tech,ACC,0,323
+2017,regular,15,AP Top 25,,11,2390,Miami,ACC,0,948
+2017,regular,15,AP Top 25,,25,68,Boise State,Mountain West,0,59
+2017,regular,15,Playoff Committee Rankings,True,3,61,Georgia,SEC,0,0
+2017,regular,15,Playoff Committee Rankings,True,19,197,Oklahoma State,Big 12,0,0
+2017,regular,15,Playoff Committee Rankings,True,15,2628,TCU,Big 12,0,0
+2017,regular,15,Playoff Committee Rankings,True,13,24,Stanford,Pac-12,0,0
+2017,regular,15,Playoff Committee Rankings,True,11,264,Washington,Pac-12,0,0
+2017,regular,15,Playoff Committee Rankings,True,18,265,Washington State,Pac-12,0,0
+2017,regular,15,Playoff Committee Rankings,True,8,30,USC,Pac-12,0,0
+2017,regular,15,Playoff Committee Rankings,True,7,2,Auburn,SEC,0,0
+2017,regular,15,Playoff Committee Rankings,True,17,99,LSU,SEC,0,0
+2017,regular,15,Playoff Committee Rankings,True,4,333,Alabama,SEC,0,0
+2017,regular,15,Playoff Committee Rankings,True,23,344,Mississippi State,SEC,0,0
+2017,regular,15,Playoff Committee Rankings,True,5,194,Ohio State,Big Ten,0,0
+2017,regular,15,Playoff Committee Rankings,True,16,127,Michigan State,Big Ten,0,0
+2017,regular,15,Playoff Committee Rankings,True,9,213,Penn State,Big Ten,0,0
+2017,regular,15,Playoff Committee Rankings,True,6,275,Wisconsin,Big Ten,0,0
+2017,regular,15,Playoff Committee Rankings,True,21,77,Northwestern,Big Ten,0,0
+2017,regular,15,Playoff Committee Rankings,True,2,201,Oklahoma,Big 12,0,0
+2017,regular,15,Playoff Committee Rankings,True,14,87,Notre Dame,FBS Independents,0,0
+2017,regular,15,Playoff Committee Rankings,True,12,2116,UCF,American Athletic,0,0
+2017,regular,15,Playoff Committee Rankings,True,20,235,Memphis,American Athletic,0,0
+2017,regular,15,Playoff Committee Rankings,True,1,228,Clemson,ACC,0,0
+2017,regular,15,Playoff Committee Rankings,True,24,152,NC State,ACC,0,0
+2017,regular,15,Playoff Committee Rankings,True,22,259,Virginia Tech,ACC,0,0
+2017,regular,15,Playoff Committee Rankings,True,10,2390,Miami,ACC,0,0
+2017,regular,15,Playoff Committee Rankings,True,25,68,Boise State,Mountain West,0,0
+2017,regular,14,Coaches Poll,,6,61,Georgia,SEC,0,1269
+2017,regular,14,Coaches Poll,,18,197,Oklahoma State,Big 12,0,506
+2017,regular,14,Coaches Poll,,12,2628,TCU,Big 12,0,934
+2017,regular,14,Coaches Poll,,15,24,Stanford,Pac-12,0,640
+2017,regular,14,Coaches Poll,,13,264,Washington,Pac-12,0,822
+2017,regular,14,Coaches Poll,,22,265,Washington State,Pac-12,0,266
+2017,regular,14,Coaches Poll,,9,30,USC,Pac-12,0,990
+2017,regular,14,Coaches Poll,,4,2,Auburn,SEC,4,1402
+2017,regular,14,Coaches Poll,,16,99,LSU,SEC,0,596
+2017,regular,14,Coaches Poll,,5,333,Alabama,SEC,0,1272
+2017,regular,14,Coaches Poll,,24,344,Mississippi State,SEC,0,124
+2017,regular,14,Coaches Poll,,7,194,Ohio State,Big Ten,0,1123
+2017,regular,14,Coaches Poll,,19,127,Michigan State,Big Ten,0,476
+2017,regular,14,Coaches Poll,,10,213,Penn State,Big Ten,0,970
+2017,regular,14,Coaches Poll,,3,275,Wisconsin,Big Ten,21,1454
+2017,regular,14,Coaches Poll,,20,77,Northwestern,Big Ten,0,387
+2017,regular,14,Coaches Poll,,2,201,Oklahoma,Big 12,12,1462
+2017,regular,14,Coaches Poll,,17,87,Notre Dame,FBS Independents,0,541
+2017,regular,14,Coaches Poll,,23,58,South Florida,American Athletic,0,128
+2017,regular,14,Coaches Poll,,11,2116,UCF,American Athletic,0,957
+2017,regular,14,Coaches Poll,,14,235,Memphis,American Athletic,0,656
+2017,regular,14,Coaches Poll,,1,228,Clemson,ACC,25,1485
+2017,regular,14,Coaches Poll,,21,259,Virginia Tech,ACC,0,297
+2017,regular,14,Coaches Poll,,7,2390,Miami,ACC,0,1123
+2017,regular,14,Coaches Poll,,25,21,San Diego State,Mountain West,0,86
+2017,regular,14,AP Top 25,,6,61,Georgia,SEC,0,1246
+2017,regular,14,AP Top 25,,18,197,Oklahoma State,Big 12,0,532
+2017,regular,14,AP Top 25,,10,2628,TCU,Big 12,0,956
+2017,regular,14,AP Top 25,,14,24,Stanford,Pac-12,0,693
+2017,regular,14,AP Top 25,,13,264,Washington,Pac-12,0,764
+2017,regular,14,AP Top 25,,21,265,Washington State,Pac-12,0,328
+2017,regular,14,AP Top 25,,11,30,USC,Pac-12,0,936
+2017,regular,14,AP Top 25,,4,2,Auburn,SEC,0,1374
+2017,regular,14,AP Top 25,,17,99,LSU,SEC,0,566
+2017,regular,14,AP Top 25,,5,333,Alabama,SEC,0,1254
+2017,regular,14,AP Top 25,,24,344,Mississippi State,SEC,0,88
+2017,regular,14,AP Top 25,,8,194,Ohio State,Big Ten,0,1112
+2017,regular,14,AP Top 25,,19,127,Michigan State,Big Ten,0,457
+2017,regular,14,AP Top 25,,9,213,Penn State,Big Ten,0,960
+2017,regular,14,AP Top 25,,3,275,Wisconsin,Big Ten,10,1405
+2017,regular,14,AP Top 25,,20,77,Northwestern,Big Ten,0,378
+2017,regular,14,AP Top 25,,2,201,Oklahoma,Big 12,24,1461
+2017,regular,14,AP Top 25,,15,87,Notre Dame,FBS Independents,0,592
+2017,regular,14,AP Top 25,,23,58,South Florida,American Athletic,0,114
+2017,regular,14,AP Top 25,,12,2116,UCF,American Athletic,0,906
+2017,regular,14,AP Top 25,,16,235,Memphis,American Athletic,0,582
+2017,regular,14,AP Top 25,,1,228,Clemson,ACC,27,1478
+2017,regular,14,AP Top 25,,22,259,Virginia Tech,ACC,0,298
+2017,regular,14,AP Top 25,,7,2390,Miami,ACC,0,1119
+2017,regular,14,AP Top 25,,25,278,Fresno State,Mountain West,0,57
+2017,regular,14,Playoff Committee Rankings,False,6,61,Georgia,SEC,0,0
+2017,regular,14,Playoff Committee Rankings,False,19,197,Oklahoma State,Big 12,0,0
+2017,regular,14,Playoff Committee Rankings,False,11,2628,TCU,Big 12,0,0
+2017,regular,14,Playoff Committee Rankings,False,12,24,Stanford,Pac-12,0,0
+2017,regular,14,Playoff Committee Rankings,False,13,264,Washington,Pac-12,0,0
+2017,regular,14,Playoff Committee Rankings,False,18,265,Washington State,Pac-12,0,0
+2017,regular,14,Playoff Committee Rankings,False,10,30,USC,Pac-12,0,0
+2017,regular,14,Playoff Committee Rankings,False,2,2,Auburn,SEC,0,0
+2017,regular,14,Playoff Committee Rankings,False,17,99,LSU,SEC,0,0
+2017,regular,14,Playoff Committee Rankings,False,5,333,Alabama,SEC,0,0
+2017,regular,14,Playoff Committee Rankings,False,23,344,Mississippi State,SEC,0,0
+2017,regular,14,Playoff Committee Rankings,False,8,194,Ohio State,Big Ten,0,0
+2017,regular,14,Playoff Committee Rankings,False,16,127,Michigan State,Big Ten,0,0
+2017,regular,14,Playoff Committee Rankings,False,9,213,Penn State,Big Ten,0,0
+2017,regular,14,Playoff Committee Rankings,False,4,275,Wisconsin,Big Ten,0,0
+2017,regular,14,Playoff Committee Rankings,False,21,77,Northwestern,Big Ten,0,0
+2017,regular,14,Playoff Committee Rankings,False,3,201,Oklahoma,Big 12,0,0
+2017,regular,14,Playoff Committee Rankings,False,15,87,Notre Dame,FBS Independents,0,0
+2017,regular,14,Playoff Committee Rankings,False,14,2116,UCF,American Athletic,0,0
+2017,regular,14,Playoff Committee Rankings,False,20,235,Memphis,American Athletic,0,0
+2017,regular,14,Playoff Committee Rankings,False,1,228,Clemson,ACC,0,0
+2017,regular,14,Playoff Committee Rankings,False,24,152,NC State,ACC,0,0
+2017,regular,14,Playoff Committee Rankings,False,22,259,Virginia Tech,ACC,0,0
+2017,regular,14,Playoff Committee Rankings,False,7,2390,Miami,ACC,0,0
+2017,regular,14,Playoff Committee Rankings,False,25,278,Fresno State,Mountain West,0,0
+2017,regular,13,Coaches Poll,,7,61,Georgia,SEC,0,1221
+2017,regular,13,Coaches Poll,,21,197,Oklahoma State,Big 12,0,366
+2017,regular,13,Coaches Poll,,13,2628,TCU,Big 12,0,861
+2017,regular,13,Coaches Poll,,20,24,Stanford,Pac-12,0,383
+2017,regular,13,Coaches Poll,,14,264,Washington,Pac-12,0,735
+2017,regular,13,Coaches Poll,,15,265,Washington State,Pac-12,0,684
+2017,regular,13,Coaches Poll,,10,30,USC,Pac-12,0,976
+2017,regular,13,Coaches Poll,,6,2,Auburn,SEC,0,1271
+2017,regular,13,Coaches Poll,,18,99,LSU,SEC,0,430
+2017,regular,13,Coaches Poll,,1,333,Alabama,SEC,64,1600
+2017,regular,13,Coaches Poll,,17,344,Mississippi State,SEC,0,552
+2017,regular,13,Coaches Poll,,8,194,Ohio State,Big Ten,0,1103
+2017,regular,13,Coaches Poll,,22,127,Michigan State,Big Ten,0,326
+2017,regular,13,Coaches Poll,,11,213,Penn State,Big Ten,0,956
+2017,regular,13,Coaches Poll,,4,275,Wisconsin,Big Ten,0,1414
+2017,regular,13,Coaches Poll,,23,77,Northwestern,Big Ten,0,243
+2017,regular,13,Coaches Poll,,5,201,Oklahoma,Big 12,0,1408
+2017,regular,13,Coaches Poll,,9,87,Notre Dame,FBS Independents,0,1019
+2017,regular,13,Coaches Poll,,19,58,South Florida,American Athletic,0,388
+2017,regular,13,Coaches Poll,,12,2116,UCF,American Athletic,0,915
+2017,regular,13,Coaches Poll,,16,235,Memphis,American Athletic,0,566
+2017,regular,13,Coaches Poll,,3,228,Clemson,ACC,0,1429
+2017,regular,13,Coaches Poll,,25,259,Virginia Tech,ACC,0,119
+2017,regular,13,Coaches Poll,,2,2390,Miami,ACC,0,1492
+2017,regular,13,Coaches Poll,,24,68,Boise State,Mountain West,0,124
+2017,regular,13,AP Top 25,,7,61,Georgia,SEC,0,1157
+2017,regular,13,AP Top 25,,18,197,Oklahoma State,Big 12,0,422
+2017,regular,13,AP Top 25,,10,2628,TCU,Big 12,0,906
+2017,regular,13,AP Top 25,,20,24,Stanford,Pac-12,0,407
+2017,regular,13,AP Top 25,,15,264,Washington,Pac-12,0,613
+2017,regular,13,AP Top 25,,14,265,Washington State,Pac-12,0,697
+2017,regular,13,AP Top 25,,11,30,USC,Pac-12,0,891
+2017,regular,13,AP Top 25,,6,2,Auburn,SEC,0,1203
+2017,regular,13,AP Top 25,,19,99,LSU,SEC,0,415
+2017,regular,13,AP Top 25,,1,333,Alabama,SEC,58,1522
+2017,regular,13,AP Top 25,,16,344,Mississippi State,SEC,0,573
+2017,regular,13,AP Top 25,,8,194,Ohio State,Big Ten,0,1064
+2017,regular,13,AP Top 25,,21,127,Michigan State,Big Ten,0,366
+2017,regular,13,AP Top 25,,12,213,Penn State,Big Ten,0,888
+2017,regular,13,AP Top 25,,5,275,Wisconsin,Big Ten,0,1328
+2017,regular,13,AP Top 25,,23,77,Northwestern,Big Ten,0,232
+2017,regular,13,AP Top 25,,3,201,Oklahoma,Big 12,0,1370
+2017,regular,13,AP Top 25,,9,87,Notre Dame,FBS Independents,0,1023
+2017,regular,13,AP Top 25,,22,58,South Florida,American Athletic,0,247
+2017,regular,13,AP Top 25,,13,2116,UCF,American Athletic,0,833
+2017,regular,13,AP Top 25,,17,235,Memphis,American Athletic,0,496
+2017,regular,13,AP Top 25,,4,228,Clemson,ACC,0,1355
+2017,regular,13,AP Top 25,,24,259,Virginia Tech,ACC,0,136
+2017,regular,13,AP Top 25,,2,2390,Miami,ACC,3,1433
+2017,regular,13,AP Top 25,,25,68,Boise State,Mountain West,0,96
+2017,regular,13,Playoff Committee Rankings,False,7,61,Georgia,SEC,0,0
+2017,regular,13,Playoff Committee Rankings,False,24,2579,South Carolina,SEC,0,0
+2017,regular,13,Playoff Committee Rankings,False,19,197,Oklahoma State,Big 12,0,0
+2017,regular,13,Playoff Committee Rankings,False,12,2628,TCU,Big 12,0,0
+2017,regular,13,Playoff Committee Rankings,False,21,24,Stanford,Pac-12,0,0
+2017,regular,13,Playoff Committee Rankings,False,17,264,Washington,Pac-12,0,0
+2017,regular,13,Playoff Committee Rankings,False,13,265,Washington State,Pac-12,0,0
+2017,regular,13,Playoff Committee Rankings,False,11,30,USC,Pac-12,0,0
+2017,regular,13,Playoff Committee Rankings,False,6,2,Auburn,SEC,0,0
+2017,regular,13,Playoff Committee Rankings,False,18,99,LSU,SEC,0,0
+2017,regular,13,Playoff Committee Rankings,False,1,333,Alabama,SEC,0,0
+2017,regular,13,Playoff Committee Rankings,False,14,344,Mississippi State,SEC,0,0
+2017,regular,13,Playoff Committee Rankings,False,9,194,Ohio State,Big Ten,0,0
+2017,regular,13,Playoff Committee Rankings,False,16,127,Michigan State,Big Ten,0,0
+2017,regular,13,Playoff Committee Rankings,False,10,213,Penn State,Big Ten,0,0
+2017,regular,13,Playoff Committee Rankings,False,5,275,Wisconsin,Big Ten,0,0
+2017,regular,13,Playoff Committee Rankings,False,22,77,Northwestern,Big Ten,0,0
+2017,regular,13,Playoff Committee Rankings,False,4,201,Oklahoma,Big 12,0,0
+2017,regular,13,Playoff Committee Rankings,False,8,87,Notre Dame,FBS Independents,0,0
+2017,regular,13,Playoff Committee Rankings,False,15,2116,UCF,American Athletic,0,0
+2017,regular,13,Playoff Committee Rankings,False,20,235,Memphis,American Athletic,0,0
+2017,regular,13,Playoff Committee Rankings,False,3,228,Clemson,ACC,0,0
+2017,regular,13,Playoff Committee Rankings,False,25,259,Virginia Tech,ACC,0,0
+2017,regular,13,Playoff Committee Rankings,False,2,2390,Miami,ACC,0,0
+2017,regular,13,Playoff Committee Rankings,False,23,68,Boise State,Mountain West,0,0
+2017,regular,13,FCS Coaches Poll,,16,338,Kennesaw State,Big South,0,224
+2017,regular,13,FCS Coaches Poll,,23,2405,Monmouth,Big South,0,65
+2017,regular,13,FCS Coaches Poll,,13,253,Southern Utah,Big Sky,0,326
+2017,regular,13,FCS Coaches Poll,,12,2755,Grambling,SWAC,0,357
+2017,regular,13,FCS Coaches Poll,,17,2210,Elon,CAA,0,209
+2017,regular,13,FCS Coaches Poll,,11,2619,Stony Brook,CAA,0,364
+2017,regular,13,FCS Coaches Poll,,20,160,New Hampshire,CAA,0,142
+2017,regular,13,FCS Coaches Poll,,1,256,James Madison,CAA,26,650
+2017,regular,13,FCS Coaches Poll,,3,2110,Central Arkansas,Southland,0,588
+2017,regular,13,FCS Coaches Poll,,2,55,Jacksonville State,OVC,0,612
+2017,regular,13,FCS Coaches Poll,,5,2534,Sam Houston,Southland,0,538
+2017,regular,13,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,547
+2017,regular,13,FCS Coaches Poll,,21,2460,Northern Iowa,MVFC,0,138
+2017,regular,13,FCS Coaches Poll,,10,2710,Western Illinois,MVFC,0,410
+2017,regular,13,FCS Coaches Poll,,18,233,South Dakota,MVFC,0,207
+2017,regular,13,FCS Coaches Poll,,6,2571,South Dakota State,MVFC,0,537
+2017,regular,13,FCS Coaches Poll,,14,2535,Samford,Southern,0,317
+2017,regular,13,FCS Coaches Poll,,19,331,Eastern Washington,Big Sky,0,189
+2017,regular,13,FCS Coaches Poll,,25,231,Furman,Southern,0,57
+2017,regular,13,FCS Coaches Poll,,15,2377,McNeese,Southland,0,242
+2017,regular,13,FCS Coaches Poll,,22,2447,Nicholls,Southland,0,115
+2017,regular,13,FCS Coaches Poll,,7,2448,North Carolina A&T,MEAC,0,481
+2017,regular,13,FCS Coaches Poll,,8,2692,Weber State,Big Sky,0,438
+2017,regular,13,FCS Coaches Poll,,9,2747,Wofford,Southern,0,430
+2017,regular,13,FCS Coaches Poll,,24,43,Yale,Ivy,0,58
+2017,regular,12,Coaches Poll,,7,61,Georgia,SEC,0,1184
+2017,regular,12,Coaches Poll,,13,197,Oklahoma State,Big 12,0,902
+2017,regular,12,Coaches Poll,,14,2628,TCU,Big 12,0,814
+2017,regular,12,Coaches Poll,,25,277,West Virginia,Big 12,0,171
+2017,regular,12,Coaches Poll,,23,24,Stanford,Pac-12,0,206
+2017,regular,12,Coaches Poll,,15,264,Washington,Pac-12,0,642
+2017,regular,12,Coaches Poll,,16,265,Washington State,Pac-12,0,587
+2017,regular,12,Coaches Poll,,10,30,USC,Pac-12,0,917
+2017,regular,12,Coaches Poll,,6,2,Auburn,SEC,0,1250
+2017,regular,12,Coaches Poll,,21,99,LSU,SEC,0,282
+2017,regular,12,Coaches Poll,,1,333,Alabama,SEC,63,1575
+2017,regular,12,Coaches Poll,,19,344,Mississippi State,SEC,0,373
+2017,regular,12,Coaches Poll,,8,194,Ohio State,Big Ten,0,1076
+2017,regular,12,Coaches Poll,,24,127,Michigan State,Big Ten,0,179
+2017,regular,12,Coaches Poll,,18,130,Michigan,Big Ten,0,394
+2017,regular,12,Coaches Poll,,11,213,Penn State,Big Ten,0,912
+2017,regular,12,Coaches Poll,,4,275,Wisconsin,Big Ten,0,1395
+2017,regular,12,Coaches Poll,,5,201,Oklahoma,Big 12,0,1386
+2017,regular,12,Coaches Poll,,9,87,Notre Dame,FBS Independents,0,947
+2017,regular,12,Coaches Poll,,20,58,South Florida,American Athletic,0,361
+2017,regular,12,Coaches Poll,,12,2116,UCF,American Athletic,0,910
+2017,regular,12,Coaches Poll,,17,235,Memphis,American Athletic,0,509
+2017,regular,12,Coaches Poll,,3,228,Clemson,ACC,0,1406
+2017,regular,12,Coaches Poll,,22,152,NC State,ACC,0,271
+2017,regular,12,Coaches Poll,,2,2390,Miami,ACC,0,1465
+2017,regular,12,AP Top 25,,7,61,Georgia,SEC,0,1151
+2017,regular,12,AP Top 25,,10,197,Oklahoma State,Big 12,0,898
+2017,regular,12,AP Top 25,,11,2628,TCU,Big 12,0,875
+2017,regular,12,AP Top 25,,24,277,West Virginia,Big 12,0,222
+2017,regular,12,AP Top 25,,20,24,Stanford,Pac-12,0,287
+2017,regular,12,AP Top 25,,16,264,Washington,Pac-12,0,575
+2017,regular,12,AP Top 25,,15,265,Washington State,Pac-12,0,614
+2017,regular,12,AP Top 25,,12,30,USC,Pac-12,0,866
+2017,regular,12,AP Top 25,,6,2,Auburn,SEC,0,1199
+2017,regular,12,AP Top 25,,21,99,LSU,SEC,0,276
+2017,regular,12,AP Top 25,,1,333,Alabama,SEC,57,1521
+2017,regular,12,AP Top 25,,17,344,Mississippi State,SEC,0,492
+2017,regular,12,AP Top 25,,8,194,Ohio State,Big Ten,0,1036
+2017,regular,12,AP Top 25,,22,127,Michigan State,Big Ten,0,259
+2017,regular,12,AP Top 25,,19,130,Michigan,Big Ten,0,315
+2017,regular,12,AP Top 25,,13,213,Penn State,Big Ten,0,818
+2017,regular,12,AP Top 25,,5,275,Wisconsin,Big Ten,0,1322
+2017,regular,12,AP Top 25,,3,201,Oklahoma,Big 12,0,1367
+2017,regular,12,AP Top 25,,9,87,Notre Dame,FBS Independents,0,1001
+2017,regular,12,AP Top 25,,23,58,South Florida,American Athletic,0,236
+2017,regular,12,AP Top 25,,14,2116,UCF,American Athletic,0,807
+2017,regular,12,AP Top 25,,18,235,Memphis,American Athletic,0,437
+2017,regular,12,AP Top 25,,4,228,Clemson,ACC,0,1358
+2017,regular,12,AP Top 25,,25,152,NC State,ACC,0,178
+2017,regular,12,AP Top 25,,2,2390,Miami,ACC,4,1438
+2017,regular,12,Playoff Committee Rankings,False,7,61,Georgia,SEC,0,0
+2017,regular,12,Playoff Committee Rankings,False,13,197,Oklahoma State,Big 12,0,0
+2017,regular,12,Playoff Committee Rankings,False,12,2628,TCU,Big 12,0,0
+2017,regular,12,Playoff Committee Rankings,False,22,24,Stanford,Pac-12,0,0
+2017,regular,12,Playoff Committee Rankings,False,18,264,Washington,Pac-12,0,0
+2017,regular,12,Playoff Committee Rankings,False,14,265,Washington State,Pac-12,0,0
+2017,regular,12,Playoff Committee Rankings,False,11,30,USC,Pac-12,0,0
+2017,regular,12,Playoff Committee Rankings,False,6,2,Auburn,SEC,0,0
+2017,regular,12,Playoff Committee Rankings,False,20,99,LSU,SEC,0,0
+2017,regular,12,Playoff Committee Rankings,False,1,333,Alabama,SEC,0,0
+2017,regular,12,Playoff Committee Rankings,False,16,344,Mississippi State,SEC,0,0
+2017,regular,12,Playoff Committee Rankings,False,9,194,Ohio State,Big Ten,0,0
+2017,regular,12,Playoff Committee Rankings,False,17,127,Michigan State,Big Ten,0,0
+2017,regular,12,Playoff Committee Rankings,False,24,130,Michigan,Big Ten,0,0
+2017,regular,12,Playoff Committee Rankings,False,10,213,Penn State,Big Ten,0,0
+2017,regular,12,Playoff Committee Rankings,False,5,275,Wisconsin,Big Ten,0,0
+2017,regular,12,Playoff Committee Rankings,False,23,77,Northwestern,Big Ten,0,0
+2017,regular,12,Playoff Committee Rankings,False,4,201,Oklahoma,Big 12,0,0
+2017,regular,12,Playoff Committee Rankings,False,8,87,Notre Dame,FBS Independents,0,0
+2017,regular,12,Playoff Committee Rankings,False,15,2116,UCF,American Athletic,0,0
+2017,regular,12,Playoff Committee Rankings,False,21,235,Memphis,American Athletic,0,0
+2017,regular,12,Playoff Committee Rankings,False,2,228,Clemson,ACC,0,0
+2017,regular,12,Playoff Committee Rankings,False,19,152,NC State,ACC,0,0
+2017,regular,12,Playoff Committee Rankings,False,3,2390,Miami,ACC,0,0
+2017,regular,12,Playoff Committee Rankings,False,25,68,Boise State,Mountain West,0,0
+2017,regular,12,FCS Coaches Poll,,21,338,Kennesaw State,Big South,0,136
+2017,regular,12,FCS Coaches Poll,,22,2405,Monmouth,Big South,0,135
+2017,regular,12,FCS Coaches Poll,,18,253,Southern Utah,Big Sky,0,213
+2017,regular,12,FCS Coaches Poll,,11,2755,Grambling,SWAC,0,385
+2017,regular,12,FCS Coaches Poll,,15,2210,Elon,CAA,0,269
+2017,regular,12,FCS Coaches Poll,,12,2619,Stony Brook,CAA,0,318
+2017,regular,12,FCS Coaches Poll,,14,160,New Hampshire,CAA,0,307
+2017,regular,12,FCS Coaches Poll,,1,256,James Madison,CAA,26,650
+2017,regular,12,FCS Coaches Poll,,3,2110,Central Arkansas,Southland,0,572
+2017,regular,12,FCS Coaches Poll,,2,55,Jacksonville State,OVC,0,618
+2017,regular,12,FCS Coaches Poll,,4,2534,Sam Houston,Southland,0,558
+2017,regular,12,FCS Coaches Poll,,6,2449,North Dakota State,MVFC,0,535
+2017,regular,12,FCS Coaches Poll,,25,2287,Illinois State,MVFC,0,67
+2017,regular,12,FCS Coaches Poll,,10,2710,Western Illinois,MVFC,0,387
+2017,regular,12,FCS Coaches Poll,,16,233,South Dakota,MVFC,0,257
+2017,regular,12,FCS Coaches Poll,,5,2571,South Dakota State,MVFC,0,544
+2017,regular,12,FCS Coaches Poll,,13,2535,Samford,Southern,0,312
+2017,regular,12,FCS Coaches Poll,,20,331,Eastern Washington,Big Sky,0,138
+2017,regular,12,FCS Coaches Poll,,24,231,Furman,Southern,0,73
+2017,regular,12,FCS Coaches Poll,,19,2377,McNeese,Southland,0,199
+2017,regular,12,FCS Coaches Poll,,17,2447,Nicholls,Southland,0,217
+2017,regular,12,FCS Coaches Poll,,7,2448,North Carolina A&T,MEAC,0,473
+2017,regular,12,FCS Coaches Poll,,23,2464,Northern Arizona,Big Sky,0,77
+2017,regular,12,FCS Coaches Poll,,9,2692,Weber State,Big Sky,0,397
+2017,regular,12,FCS Coaches Poll,,7,2747,Wofford,Southern,0,473
+2017,regular,11,Coaches Poll,,2,61,Georgia,SEC,1,1560
+2017,regular,11,Coaches Poll,,15,197,Oklahoma State,Big 12,0,764
+2017,regular,11,Coaches Poll,,23,66,Iowa State,Big 12,0,150
+2017,regular,11,Coaches Poll,,9,2628,TCU,Big 12,0,1143
+2017,regular,11,Coaches Poll,,8,264,Washington,Pac-12,0,1154
+2017,regular,11,Coaches Poll,,20,265,Washington State,Pac-12,0,376
+2017,regular,11,Coaches Poll,,14,30,USC,Pac-12,0,778
+2017,regular,11,Coaches Poll,,10,2,Auburn,SEC,0,900
+2017,regular,11,Coaches Poll,,25,99,LSU,SEC,0,136
+2017,regular,11,Coaches Poll,,1,333,Alabama,SEC,64,1624
+2017,regular,11,Coaches Poll,,18,344,Mississippi State,SEC,0,462
+2017,regular,11,Coaches Poll,,11,194,Ohio State,Big Ten,0,881
+2017,regular,11,Coaches Poll,,16,127,Michigan State,Big Ten,0,609
+2017,regular,11,Coaches Poll,,22,130,Michigan,Big Ten,0,261
+2017,regular,11,Coaches Poll,,13,213,Penn State,Big Ten,0,817
+2017,regular,11,Coaches Poll,,3,275,Wisconsin,Big Ten,0,1392
+2017,regular,11,Coaches Poll,,7,201,Oklahoma,Big 12,0,1314
+2017,regular,11,Coaches Poll,,5,87,Notre Dame,FBS Independents,0,1367
+2017,regular,11,Coaches Poll,,21,58,South Florida,American Athletic,0,306
+2017,regular,11,Coaches Poll,,12,2116,UCF,American Athletic,0,854
+2017,regular,11,Coaches Poll,,19,235,Memphis,American Athletic,0,457
+2017,regular,11,Coaches Poll,,4,228,Clemson,ACC,0,1379
+2017,regular,11,Coaches Poll,,24,152,NC State,ACC,0,149
+2017,regular,11,Coaches Poll,,17,259,Virginia Tech,ACC,0,555
+2017,regular,11,Coaches Poll,,6,2390,Miami,ACC,0,1326
+2017,regular,11,AP Top 25,,2,61,Georgia,SEC,5,1468
+2017,regular,11,AP Top 25,,12,197,Oklahoma State,Big 12,0,766
+2017,regular,11,AP Top 25,,24,66,Iowa State,Big 12,0,155
+2017,regular,11,AP Top 25,,8,2628,TCU,Big 12,0,1087
+2017,regular,11,AP Top 25,,23,277,West Virginia,Big 12,0,163
+2017,regular,11,AP Top 25,,9,264,Washington,Pac-12,0,1061
+2017,regular,11,AP Top 25,,19,265,Washington State,Pac-12,0,420
+2017,regular,11,AP Top 25,,15,30,USC,Pac-12,0,718
+2017,regular,11,AP Top 25,,10,2,Auburn,SEC,0,875
+2017,regular,11,AP Top 25,,1,333,Alabama,SEC,56,1520
+2017,regular,11,AP Top 25,,18,344,Mississippi State,SEC,0,464
+2017,regular,11,AP Top 25,,11,194,Ohio State,Big Ten,0,781
+2017,regular,11,AP Top 25,,13,127,Michigan State,Big Ten,0,760
+2017,regular,11,AP Top 25,,21,130,Michigan,Big Ten,0,184
+2017,regular,11,AP Top 25,,16,213,Penn State,Big Ten,0,717
+2017,regular,11,AP Top 25,,6,275,Wisconsin,Big Ten,0,1256
+2017,regular,11,AP Top 25,,25,2294,Iowa,Big Ten,0,147
+2017,regular,11,AP Top 25,,5,201,Oklahoma,Big 12,0,1258
+2017,regular,11,AP Top 25,,3,87,Notre Dame,FBS Independents,0,1357
+2017,regular,11,AP Top 25,,22,58,South Florida,American Athletic,0,177
+2017,regular,11,AP Top 25,,14,2116,UCF,American Athletic,0,736
+2017,regular,11,AP Top 25,,20,235,Memphis,American Athletic,0,376
+2017,regular,11,AP Top 25,,4,228,Clemson,ACC,0,1289
+2017,regular,11,AP Top 25,,17,259,Virginia Tech,ACC,0,537
+2017,regular,11,AP Top 25,,7,2390,Miami,ACC,0,1220
+2017,regular,11,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2017,regular,11,Playoff Committee Rankings,False,15,197,Oklahoma State,Big 12,0,0
+2017,regular,11,Playoff Committee Rankings,False,21,66,Iowa State,Big 12,0,0
+2017,regular,11,Playoff Committee Rankings,False,6,2628,TCU,Big 12,0,0
+2017,regular,11,Playoff Committee Rankings,False,9,264,Washington,Pac-12,0,0
+2017,regular,11,Playoff Committee Rankings,False,19,265,Washington State,Pac-12,0,0
+2017,regular,11,Playoff Committee Rankings,False,11,30,USC,Pac-12,0,0
+2017,regular,11,Playoff Committee Rankings,False,10,2,Auburn,SEC,0,0
+2017,regular,11,Playoff Committee Rankings,False,24,99,LSU,SEC,0,0
+2017,regular,11,Playoff Committee Rankings,False,2,333,Alabama,SEC,0,0
+2017,regular,11,Playoff Committee Rankings,False,16,344,Mississippi State,SEC,0,0
+2017,regular,11,Playoff Committee Rankings,False,13,194,Ohio State,Big Ten,0,0
+2017,regular,11,Playoff Committee Rankings,False,12,127,Michigan State,Big Ten,0,0
+2017,regular,11,Playoff Committee Rankings,False,14,213,Penn State,Big Ten,0,0
+2017,regular,11,Playoff Committee Rankings,False,8,275,Wisconsin,Big Ten,0,0
+2017,regular,11,Playoff Committee Rankings,False,20,2294,Iowa,Big Ten,0,0
+2017,regular,11,Playoff Committee Rankings,False,25,77,Northwestern,Big Ten,0,0
+2017,regular,11,Playoff Committee Rankings,False,5,201,Oklahoma,Big 12,0,0
+2017,regular,11,Playoff Committee Rankings,False,3,87,Notre Dame,FBS Independents,0,0
+2017,regular,11,Playoff Committee Rankings,False,18,2116,UCF,American Athletic,0,0
+2017,regular,11,Playoff Committee Rankings,False,22,235,Memphis,American Athletic,0,0
+2017,regular,11,Playoff Committee Rankings,False,4,228,Clemson,ACC,0,0
+2017,regular,11,Playoff Committee Rankings,False,23,152,NC State,ACC,0,0
+2017,regular,11,Playoff Committee Rankings,False,17,259,Virginia Tech,ACC,0,0
+2017,regular,11,Playoff Committee Rankings,False,7,2390,Miami,ACC,0,0
+2017,regular,11,FCS Coaches Poll,,23,338,Kennesaw State,Big South,0,103
+2017,regular,11,FCS Coaches Poll,,22,2405,Monmouth,Big South,0,114
+2017,regular,11,FCS Coaches Poll,,19,253,Southern Utah,Big Sky,0,167
+2017,regular,11,FCS Coaches Poll,,11,2755,Grambling,SWAC,0,362
+2017,regular,11,FCS Coaches Poll,,9,2210,Elon,CAA,0,447
+2017,regular,11,FCS Coaches Poll,,15,2619,Stony Brook,CAA,0,238
+2017,regular,11,FCS Coaches Poll,,16,160,New Hampshire,CAA,0,234
+2017,regular,11,FCS Coaches Poll,,1,256,James Madison,CAA,26,650
+2017,regular,11,FCS Coaches Poll,,3,2110,Central Arkansas,Southland,0,567
+2017,regular,11,FCS Coaches Poll,,2,55,Jacksonville State,OVC,0,619
+2017,regular,11,FCS Coaches Poll,,4,2534,Sam Houston,Southland,0,550
+2017,regular,11,FCS Coaches Poll,,6,2449,North Dakota State,MVFC,0,527
+2017,regular,11,FCS Coaches Poll,,20,2287,Illinois State,MVFC,0,164
+2017,regular,11,FCS Coaches Poll,,13,2710,Western Illinois,MVFC,0,308
+2017,regular,11,FCS Coaches Poll,,10,233,South Dakota,MVFC,0,364
+2017,regular,11,FCS Coaches Poll,,5,2571,South Dakota State,MVFC,0,538
+2017,regular,11,FCS Coaches Poll,,14,2535,Samford,Southern,0,285
+2017,regular,11,FCS Coaches Poll,,21,331,Eastern Washington,Big Sky,0,152
+2017,regular,11,FCS Coaches Poll,,18,2377,McNeese,Southland,0,177
+2017,regular,11,FCS Coaches Poll,,17,2447,Nicholls,Southland,0,221
+2017,regular,11,FCS Coaches Poll,,7,2448,North Carolina A&T,MEAC,0,478
+2017,regular,11,FCS Coaches Poll,,24,2464,Northern Arizona,Big Sky,0,85
+2017,regular,11,FCS Coaches Poll,,12,2692,Weber State,Big Sky,0,346
+2017,regular,11,FCS Coaches Poll,,25,2717,Western Carolina,Southern,0,65
+2017,regular,11,FCS Coaches Poll,,8,2747,Wofford,Southern,0,466
+2017,regular,11,AFCA Division II Coaches Poll,,8,2837,East Texas A&M,Lone Star,0,602
+2017,regular,11,AFCA Division II Coaches Poll,,14,2075,Bowie State,CIAA,0,353
+2017,regular,11,AFCA Division II Coaches Poll,,11,330,Virginia State,CIAA,0,514
+2017,regular,11,AFCA Division II Coaches Poll,,23,134,Minnesota Duluth,Northern Sun,0,108
+2017,regular,11,AFCA Division II Coaches Poll,,7,2120,Central Washington,Great Northwest,0,661
+2017,regular,11,AFCA Division II Coaches Poll,,9,308,Ashland,GLIAC,0,584
+2017,regular,11,AFCA Division II Coaches Poll,,21,2278,Humboldt State,Great Northwest,0,174
+2017,regular,11,AFCA Division II Coaches Poll,,2,2974,Shepherd,Mountain East,7,800
+2017,regular,11,AFCA Division II Coaches Poll,,16,351,Wingate,South Atlantic,0,285
+2017,regular,11,AFCA Division II Coaches Poll,,18,2894,Sioux Falls,Northern Sun,0,268
+2017,regular,11,AFCA Division II Coaches Poll,,22,11,Colorado Mesa,Rocky Mountain,0,147
+2017,regular,11,AFCA Division II Coaches Poll,,20,2570,CSU Pueblo,Rocky Mountain,0,223
+2017,regular,11,AFCA Division II Coaches Poll,,10,2222,Ferris State,GLIAC,0,542
+2017,regular,11,AFCA Division II Coaches Poll,,25,2888,Ouachita Baptist,Great American,0,72
+2017,regular,11,AFCA Division II Coaches Poll,,6,2292,Indianapolis,Great Lakes,0,672
+2017,regular,11,AFCA Division II Coaches Poll,,1,2364,Minnesota State,Northern Sun,22,834
+2017,regular,11,AFCA Division II Coaches Poll,,17,2695,West Alabama,Gulf South,0,272
+2017,regular,11,AFCA Division II Coaches Poll,,24,2201,Eastern New Mexico,Lone Star,0,90
+2017,regular,11,AFCA Division II Coaches Poll,,5,2395,Midwestern State,Lone Star,0,720
+2017,regular,11,AFCA Division II Coaches Poll,,4,2231,Fort Hays,Mid America,3,730
+2017,regular,11,AFCA Division II Coaches Poll,,13,138,Northwest Missouri State,Mid America,0,359
+2017,regular,11,AFCA Division II Coaches Poll,,15,2038,Assumption,Northeast 10,0,333
+2017,regular,11,AFCA Division II Coaches Poll,,12,2851,Winona State,Northern Sun,0,471
+2017,regular,11,AFCA Division II Coaches Poll,,3,2291,IU Pennsylvania,Pennsylvania State Athletic,2,778
+2017,regular,11,AFCA Division II Coaches Poll,,19,2559,Shippensburg,Pennsylvania State Athletic,0,261
+2017,regular,10,Coaches Poll,,2,61,Georgia,SEC,0,1549
+2017,regular,10,Coaches Poll,,10,197,Oklahoma State,Big 12,0,1000
+2017,regular,10,Coaches Poll,,16,66,Iowa State,Big 12,0,571
+2017,regular,10,Coaches Poll,,12,2628,TCU,Big 12,0,944
+2017,regular,10,Coaches Poll,,18,24,Stanford,Pac-12,0,494
+2017,regular,10,Coaches Poll,,11,264,Washington,Pac-12,0,977
+2017,regular,10,Coaches Poll,,17,30,USC,Pac-12,0,560
+2017,regular,10,Coaches Poll,,15,2,Auburn,SEC,0,622
+2017,regular,10,Coaches Poll,,20,99,LSU,SEC,0,372
+2017,regular,10,Coaches Poll,,25,12,Arizona,Pac-12,0,153
+2017,regular,10,Coaches Poll,,1,333,Alabama,SEC,65,1625
+2017,regular,10,Coaches Poll,,22,344,Mississippi State,SEC,0,210
+2017,regular,10,Coaches Poll,,3,194,Ohio State,Big Ten,0,1426
+2017,regular,10,Coaches Poll,,24,130,Michigan,Big Ten,0,176
+2017,regular,10,Coaches Poll,,7,213,Penn State,Big Ten,0,1221
+2017,regular,10,Coaches Poll,,4,275,Wisconsin,Big Ten,0,1418
+2017,regular,10,Coaches Poll,,9,201,Oklahoma,Big 12,0,1192
+2017,regular,10,Coaches Poll,,8,87,Notre Dame,FBS Independents,0,1212
+2017,regular,10,Coaches Poll,,23,58,South Florida,American Athletic,0,193
+2017,regular,10,Coaches Poll,,14,2116,UCF,American Athletic,0,727
+2017,regular,10,Coaches Poll,,21,235,Memphis,American Athletic,0,288
+2017,regular,10,Coaches Poll,,5,228,Clemson,ACC,0,1295
+2017,regular,10,Coaches Poll,,19,152,NC State,ACC,0,382
+2017,regular,10,Coaches Poll,,13,259,Virginia Tech,ACC,0,878
+2017,regular,10,Coaches Poll,,6,2390,Miami,ACC,0,1238
+2017,regular,10,AP Top 25,,2,61,Georgia,SEC,2,1465
+2017,regular,10,AP Top 25,,11,197,Oklahoma State,Big 12,0,936
+2017,regular,10,AP Top 25,,14,66,Iowa State,Big 12,0,670
+2017,regular,10,AP Top 25,,10,2628,TCU,Big 12,0,942
+2017,regular,10,AP Top 25,,18,24,Stanford,Pac-12,0,434
+2017,regular,10,AP Top 25,,12,264,Washington,Pac-12,0,874
+2017,regular,10,AP Top 25,,25,265,Washington State,Pac-12,0,122
+2017,regular,10,AP Top 25,,17,30,USC,Pac-12,0,562
+2017,regular,10,AP Top 25,,16,2,Auburn,SEC,0,576
+2017,regular,10,AP Top 25,,19,99,LSU,SEC,0,338
+2017,regular,10,AP Top 25,,23,12,Arizona,Pac-12,0,204
+2017,regular,10,AP Top 25,,1,333,Alabama,SEC,59,1523
+2017,regular,10,AP Top 25,,21,344,Mississippi State,SEC,0,279
+2017,regular,10,AP Top 25,,3,194,Ohio State,Big Ten,0,1332
+2017,regular,10,AP Top 25,,24,127,Michigan State,Big Ten,0,136
+2017,regular,10,AP Top 25,,7,213,Penn State,Big Ten,0,1189
+2017,regular,10,AP Top 25,,4,275,Wisconsin,Big Ten,0,1256
+2017,regular,10,AP Top 25,,8,201,Oklahoma,Big 12,0,1147
+2017,regular,10,AP Top 25,,5,87,Notre Dame,FBS Independents,0,1254
+2017,regular,10,AP Top 25,,15,2116,UCF,American Athletic,0,654
+2017,regular,10,AP Top 25,,22,235,Memphis,American Athletic,0,270
+2017,regular,10,AP Top 25,,6,228,Clemson,ACC,0,1196
+2017,regular,10,AP Top 25,,20,152,NC State,ACC,0,333
+2017,regular,10,AP Top 25,,13,259,Virginia Tech,ACC,0,837
+2017,regular,10,AP Top 25,,9,2390,Miami,ACC,0,1075
+2017,regular,10,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2017,regular,10,Playoff Committee Rankings,False,11,197,Oklahoma State,Big 12,0,0
+2017,regular,10,Playoff Committee Rankings,False,15,66,Iowa State,Big 12,0,0
+2017,regular,10,Playoff Committee Rankings,False,8,2628,TCU,Big 12,0,0
+2017,regular,10,Playoff Committee Rankings,False,21,24,Stanford,Pac-12,0,0
+2017,regular,10,Playoff Committee Rankings,False,12,264,Washington,Pac-12,0,0
+2017,regular,10,Playoff Committee Rankings,False,25,265,Washington State,Pac-12,0,0
+2017,regular,10,Playoff Committee Rankings,False,17,30,USC,Pac-12,0,0
+2017,regular,10,Playoff Committee Rankings,False,14,2,Auburn,SEC,0,0
+2017,regular,10,Playoff Committee Rankings,False,19,99,LSU,SEC,0,0
+2017,regular,10,Playoff Committee Rankings,False,22,12,Arizona,Pac-12,0,0
+2017,regular,10,Playoff Committee Rankings,False,2,333,Alabama,SEC,0,0
+2017,regular,10,Playoff Committee Rankings,False,16,344,Mississippi State,SEC,0,0
+2017,regular,10,Playoff Committee Rankings,False,6,194,Ohio State,Big Ten,0,0
+2017,regular,10,Playoff Committee Rankings,False,24,127,Michigan State,Big Ten,0,0
+2017,regular,10,Playoff Committee Rankings,False,7,213,Penn State,Big Ten,0,0
+2017,regular,10,Playoff Committee Rankings,False,9,275,Wisconsin,Big Ten,0,0
+2017,regular,10,Playoff Committee Rankings,False,5,201,Oklahoma,Big 12,0,0
+2017,regular,10,Playoff Committee Rankings,False,3,87,Notre Dame,FBS Independents,0,0
+2017,regular,10,Playoff Committee Rankings,False,18,2116,UCF,American Athletic,0,0
+2017,regular,10,Playoff Committee Rankings,False,23,235,Memphis,American Athletic,0,0
+2017,regular,10,Playoff Committee Rankings,False,4,228,Clemson,ACC,0,0
+2017,regular,10,Playoff Committee Rankings,False,20,152,NC State,ACC,0,0
+2017,regular,10,Playoff Committee Rankings,False,13,259,Virginia Tech,ACC,0,0
+2017,regular,10,Playoff Committee Rankings,False,10,2390,Miami,ACC,0,0
+2017,regular,10,FCS Coaches Poll,,25,338,Kennesaw State,Big South,0,79
+2017,regular,10,FCS Coaches Poll,,24,2405,Monmouth,Big South,0,88
+2017,regular,10,FCS Coaches Poll,,23,253,Southern Utah,Big Sky,0,89
+2017,regular,10,FCS Coaches Poll,,12,2755,Grambling,SWAC,0,344
+2017,regular,10,FCS Coaches Poll,,10,2210,Elon,CAA,0,413
+2017,regular,10,FCS Coaches Poll,,21,2619,Stony Brook,CAA,0,148
+2017,regular,10,FCS Coaches Poll,,20,222,Villanova,CAA,0,160
+2017,regular,10,FCS Coaches Poll,,19,160,New Hampshire,CAA,0,172
+2017,regular,10,FCS Coaches Poll,,1,256,James Madison,CAA,26,650
+2017,regular,10,FCS Coaches Poll,,4,2110,Central Arkansas,Southland,0,548
+2017,regular,10,FCS Coaches Poll,,3,55,Jacksonville State,OVC,0,595
+2017,regular,10,FCS Coaches Poll,,5,2534,Sam Houston,Southland,0,540
+2017,regular,10,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,624
+2017,regular,10,FCS Coaches Poll,,13,2287,Illinois State,MVFC,0,319
+2017,regular,10,FCS Coaches Poll,,18,2710,Western Illinois,MVFC,0,177
+2017,regular,10,FCS Coaches Poll,,6,233,South Dakota,MVFC,0,488
+2017,regular,10,FCS Coaches Poll,,8,2571,South Dakota State,MVFC,0,462
+2017,regular,10,FCS Coaches Poll,,15,2535,Samford,Southern,0,258
+2017,regular,10,FCS Coaches Poll,,11,331,Eastern Washington,Big Sky,0,346
+2017,regular,10,FCS Coaches Poll,,22,2377,McNeese,Southland,0,125
+2017,regular,10,FCS Coaches Poll,,17,2447,Nicholls,Southland,0,183
+2017,regular,10,FCS Coaches Poll,,7,2448,North Carolina A&T,MEAC,0,485
+2017,regular,10,FCS Coaches Poll,,16,2464,Northern Arizona,Big Sky,0,201
+2017,regular,10,FCS Coaches Poll,,14,2692,Weber State,Big Sky,0,261
+2017,regular,10,FCS Coaches Poll,,9,2747,Wofford,Southern,0,453
+2017,regular,10,AFCA Division II Coaches Poll,,8,2837,East Texas A&M,Lone Star,0,573
+2017,regular,10,AFCA Division II Coaches Poll,,19,2075,Bowie State,CIAA,0,251
+2017,regular,10,AFCA Division II Coaches Poll,,15,330,Virginia State,CIAA,0,369
+2017,regular,10,AFCA Division II Coaches Poll,,7,2120,Central Washington,Great Northwest,0,664
+2017,regular,10,AFCA Division II Coaches Poll,,10,308,Ashland,GLIAC,0,555
+2017,regular,10,AFCA Division II Coaches Poll,,16,2278,Humboldt State,Great Northwest,0,312
+2017,regular,10,AFCA Division II Coaches Poll,,2,2974,Shepherd,Mountain East,7,799
+2017,regular,10,AFCA Division II Coaches Poll,,21,2224,Findlay,Great Midwest Athletic,0,190
+2017,regular,10,AFCA Division II Coaches Poll,,12,351,Wingate,South Atlantic,0,453
+2017,regular,10,AFCA Division II Coaches Poll,,13,2894,Sioux Falls,Northern Sun,0,452
+2017,regular,10,AFCA Division II Coaches Poll,,14,11,Colorado Mesa,Rocky Mountain,0,416
+2017,regular,10,AFCA Division II Coaches Poll,,23,2570,CSU Pueblo,Rocky Mountain,0,107
+2017,regular,10,AFCA Division II Coaches Poll,,11,2222,Ferris State,GLIAC,0,487
+2017,regular,10,AFCA Division II Coaches Poll,,6,2292,Indianapolis,Great Lakes,0,688
+2017,regular,10,AFCA Division II Coaches Poll,,1,2364,Minnesota State,Northern Sun,21,829
+2017,regular,10,AFCA Division II Coaches Poll,,22,2695,West Alabama,Gulf South,0,155
+2017,regular,10,AFCA Division II Coaches Poll,,20,2201,Eastern New Mexico,Lone Star,0,219
+2017,regular,10,AFCA Division II Coaches Poll,,4,2395,Midwestern State,Lone Star,0,702
+2017,regular,10,AFCA Division II Coaches Poll,,5,2231,Fort Hays,Mid America,4,695
+2017,regular,10,AFCA Division II Coaches Poll,,18,138,Northwest Missouri State,Mid America,0,256
+2017,regular,10,AFCA Division II Coaches Poll,,8,2038,Assumption,Northeast 10,0,573
+2017,regular,10,AFCA Division II Coaches Poll,,24,2698,West Georgia,Gulf South,0,91
+2017,regular,10,AFCA Division II Coaches Poll,,17,2851,Winona State,Northern Sun,0,298
+2017,regular,10,AFCA Division II Coaches Poll,,3,2291,IU Pennsylvania,Pennsylvania State Athletic,2,761
+2017,regular,10,AFCA Division II Coaches Poll,,25,2559,Shippensburg,Pennsylvania State Athletic,0,83
+2017,regular,9,Coaches Poll,,3,61,Georgia,SEC,0,1463
+2017,regular,9,Coaches Poll,,12,197,Oklahoma State,Big 12,0,926
+2017,regular,9,Coaches Poll,,4,2628,TCU,Big 12,0,1385
+2017,regular,9,Coaches Poll,,22,277,West Virginia,Big 12,0,211
+2017,regular,9,Coaches Poll,,20,24,Stanford,Pac-12,0,367
+2017,regular,9,Coaches Poll,,11,264,Washington,Pac-12,0,931
+2017,regular,9,Coaches Poll,,16,265,Washington State,Pac-12,0,636
+2017,regular,9,Coaches Poll,,21,30,USC,Pac-12,0,321
+2017,regular,9,Coaches Poll,,19,2,Auburn,SEC,0,455
+2017,regular,9,Coaches Poll,,23,99,LSU,SEC,0,178
+2017,regular,9,Coaches Poll,,1,333,Alabama,SEC,64,1600
+2017,regular,9,Coaches Poll,,24,245,Texas A&M,SEC,0,151
+2017,regular,9,Coaches Poll,,6,194,Ohio State,Big Ten,0,1244
+2017,regular,9,Coaches Poll,,18,127,Michigan State,Big Ten,0,560
+2017,regular,9,Coaches Poll,,25,130,Michigan,Big Ten,0,121
+2017,regular,9,Coaches Poll,,2,213,Penn State,Big Ten,0,1520
+2017,regular,9,Coaches Poll,,5,275,Wisconsin,Big Ten,0,1343
+2017,regular,9,Coaches Poll,,9,201,Oklahoma,Big 12,0,1084
+2017,regular,9,Coaches Poll,,10,87,Notre Dame,FBS Independents,0,951
+2017,regular,9,Coaches Poll,,14,58,South Florida,American Athletic,0,730
+2017,regular,9,Coaches Poll,,17,2116,UCF,American Athletic,0,561
+2017,regular,9,Coaches Poll,,7,228,Clemson,ACC,0,1173
+2017,regular,9,Coaches Poll,,15,152,NC State,ACC,0,683
+2017,regular,9,Coaches Poll,,13,259,Virginia Tech,ACC,0,818
+2017,regular,9,Coaches Poll,,8,2390,Miami,ACC,0,1172
+2017,regular,9,AP Top 25,,3,61,Georgia,SEC,0,1409
+2017,regular,9,AP Top 25,,11,197,Oklahoma State,Big 12,0,894
+2017,regular,9,AP Top 25,,25,66,Iowa State,Big 12,0,98
+2017,regular,9,AP Top 25,,4,2628,TCU,Big 12,0,1327
+2017,regular,9,AP Top 25,,22,277,West Virginia,Big 12,0,196
+2017,regular,9,AP Top 25,,20,24,Stanford,Pac-12,0,344
+2017,regular,9,AP Top 25,,12,264,Washington,Pac-12,0,836
+2017,regular,9,AP Top 25,,15,265,Washington State,Pac-12,0,648
+2017,regular,9,AP Top 25,,21,30,USC,Pac-12,0,319
+2017,regular,9,AP Top 25,,19,2,Auburn,SEC,0,397
+2017,regular,9,AP Top 25,,23,99,LSU,SEC,0,182
+2017,regular,9,AP Top 25,,1,333,Alabama,SEC,61,1525
+2017,regular,9,AP Top 25,,6,194,Ohio State,Big Ten,0,1165
+2017,regular,9,AP Top 25,,16,127,Michigan State,Big Ten,0,615
+2017,regular,9,AP Top 25,,2,213,Penn State,Big Ten,0,1444
+2017,regular,9,AP Top 25,,5,275,Wisconsin,Big Ten,0,1241
+2017,regular,9,AP Top 25,,10,201,Oklahoma,Big 12,0,1040
+2017,regular,9,AP Top 25,,9,87,Notre Dame,FBS Independents,0,1066
+2017,regular,9,AP Top 25,,17,58,South Florida,American Athletic,0,604
+2017,regular,9,AP Top 25,,18,2116,UCF,American Athletic,0,500
+2017,regular,9,AP Top 25,,24,235,Memphis,American Athletic,0,111
+2017,regular,9,AP Top 25,,7,228,Clemson,ACC,0,1113
+2017,regular,9,AP Top 25,,14,152,NC State,ACC,0,666
+2017,regular,9,AP Top 25,,13,259,Virginia Tech,ACC,0,791
+2017,regular,9,AP Top 25,,8,2390,Miami,ACC,0,1101
+2017,regular,9,AFCA Division II Coaches Poll,,9,2837,East Texas A&M,Lone Star,0,558
+2017,regular,9,AFCA Division II Coaches Poll,,20,2075,Bowie State,CIAA,0,214
+2017,regular,9,AFCA Division II Coaches Poll,,16,330,Virginia State,CIAA,0,347
+2017,regular,9,AFCA Division II Coaches Poll,,7,2120,Central Washington,Great Northwest,0,625
+2017,regular,9,AFCA Division II Coaches Poll,,11,308,Ashland,GLIAC,0,510
+2017,regular,9,AFCA Division II Coaches Poll,,17,2278,Humboldt State,Great Northwest,0,295
+2017,regular,9,AFCA Division II Coaches Poll,,2,2974,Shepherd,Mountain East,22,820
+2017,regular,9,AFCA Division II Coaches Poll,,22,2224,Findlay,Great Midwest Athletic,0,159
+2017,regular,9,AFCA Division II Coaches Poll,,14,351,Wingate,South Atlantic,0,402
+2017,regular,9,AFCA Division II Coaches Poll,,13,2894,Sioux Falls,Northern Sun,0,405
+2017,regular,9,AFCA Division II Coaches Poll,,15,11,Colorado Mesa,Rocky Mountain,0,399
+2017,regular,9,AFCA Division II Coaches Poll,,24,2570,CSU Pueblo,Rocky Mountain,0,88
+2017,regular,9,AFCA Division II Coaches Poll,,12,2222,Ferris State,GLIAC,0,483
+2017,regular,9,AFCA Division II Coaches Poll,,19,125,Grand Valley State,GLIAC,0,215
+2017,regular,9,AFCA Division II Coaches Poll,,5,2292,Indianapolis,Great Lakes,0,710
+2017,regular,9,AFCA Division II Coaches Poll,,1,2364,Minnesota State,Northern Sun,10,822
+2017,regular,9,AFCA Division II Coaches Poll,,23,2695,West Alabama,Gulf South,0,100
+2017,regular,9,AFCA Division II Coaches Poll,,21,2201,Eastern New Mexico,Lone Star,0,190
+2017,regular,9,AFCA Division II Coaches Poll,,4,2395,Midwestern State,Lone Star,0,717
+2017,regular,9,AFCA Division II Coaches Poll,,6,2231,Fort Hays,Mid America,0,683
+2017,regular,9,AFCA Division II Coaches Poll,,8,138,Northwest Missouri State,Mid America,0,577
+2017,regular,9,AFCA Division II Coaches Poll,,10,2038,Assumption,Northeast 10,0,516
+2017,regular,9,AFCA Division II Coaches Poll,,25,2698,West Georgia,Gulf South,0,48
+2017,regular,9,AFCA Division II Coaches Poll,,18,2851,Winona State,Northern Sun,0,289
+2017,regular,9,AFCA Division II Coaches Poll,,3,2291,IU Pennsylvania,Pennsylvania State Athletic,2,777
+2017,regular,9,FCS Coaches Poll,,13,2755,Grambling,SWAC,0,269
+2017,regular,9,FCS Coaches Poll,,11,2210,Elon,CAA,0,362
+2017,regular,9,FCS Coaches Poll,,15,222,Villanova,CAA,0,257
+2017,regular,9,FCS Coaches Poll,,16,160,New Hampshire,CAA,0,240
+2017,regular,9,FCS Coaches Poll,,17,257,Richmond,CAA,0,226
+2017,regular,9,FCS Coaches Poll,,1,256,James Madison,CAA,26,650
+2017,regular,9,FCS Coaches Poll,,4,2110,Central Arkansas,Southland,0,548
+2017,regular,9,FCS Coaches Poll,,3,55,Jacksonville State,OVC,0,597
+2017,regular,9,FCS Coaches Poll,,5,2534,Sam Houston,Southland,0,541
+2017,regular,9,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,624
+2017,regular,9,FCS Coaches Poll,,21,2287,Illinois State,MVFC,0,158
+2017,regular,9,FCS Coaches Poll,,25,2460,Northern Iowa,MVFC,0,64
+2017,regular,9,FCS Coaches Poll,,14,2710,Western Illinois,MVFC,0,266
+2017,regular,9,FCS Coaches Poll,,19,2754,Youngstown State,MVFC,0,167
+2017,regular,9,FCS Coaches Poll,,7,233,South Dakota,MVFC,0,444
+2017,regular,9,FCS Coaches Poll,,8,2571,South Dakota State,MVFC,0,435
+2017,regular,9,FCS Coaches Poll,,8,2535,Samford,Southern,0,435
+2017,regular,9,FCS Coaches Poll,,12,331,Eastern Washington,Big Sky,0,278
+2017,regular,9,FCS Coaches Poll,,18,2377,McNeese,Southland,0,219
+2017,regular,9,FCS Coaches Poll,,23,2447,Nicholls,Southland,0,118
+2017,regular,9,FCS Coaches Poll,,6,2448,North Carolina A&T,MEAC,0,463
+2017,regular,9,FCS Coaches Poll,,24,2464,Northern Arizona,Big Sky,0,112
+2017,regular,9,FCS Coaches Poll,,22,2692,Weber State,Big Sky,0,121
+2017,regular,9,FCS Coaches Poll,,20,2717,Western Carolina,Southern,0,165
+2017,regular,9,FCS Coaches Poll,,10,2747,Wofford,Southern,0,421
+2017,regular,8,Coaches Poll,,3,61,Georgia,SEC,0,1450
+2017,regular,8,Coaches Poll,,11,197,Oklahoma State,Big 12,0,917
+2017,regular,8,Coaches Poll,,4,2628,TCU,Big 12,0,1345
+2017,regular,8,Coaches Poll,,23,277,West Virginia,Big 12,0,144
+2017,regular,8,Coaches Poll,,22,24,Stanford,Pac-12,0,286
+2017,regular,8,Coaches Poll,,12,264,Washington,Pac-12,0,914
+2017,regular,8,Coaches Poll,,18,265,Washington State,Pac-12,0,564
+2017,regular,8,Coaches Poll,,10,30,USC,Pac-12,0,930
+2017,regular,8,Coaches Poll,,21,2,Auburn,SEC,0,354
+2017,regular,8,Coaches Poll,,25,99,LSU,SEC,0,80
+2017,regular,8,Coaches Poll,,1,333,Alabama,SEC,63,1575
+2017,regular,8,Coaches Poll,,24,245,Texas A&M,SEC,0,94
+2017,regular,8,Coaches Poll,,6,194,Ohio State,Big Ten,0,1243
+2017,regular,8,Coaches Poll,,19,127,Michigan State,Big Ten,0,469
+2017,regular,8,Coaches Poll,,15,130,Michigan,Big Ten,0,657
+2017,regular,8,Coaches Poll,,2,213,Penn State,Big Ten,0,1483
+2017,regular,8,Coaches Poll,,5,275,Wisconsin,Big Ten,0,1338
+2017,regular,8,Coaches Poll,,9,201,Oklahoma,Big 12,0,1079
+2017,regular,8,Coaches Poll,,16,87,Notre Dame,FBS Independents,0,614
+2017,regular,8,Coaches Poll,,13,58,South Florida,American Athletic,0,716
+2017,regular,8,Coaches Poll,,20,2116,UCF,American Athletic,0,439
+2017,regular,8,Coaches Poll,,8,228,Clemson,ACC,0,1106
+2017,regular,8,Coaches Poll,,17,152,NC State,ACC,0,573
+2017,regular,8,Coaches Poll,,14,259,Virginia Tech,ACC,0,701
+2017,regular,8,Coaches Poll,,7,2390,Miami,ACC,0,1144
+2017,regular,8,AP Top 25,,3,61,Georgia,SEC,0,1417
+2017,regular,8,AP Top 25,,10,197,Oklahoma State,Big 12,0,900
+2017,regular,8,AP Top 25,,4,2628,TCU,Big 12,0,1322
+2017,regular,8,AP Top 25,,23,277,West Virginia,Big 12,0,157
+2017,regular,8,AP Top 25,,22,24,Stanford,Pac-12,0,274
+2017,regular,8,AP Top 25,,12,264,Washington,Pac-12,0,811
+2017,regular,8,AP Top 25,,15,265,Washington State,Pac-12,0,578
+2017,regular,8,AP Top 25,,11,30,USC,Pac-12,0,886
+2017,regular,8,AP Top 25,,21,2,Auburn,SEC,0,303
+2017,regular,8,AP Top 25,,24,99,LSU,SEC,0,108
+2017,regular,8,AP Top 25,,1,333,Alabama,SEC,61,1525
+2017,regular,8,AP Top 25,,6,194,Ohio State,Big Ten,0,1184
+2017,regular,8,AP Top 25,,18,127,Michigan State,Big Ten,0,563
+2017,regular,8,AP Top 25,,19,130,Michigan,Big Ten,0,558
+2017,regular,8,AP Top 25,,2,213,Penn State,Big Ten,0,1432
+2017,regular,8,AP Top 25,,5,275,Wisconsin,Big Ten,0,1241
+2017,regular,8,AP Top 25,,9,201,Oklahoma,Big 12,0,1066
+2017,regular,8,AP Top 25,,13,87,Notre Dame,FBS Independents,0,798
+2017,regular,8,AP Top 25,,16,58,South Florida,American Athletic,0,573
+2017,regular,8,AP Top 25,,20,2116,UCF,American Athletic,0,387
+2017,regular,8,AP Top 25,,25,235,Memphis,American Athletic,0,62
+2017,regular,8,AP Top 25,,7,228,Clemson,ACC,0,1117
+2017,regular,8,AP Top 25,,16,152,NC State,ACC,0,573
+2017,regular,8,AP Top 25,,14,259,Virginia Tech,ACC,0,727
+2017,regular,8,AP Top 25,,8,2390,Miami,ACC,0,1109
+2017,regular,8,AFCA Division II Coaches Poll,,9,2837,East Texas A&M,Lone Star,0,539
+2017,regular,8,AFCA Division II Coaches Poll,,20,2075,Bowie State,CIAA,0,206
+2017,regular,8,AFCA Division II Coaches Poll,,17,330,Virginia State,CIAA,0,303
+2017,regular,8,AFCA Division II Coaches Poll,,8,2120,Central Washington,Great Northwest,0,571
+2017,regular,8,AFCA Division II Coaches Poll,,12,308,Ashland,GLIAC,0,475
+2017,regular,8,AFCA Division II Coaches Poll,,18,2278,Humboldt State,Great Northwest,0,250
+2017,regular,8,AFCA Division II Coaches Poll,,2,2974,Shepherd,Mountain East,0,794
+2017,regular,8,AFCA Division II Coaches Poll,,22,2224,Findlay,Great Midwest Athletic,0,115
+2017,regular,8,AFCA Division II Coaches Poll,,16,351,Wingate,South Atlantic,0,349
+2017,regular,8,AFCA Division II Coaches Poll,,14,2894,Sioux Falls,Northern Sun,0,397
+2017,regular,8,AFCA Division II Coaches Poll,,15,11,Colorado Mesa,Rocky Mountain,0,382
+2017,regular,8,AFCA Division II Coaches Poll,,24,2570,CSU Pueblo,Rocky Mountain,0,82
+2017,regular,8,AFCA Division II Coaches Poll,,11,2222,Ferris State,GLIAC,0,503
+2017,regular,8,AFCA Division II Coaches Poll,,19,125,Grand Valley State,GLIAC,0,216
+2017,regular,8,AFCA Division II Coaches Poll,,6,2292,Indianapolis,Great Lakes,0,687
+2017,regular,8,AFCA Division II Coaches Poll,,3,2364,Minnesota State,Northern Sun,0,753
+2017,regular,8,AFCA Division II Coaches Poll,,25,2695,West Alabama,Gulf South,0,70
+2017,regular,8,AFCA Division II Coaches Poll,,21,2201,Eastern New Mexico,Lone Star,0,168
+2017,regular,8,AFCA Division II Coaches Poll,,5,2395,Midwestern State,Lone Star,0,697
+2017,regular,8,AFCA Division II Coaches Poll,,23,2118,Central Missouri,Mid America,0,83
+2017,regular,8,AFCA Division II Coaches Poll,,7,2231,Fort Hays,Mid America,0,646
+2017,regular,8,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,8,AFCA Division II Coaches Poll,,12,2038,Assumption,Northeast 10,0,475
+2017,regular,8,AFCA Division II Coaches Poll,,10,2851,Winona State,Northern Sun,0,537
+2017,regular,8,AFCA Division II Coaches Poll,,4,2291,IU Pennsylvania,Pennsylvania State Athletic,0,749
+2017,regular,8,FCS Coaches Poll,,17,2755,Grambling,SWAC,0,217
+2017,regular,8,FCS Coaches Poll,,15,2210,Elon,CAA,0,243
+2017,regular,8,FCS Coaches Poll,,16,222,Villanova,CAA,0,223
+2017,regular,8,FCS Coaches Poll,,18,160,New Hampshire,CAA,0,191
+2017,regular,8,FCS Coaches Poll,,10,257,Richmond,CAA,0,388
+2017,regular,8,FCS Coaches Poll,,1,256,James Madison,CAA,26,650
+2017,regular,8,FCS Coaches Poll,,6,2110,Central Arkansas,Southland,0,516
+2017,regular,8,FCS Coaches Poll,,3,55,Jacksonville State,OVC,0,589
+2017,regular,8,FCS Coaches Poll,,7,2534,Sam Houston,Southland,0,470
+2017,regular,8,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,624
+2017,regular,8,FCS Coaches Poll,,24,2287,Illinois State,MVFC,0,79
+2017,regular,8,FCS Coaches Poll,,12,2710,Western Illinois,MVFC,0,366
+2017,regular,8,FCS Coaches Poll,,9,2754,Youngstown State,MVFC,0,389
+2017,regular,8,FCS Coaches Poll,,4,233,South Dakota,MVFC,0,575
+2017,regular,8,FCS Coaches Poll,,13,2571,South Dakota State,MVFC,0,315
+2017,regular,8,FCS Coaches Poll,,14,2535,Samford,Southern,0,259
+2017,regular,8,FCS Coaches Poll,,8,331,Eastern Washington,Big Sky,0,467
+2017,regular,8,FCS Coaches Poll,,19,2377,McNeese,Southland,0,189
+2017,regular,8,FCS Coaches Poll,,25,149,Montana,Big Sky,0,58
+2017,regular,8,FCS Coaches Poll,,20,2447,Nicholls,Southland,0,127
+2017,regular,8,FCS Coaches Poll,,11,2448,North Carolina A&T,MEAC,0,382
+2017,regular,8,FCS Coaches Poll,,22,2464,Northern Arizona,Big Sky,0,102
+2017,regular,8,FCS Coaches Poll,,23,2692,Weber State,Big Sky,0,90
+2017,regular,8,FCS Coaches Poll,,21,2717,Western Carolina,Southern,0,125
+2017,regular,8,FCS Coaches Poll,,5,2747,Wofford,Southern,0,539
+2017,regular,7,Coaches Poll,,5,61,Georgia,SEC,0,1380
+2017,regular,7,Coaches Poll,,14,197,Oklahoma State,Big 12,0,788
+2017,regular,7,Coaches Poll,,7,2628,TCU,Big 12,0,1229
+2017,regular,7,Coaches Poll,,25,24,Stanford,Pac-12,0,107
+2017,regular,7,Coaches Poll,,4,264,Washington,Pac-12,0,1404
+2017,regular,7,Coaches Poll,,9,265,Washington State,Pac-12,0,1117
+2017,regular,7,Coaches Poll,,13,30,USC,Pac-12,0,818
+2017,regular,7,Coaches Poll,,11,2,Auburn,SEC,0,941
+2017,regular,7,Coaches Poll,,23,254,Utah,Pac-12,0,122
+2017,regular,7,Coaches Poll,,1,333,Alabama,SEC,57,1617
+2017,regular,7,Coaches Poll,,8,194,Ohio State,Big Ten,0,1146
+2017,regular,7,Coaches Poll,,22,127,Michigan State,Big Ten,0,261
+2017,regular,7,Coaches Poll,,16,130,Michigan,Big Ten,0,612
+2017,regular,7,Coaches Poll,,3,213,Penn State,Big Ten,0,1454
+2017,regular,7,Coaches Poll,,6,275,Wisconsin,Big Ten,0,1243
+2017,regular,7,Coaches Poll,,12,201,Oklahoma,Big 12,0,919
+2017,regular,7,Coaches Poll,,19,87,Notre Dame,FBS Independents,0,498
+2017,regular,7,Coaches Poll,,15,58,South Florida,American Athletic,0,622
+2017,regular,7,Coaches Poll,,21,2116,UCF,American Athletic,0,273
+2017,regular,7,Coaches Poll,,24,2426,Navy,American Athletic,0,110
+2017,regular,7,Coaches Poll,,2,228,Clemson,ACC,8,1568
+2017,regular,7,Coaches Poll,,20,152,NC State,ACC,0,455
+2017,regular,7,Coaches Poll,,17,259,Virginia Tech,ACC,0,599
+2017,regular,7,Coaches Poll,,10,2390,Miami,ACC,0,1003
+2017,regular,7,Coaches Poll,,18,21,San Diego State,Mountain West,0,516
+2017,regular,7,AP Top 25,,4,61,Georgia,SEC,0,1327
+2017,regular,7,AP Top 25,,14,197,Oklahoma State,Big 12,0,712
+2017,regular,7,AP Top 25,,24,2641,Texas Tech,Big 12,0,105
+2017,regular,7,AP Top 25,,6,2628,TCU,Big 12,0,1192
+2017,regular,7,AP Top 25,,23,24,Stanford,Pac-12,0,109
+2017,regular,7,AP Top 25,,5,264,Washington,Pac-12,0,1284
+2017,regular,7,AP Top 25,,8,265,Washington State,Pac-12,0,1094
+2017,regular,7,AP Top 25,,13,30,USC,Pac-12,0,795
+2017,regular,7,AP Top 25,,10,2,Auburn,SEC,0,914
+2017,regular,7,AP Top 25,,1,333,Alabama,SEC,43,1507
+2017,regular,7,AP Top 25,,9,194,Ohio State,Big Ten,0,1051
+2017,regular,7,AP Top 25,,21,127,Michigan State,Big Ten,0,416
+2017,regular,7,AP Top 25,,17,130,Michigan,Big Ten,0,524
+2017,regular,7,AP Top 25,,3,213,Penn State,Big Ten,0,1370
+2017,regular,7,AP Top 25,,7,275,Wisconsin,Big Ten,0,1127
+2017,regular,7,AP Top 25,,12,201,Oklahoma,Big 12,0,851
+2017,regular,7,AP Top 25,,16,87,Notre Dame,FBS Independents,0,583
+2017,regular,7,AP Top 25,,18,58,South Florida,American Athletic,0,482
+2017,regular,7,AP Top 25,,22,2116,UCF,American Athletic,0,274
+2017,regular,7,AP Top 25,,25,2426,Navy,American Athletic,0,74
+2017,regular,7,AP Top 25,,2,228,Clemson,ACC,18,1481
+2017,regular,7,AP Top 25,,20,152,NC State,ACC,0,421
+2017,regular,7,AP Top 25,,15,259,Virginia Tech,ACC,0,617
+2017,regular,7,AP Top 25,,11,2390,Miami,ACC,0,908
+2017,regular,7,AP Top 25,,19,21,San Diego State,Mountain West,0,465
+2017,regular,7,AFCA Division II Coaches Poll,,10,2837,East Texas A&M,Lone Star,0,541
+2017,regular,7,AFCA Division II Coaches Poll,,23,2075,Bowie State,CIAA,0,95
+2017,regular,7,AFCA Division II Coaches Poll,,21,330,Virginia State,CIAA,0,165
+2017,regular,7,AFCA Division II Coaches Poll,,9,2120,Central Washington,Great Northwest,0,572
+2017,regular,7,AFCA Division II Coaches Poll,,13,308,Ashland,GLIAC,0,423
+2017,regular,7,AFCA Division II Coaches Poll,,22,2278,Humboldt State,Great Northwest,0,154
+2017,regular,7,AFCA Division II Coaches Poll,,2,2974,Shepherd,Mountain East,0,791
+2017,regular,7,AFCA Division II Coaches Poll,,20,351,Wingate,South Atlantic,0,243
+2017,regular,7,AFCA Division II Coaches Poll,,15,2894,Sioux Falls,Northern Sun,0,352
+2017,regular,7,AFCA Division II Coaches Poll,,16,11,Colorado Mesa,Rocky Mountain,0,307
+2017,regular,7,AFCA Division II Coaches Poll,,12,2222,Ferris State,GLIAC,0,424
+2017,regular,7,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,635
+2017,regular,7,AFCA Division II Coaches Poll,,25,199,Southeastern Oklahoma State,Great American,0,64
+2017,regular,7,AFCA Division II Coaches Poll,,6,2292,Indianapolis,Great Lakes,0,678
+2017,regular,7,AFCA Division II Coaches Poll,,19,2170,Delta State,Gulf South,0,263
+2017,regular,7,AFCA Division II Coaches Poll,,4,2364,Minnesota State,Northern Sun,0,754
+2017,regular,7,AFCA Division II Coaches Poll,,18,2695,West Alabama,Gulf South,0,271
+2017,regular,7,AFCA Division II Coaches Poll,,24,2201,Eastern New Mexico,Lone Star,0,66
+2017,regular,7,AFCA Division II Coaches Poll,,5,2395,Midwestern State,Lone Star,0,682
+2017,regular,7,AFCA Division II Coaches Poll,,8,2231,Fort Hays,Mid America,0,616
+2017,regular,7,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,7,AFCA Division II Coaches Poll,,14,2038,Assumption,Northeast 10,0,406
+2017,regular,7,AFCA Division II Coaches Poll,,11,2851,Winona State,Northern Sun,0,494
+2017,regular,7,AFCA Division II Coaches Poll,,3,2291,IU Pennsylvania,Pennsylvania State Athletic,0,782
+2017,regular,7,AFCA Division II Coaches Poll,,17,215,Slippery Rock,Pennsylvania State Athletic,0,288
+2017,regular,7,FCS Coaches Poll,,19,2755,Grambling,SWAC,0,167
+2017,regular,7,FCS Coaches Poll,,20,2210,Elon,CAA,0,157
+2017,regular,7,FCS Coaches Poll,,14,222,Villanova,CAA,0,302
+2017,regular,7,FCS Coaches Poll,,12,160,New Hampshire,CAA,0,347
+2017,regular,7,FCS Coaches Poll,,13,257,Richmond,CAA,0,306
+2017,regular,7,FCS Coaches Poll,,1,256,James Madison,CAA,25,649
+2017,regular,7,FCS Coaches Poll,,6,2110,Central Arkansas,Southland,0,508
+2017,regular,7,FCS Coaches Poll,,3,55,Jacksonville State,OVC,0,585
+2017,regular,7,FCS Coaches Poll,,9,2534,Sam Houston,Southland,0,422
+2017,regular,7,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,1,625
+2017,regular,7,FCS Coaches Poll,,15,2287,Illinois State,MVFC,0,301
+2017,regular,7,FCS Coaches Poll,,17,2710,Western Illinois,MVFC,0,256
+2017,regular,7,FCS Coaches Poll,,8,2754,Youngstown State,MVFC,0,457
+2017,regular,7,FCS Coaches Poll,,4,233,South Dakota,MVFC,0,561
+2017,regular,7,FCS Coaches Poll,,7,2571,South Dakota State,MVFC,0,463
+2017,regular,7,FCS Coaches Poll,,18,2535,Samford,Southern,0,184
+2017,regular,7,FCS Coaches Poll,,9,331,Eastern Washington,Big Sky,0,422
+2017,regular,7,FCS Coaches Poll,,21,2377,McNeese,Southland,0,144
+2017,regular,7,FCS Coaches Poll,,23,2447,Nicholls,Southland,0,68
+2017,regular,7,FCS Coaches Poll,,11,2448,North Carolina A&T,MEAC,0,388
+2017,regular,7,FCS Coaches Poll,,24,2464,Northern Arizona,Big Sky,0,40
+2017,regular,7,FCS Coaches Poll,,22,2643,The Citadel,Southern,0,88
+2017,regular,7,FCS Coaches Poll,,16,2692,Weber State,Big Sky,0,284
+2017,regular,7,FCS Coaches Poll,,25,2717,Western Carolina,Southern,0,36
+2017,regular,7,FCS Coaches Poll,,5,2747,Wofford,Southern,0,548
+2017,regular,6,Coaches Poll,,6,61,Georgia,SEC,0,1244
+2017,regular,6,Coaches Poll,,20,57,Florida,SEC,0,382
+2017,regular,6,Coaches Poll,,14,197,Oklahoma State,Big 12,0,756
+2017,regular,6,Coaches Poll,,10,2628,TCU,Big 12,0,1057
+2017,regular,6,Coaches Poll,,23,277,West Virginia,Big 12,0,239
+2017,regular,6,Coaches Poll,,5,264,Washington,Pac-12,0,1330
+2017,regular,6,Coaches Poll,,11,265,Washington State,Pac-12,0,936
+2017,regular,6,Coaches Poll,,15,30,USC,Pac-12,0,745
+2017,regular,6,Coaches Poll,,13,2,Auburn,SEC,0,782
+2017,regular,6,Coaches Poll,,18,254,Utah,Pac-12,0,503
+2017,regular,6,Coaches Poll,,1,333,Alabama,SEC,58,1593
+2017,regular,6,Coaches Poll,,9,194,Ohio State,Big Ten,0,1091
+2017,regular,6,Coaches Poll,,7,130,Michigan,Big Ten,0,1203
+2017,regular,6,Coaches Poll,,4,213,Penn State,Big Ten,0,1379
+2017,regular,6,Coaches Poll,,8,275,Wisconsin,Big Ten,0,1099
+2017,regular,6,Coaches Poll,,3,201,Oklahoma,Big 12,0,1460
+2017,regular,6,Coaches Poll,,22,87,Notre Dame,FBS Independents,0,241
+2017,regular,6,Coaches Poll,,16,58,South Florida,American Athletic,0,562
+2017,regular,6,Coaches Poll,,25,2116,UCF,American Athletic,0,60
+2017,regular,6,Coaches Poll,,2,228,Clemson,ACC,6,1537
+2017,regular,6,Coaches Poll,,24,152,NC State,ACC,0,127
+2017,regular,6,Coaches Poll,,19,259,Virginia Tech,ACC,0,455
+2017,regular,6,Coaches Poll,,12,2390,Miami,ACC,0,850
+2017,regular,6,Coaches Poll,,17,97,Louisville,ACC,0,550
+2017,regular,6,Coaches Poll,,21,21,San Diego State,Mountain West,0,371
+2017,regular,6,AP Top 25,,5,61,Georgia,SEC,0,1237
+2017,regular,6,AP Top 25,,21,57,Florida,SEC,0,349
+2017,regular,6,AP Top 25,,15,197,Oklahoma State,Big 12,0,664
+2017,regular,6,AP Top 25,,8,2628,TCU,Big 12,0,1079
+2017,regular,6,AP Top 25,,23,277,West Virginia,Big 12,0,221
+2017,regular,6,AP Top 25,,6,264,Washington,Pac-12,0,1218
+2017,regular,6,AP Top 25,,11,265,Washington State,Pac-12,0,980
+2017,regular,6,AP Top 25,,14,30,USC,Pac-12,0,713
+2017,regular,6,AP Top 25,,12,2,Auburn,SEC,0,802
+2017,regular,6,AP Top 25,,20,254,Utah,Pac-12,0,358
+2017,regular,6,AP Top 25,,1,333,Alabama,SEC,44,1506
+2017,regular,6,AP Top 25,,10,194,Ohio State,Big Ten,0,1016
+2017,regular,6,AP Top 25,,7,130,Michigan,Big Ten,0,1115
+2017,regular,6,AP Top 25,,4,213,Penn State,Big Ten,0,1325
+2017,regular,6,AP Top 25,,9,275,Wisconsin,Big Ten,0,1028
+2017,regular,6,AP Top 25,,3,201,Oklahoma,Big 12,0,1392
+2017,regular,6,AP Top 25,,21,87,Notre Dame,FBS Independents,0,349
+2017,regular,6,AP Top 25,,18,58,South Florida,American Athletic,0,440
+2017,regular,6,AP Top 25,,25,2116,UCF,American Athletic,0,120
+2017,regular,6,AP Top 25,,2,228,Clemson,ACC,17,1475
+2017,regular,6,AP Top 25,,24,152,NC State,ACC,0,149
+2017,regular,6,AP Top 25,,16,259,Virginia Tech,ACC,0,549
+2017,regular,6,AP Top 25,,13,2390,Miami,ACC,0,782
+2017,regular,6,AP Top 25,,17,97,Louisville,ACC,0,507
+2017,regular,6,AP Top 25,,19,21,San Diego State,Mountain West,0,373
+2017,regular,6,AFCA Division II Coaches Poll,,11,2837,East Texas A&M,Lone Star,0,483
+2017,regular,6,AFCA Division II Coaches Poll,,14,2075,Bowie State,CIAA,0,358
+2017,regular,6,AFCA Division II Coaches Poll,,10,2120,Central Washington,Great Northwest,0,507
+2017,regular,6,AFCA Division II Coaches Poll,,16,308,Ashland,GLIAC,0,319
+2017,regular,6,AFCA Division II Coaches Poll,,25,2278,Humboldt State,Great Northwest,0,82
+2017,regular,6,AFCA Division II Coaches Poll,,2,2974,Shepherd,Mountain East,0,797
+2017,regular,6,AFCA Division II Coaches Poll,,24,351,Wingate,South Atlantic,0,88
+2017,regular,6,AFCA Division II Coaches Poll,,18,2894,Sioux Falls,Northern Sun,0,287
+2017,regular,6,AFCA Division II Coaches Poll,,20,11,Colorado Mesa,Rocky Mountain,0,216
+2017,regular,6,AFCA Division II Coaches Poll,,12,2570,CSU Pueblo,Rocky Mountain,0,417
+2017,regular,6,AFCA Division II Coaches Poll,,15,2222,Ferris State,GLIAC,0,356
+2017,regular,6,AFCA Division II Coaches Poll,,7,125,Grand Valley State,GLIAC,0,615
+2017,regular,6,AFCA Division II Coaches Poll,,19,199,Southeastern Oklahoma State,Great American,0,223
+2017,regular,6,AFCA Division II Coaches Poll,,5,2292,Indianapolis,Great Lakes,0,688
+2017,regular,6,AFCA Division II Coaches Poll,,21,2170,Delta State,Gulf South,0,206
+2017,regular,6,AFCA Division II Coaches Poll,,4,2364,Minnesota State,Northern Sun,0,750
+2017,regular,6,AFCA Division II Coaches Poll,,23,2695,West Alabama,Gulf South,0,172
+2017,regular,6,AFCA Division II Coaches Poll,,6,2395,Midwestern State,Lone Star,0,682
+2017,regular,6,AFCA Division II Coaches Poll,,8,2231,Fort Hays,Mid America,0,600
+2017,regular,6,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,6,AFCA Division II Coaches Poll,,17,2038,Assumption,Northeast 10,0,306
+2017,regular,6,AFCA Division II Coaches Poll,,22,2698,West Georgia,Gulf South,0,175
+2017,regular,6,AFCA Division II Coaches Poll,,13,2851,Winona State,Northern Sun,0,367
+2017,regular,6,AFCA Division II Coaches Poll,,3,2291,IU Pennsylvania,Pennsylvania State Athletic,0,780
+2017,regular,6,AFCA Division II Coaches Poll,,9,215,Slippery Rock,Pennsylvania State Athletic,0,516
+2017,regular,6,FCS Coaches Poll,,19,2755,Grambling,SWAC,0,169
+2017,regular,6,FCS Coaches Poll,,23,2210,Elon,CAA,0,97
+2017,regular,6,FCS Coaches Poll,,24,2619,Stony Brook,CAA,0,90
+2017,regular,6,FCS Coaches Poll,,15,222,Villanova,CAA,0,271
+2017,regular,6,FCS Coaches Poll,,13,160,New Hampshire,CAA,0,337
+2017,regular,6,FCS Coaches Poll,,14,257,Richmond,CAA,0,273
+2017,regular,6,FCS Coaches Poll,,1,256,James Madison,CAA,25,649
+2017,regular,6,FCS Coaches Poll,,8,2110,Central Arkansas,Southland,0,455
+2017,regular,6,FCS Coaches Poll,,4,55,Jacksonville State,OVC,0,549
+2017,regular,6,FCS Coaches Poll,,11,2534,Sam Houston,Southland,0,411
+2017,regular,6,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,1,625
+2017,regular,6,FCS Coaches Poll,,7,2287,Illinois State,MVFC,0,462
+2017,regular,6,FCS Coaches Poll,,21,2460,Northern Iowa,MVFC,0,153
+2017,regular,6,FCS Coaches Poll,,18,2710,Western Illinois,MVFC,0,171
+2017,regular,6,FCS Coaches Poll,,3,2754,Youngstown State,MVFC,0,587
+2017,regular,6,FCS Coaches Poll,,6,233,South Dakota,MVFC,0,465
+2017,regular,6,FCS Coaches Poll,,9,2571,South Dakota State,MVFC,0,438
+2017,regular,6,FCS Coaches Poll,,20,2535,Samford,Southern,0,165
+2017,regular,6,FCS Coaches Poll,,10,331,Eastern Washington,Big Sky,0,427
+2017,regular,6,FCS Coaches Poll,,22,2377,McNeese,Southland,0,115
+2017,regular,6,FCS Coaches Poll,,25,2447,Nicholls,Southland,0,30
+2017,regular,6,FCS Coaches Poll,,12,2448,North Carolina A&T,MEAC,0,353
+2017,regular,6,FCS Coaches Poll,,17,2643,The Citadel,Southern,0,196
+2017,regular,6,FCS Coaches Poll,,16,2692,Weber State,Big Sky,0,265
+2017,regular,6,FCS Coaches Poll,,5,2747,Wofford,Southern,0,526
+2017,regular,5,Coaches Poll,,8,61,Georgia,SEC,0,1089
+2017,regular,5,Coaches Poll,,20,57,Florida,SEC,0,345
+2017,regular,5,Coaches Poll,,14,197,Oklahoma State,Big 12,0,687
+2017,regular,5,Coaches Poll,,11,2628,TCU,Big 12,0,985
+2017,regular,5,Coaches Poll,,23,277,West Virginia,Big 12,0,184
+2017,regular,5,Coaches Poll,,6,264,Washington,Pac-12,0,1277
+2017,regular,5,Coaches Poll,,16,265,Washington State,Pac-12,0,574
+2017,regular,5,Coaches Poll,,5,30,USC,Pac-12,0,1306
+2017,regular,5,Coaches Poll,,15,2,Auburn,SEC,0,664
+2017,regular,5,Coaches Poll,,22,99,LSU,SEC,0,221
+2017,regular,5,Coaches Poll,,19,254,Utah,Pac-12,0,437
+2017,regular,5,Coaches Poll,,1,333,Alabama,SEC,59,1570
+2017,regular,5,Coaches Poll,,24,344,Mississippi State,SEC,0,132
+2017,regular,5,Coaches Poll,,9,194,Ohio State,Big Ten,0,1066
+2017,regular,5,Coaches Poll,,7,130,Michigan,Big Ten,0,1152
+2017,regular,5,Coaches Poll,,4,213,Penn State,Big Ten,0,1328
+2017,regular,5,Coaches Poll,,10,275,Wisconsin,Big Ten,0,1029
+2017,regular,5,Coaches Poll,,3,201,Oklahoma,Big 12,0,1443
+2017,regular,5,Coaches Poll,,17,58,South Florida,American Athletic,0,522
+2017,regular,5,Coaches Poll,,25,52,Florida State,ACC,0,104
+2017,regular,5,Coaches Poll,,2,228,Clemson,ACC,4,1499
+2017,regular,5,Coaches Poll,,12,259,Virginia Tech,ACC,0,877
+2017,regular,5,Coaches Poll,,13,2390,Miami,ACC,0,727
+2017,regular,5,Coaches Poll,,18,97,Louisville,ACC,0,505
+2017,regular,5,Coaches Poll,,21,21,San Diego State,Mountain West,0,315
+2017,regular,5,AP Top 25,,7,61,Georgia,SEC,0,1136
+2017,regular,5,AP Top 25,,21,57,Florida,SEC,0,342
+2017,regular,5,AP Top 25,,15,197,Oklahoma State,Big 12,0,665
+2017,regular,5,AP Top 25,,9,2628,TCU,Big 12,0,1028
+2017,regular,5,AP Top 25,,23,277,West Virginia,Big 12,0,212
+2017,regular,5,AP Top 25,,6,264,Washington,Pac-12,0,1188
+2017,regular,5,AP Top 25,,16,265,Washington State,Pac-12,0,551
+2017,regular,5,AP Top 25,,5,30,USC,Pac-12,0,1247
+2017,regular,5,AP Top 25,,13,2,Auburn,SEC,0,701
+2017,regular,5,AP Top 25,,25,99,LSU,SEC,0,92
+2017,regular,5,AP Top 25,,20,254,Utah,Pac-12,0,356
+2017,regular,5,AP Top 25,,1,333,Alabama,SEC,52,1515
+2017,regular,5,AP Top 25,,24,344,Mississippi State,SEC,0,148
+2017,regular,5,AP Top 25,,11,194,Ohio State,Big Ten,0,1016
+2017,regular,5,AP Top 25,,8,130,Michigan,Big Ten,0,1088
+2017,regular,5,AP Top 25,,4,213,Penn State,Big Ten,0,1304
+2017,regular,5,AP Top 25,,10,275,Wisconsin,Big Ten,0,1023
+2017,regular,5,AP Top 25,,3,201,Oklahoma,Big 12,1,1397
+2017,regular,5,AP Top 25,,22,87,Notre Dame,FBS Independents,0,246
+2017,regular,5,AP Top 25,,18,58,South Florida,American Athletic,0,406
+2017,regular,5,AP Top 25,,2,228,Clemson,ACC,8,1458
+2017,regular,5,AP Top 25,,12,259,Virginia Tech,ACC,0,828
+2017,regular,5,AP Top 25,,14,2390,Miami,ACC,0,693
+2017,regular,5,AP Top 25,,17,97,Louisville,ACC,0,502
+2017,regular,5,AP Top 25,,19,21,San Diego State,Mountain West,0,365
+2017,regular,5,AFCA Division II Coaches Poll,,2,2837,East Texas A&M,Lone Star,0,783
+2017,regular,5,AFCA Division II Coaches Poll,,19,2075,Bowie State,CIAA,0,241
+2017,regular,5,AFCA Division II Coaches Poll,,13,2120,Central Washington,Great Northwest,0,416
+2017,regular,5,AFCA Division II Coaches Poll,,18,308,Ashland,GLIAC,0,257
+2017,regular,5,AFCA Division II Coaches Poll,,17,2278,Humboldt State,Great Northwest,0,303
+2017,regular,5,AFCA Division II Coaches Poll,,3,2974,Shepherd,Mountain East,0,770
+2017,regular,5,AFCA Division II Coaches Poll,,6,2894,Sioux Falls,Northern Sun,0,679
+2017,regular,5,AFCA Division II Coaches Poll,,21,11,Colorado Mesa,Rocky Mountain,0,211
+2017,regular,5,AFCA Division II Coaches Poll,,14,2570,CSU Pueblo,Rocky Mountain,0,391
+2017,regular,5,AFCA Division II Coaches Poll,,15,2222,Ferris State,GLIAC,0,356
+2017,regular,5,AFCA Division II Coaches Poll,,8,125,Grand Valley State,GLIAC,0,569
+2017,regular,5,AFCA Division II Coaches Poll,,24,2033,Arkansas Tech,Great American,0,95
+2017,regular,5,AFCA Division II Coaches Poll,,23,199,Southeastern Oklahoma State,Great American,0,105
+2017,regular,5,AFCA Division II Coaches Poll,,7,2292,Indianapolis,Great Lakes,0,616
+2017,regular,5,AFCA Division II Coaches Poll,,9,2170,Delta State,Gulf South,0,541
+2017,regular,5,AFCA Division II Coaches Poll,,5,2364,Minnesota State,Northern Sun,0,711
+2017,regular,5,AFCA Division II Coaches Poll,,10,2395,Midwestern State,Lone Star,0,540
+2017,regular,5,AFCA Division II Coaches Poll,,11,2231,Fort Hays,Mid America,0,487
+2017,regular,5,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,5,AFCA Division II Coaches Poll,,20,2038,Assumption,Northeast 10,0,237
+2017,regular,5,AFCA Division II Coaches Poll,,25,2698,West Georgia,Gulf South,0,54
+2017,regular,5,AFCA Division II Coaches Poll,,22,2851,Winona State,Northern Sun,0,163
+2017,regular,5,AFCA Division II Coaches Poll,,16,2858,California (PA),Pennsylvania State Athletic,0,312
+2017,regular,5,AFCA Division II Coaches Poll,,4,2291,IU Pennsylvania,Pennsylvania State Athletic,0,740
+2017,regular,5,AFCA Division II Coaches Poll,,12,215,Slippery Rock,Pennsylvania State Athletic,0,421
+2017,regular,5,FCS Coaches Poll,,19,2755,Grambling,SWAC,0,174
+2017,regular,5,FCS Coaches Poll,,22,399,UAlbany,CAA,0,84
+2017,regular,5,FCS Coaches Poll,,17,222,Villanova,CAA,0,262
+2017,regular,5,FCS Coaches Poll,,14,160,New Hampshire,CAA,0,310
+2017,regular,5,FCS Coaches Poll,,15,257,Richmond,CAA,0,292
+2017,regular,5,FCS Coaches Poll,,1,256,James Madison,CAA,25,649
+2017,regular,5,FCS Coaches Poll,,12,2110,Central Arkansas,Southland,0,340
+2017,regular,5,FCS Coaches Poll,,5,55,Jacksonville State,OVC,0,530
+2017,regular,5,FCS Coaches Poll,,3,2534,Sam Houston,Southland,0,594
+2017,regular,5,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,1,625
+2017,regular,5,FCS Coaches Poll,,8,2287,Illinois State,MVFC,0,396
+2017,regular,5,FCS Coaches Poll,,20,2460,Northern Iowa,MVFC,0,103
+2017,regular,5,FCS Coaches Poll,,16,2710,Western Illinois,MVFC,0,276
+2017,regular,5,FCS Coaches Poll,,5,2754,Youngstown State,MVFC,0,530
+2017,regular,5,FCS Coaches Poll,,10,233,South Dakota,MVFC,0,383
+2017,regular,5,FCS Coaches Poll,,4,2571,South Dakota State,MVFC,0,551
+2017,regular,5,FCS Coaches Poll,,23,2535,Samford,Southern,0,82
+2017,regular,5,FCS Coaches Poll,,8,331,Eastern Washington,Big Sky,0,396
+2017,regular,5,FCS Coaches Poll,,25,2377,McNeese,Southland,0,46
+2017,regular,5,FCS Coaches Poll,,13,2448,North Carolina A&T,MEAC,0,319
+2017,regular,5,FCS Coaches Poll,,24,2634,Tennessee State,OVC,0,59
+2017,regular,5,FCS Coaches Poll,,11,2643,The Citadel,Southern,0,382
+2017,regular,5,FCS Coaches Poll,,21,2630,UT Martin,OVC,0,95
+2017,regular,5,FCS Coaches Poll,,18,2692,Weber State,Big Sky,0,261
+2017,regular,5,FCS Coaches Poll,,7,2747,Wofford,Southern,0,482
+2017,regular,4,Coaches Poll,,12,61,Georgia,SEC,0,978
+2017,regular,4,Coaches Poll,,22,57,Florida,SEC,0,312
+2017,regular,4,Coaches Poll,,7,197,Oklahoma State,Big 12,0,1219
+2017,regular,4,Coaches Poll,,15,2628,TCU,Big 12,0,602
+2017,regular,4,Coaches Poll,,24,2483,Oregon,Pac-12,0,208
+2017,regular,4,Coaches Poll,,6,264,Washington,Pac-12,0,1277
+2017,regular,4,Coaches Poll,,18,265,Washington State,Pac-12,0,441
+2017,regular,4,Coaches Poll,,5,30,USC,Pac-12,0,1348
+2017,regular,4,Coaches Poll,,16,2,Auburn,SEC,0,555
+2017,regular,4,Coaches Poll,,23,99,LSU,SEC,0,243
+2017,regular,4,Coaches Poll,,21,254,Utah,Pac-12,0,324
+2017,regular,4,Coaches Poll,,1,333,Alabama,SEC,59,1618
+2017,regular,4,Coaches Poll,,19,344,Mississippi State,SEC,0,412
+2017,regular,4,Coaches Poll,,9,194,Ohio State,Big Ten,0,1052
+2017,regular,4,Coaches Poll,,8,130,Michigan,Big Ten,0,1171
+2017,regular,4,Coaches Poll,,4,213,Penn State,Big Ten,0,1364
+2017,regular,4,Coaches Poll,,10,275,Wisconsin,Big Ten,0,1032
+2017,regular,4,Coaches Poll,,3,201,Oklahoma,Big 12,0,1505
+2017,regular,4,Coaches Poll,,17,58,South Florida,American Athletic,0,446
+2017,regular,4,Coaches Poll,,11,52,Florida State,ACC,0,985
+2017,regular,4,Coaches Poll,,2,228,Clemson,ACC,6,1535
+2017,regular,4,Coaches Poll,,13,259,Virginia Tech,ACC,0,775
+2017,regular,4,Coaches Poll,,14,2390,Miami,ACC,0,659
+2017,regular,4,Coaches Poll,,20,97,Louisville,ACC,0,382
+2017,regular,4,Coaches Poll,,25,21,San Diego State,Mountain West,0,141
+2017,regular,4,AP Top 25,,11,61,Georgia,SEC,0,940
+2017,regular,4,AP Top 25,,20,57,Florida,SEC,0,308
+2017,regular,4,AP Top 25,,6,197,Oklahoma State,Big 12,0,1154
+2017,regular,4,AP Top 25,,16,2628,TCU,Big 12,0,553
+2017,regular,4,AP Top 25,,24,2483,Oregon,Pac-12,0,158
+2017,regular,4,AP Top 25,,7,264,Washington,Pac-12,0,1141
+2017,regular,4,AP Top 25,,18,265,Washington State,Pac-12,0,419
+2017,regular,4,AP Top 25,,5,30,USC,Pac-12,0,1241
+2017,regular,4,AP Top 25,,15,2,Auburn,SEC,0,596
+2017,regular,4,AP Top 25,,25,99,LSU,SEC,0,153
+2017,regular,4,AP Top 25,,23,254,Utah,Pac-12,0,194
+2017,regular,4,AP Top 25,,1,333,Alabama,SEC,45,1504
+2017,regular,4,AP Top 25,,17,344,Mississippi State,SEC,0,532
+2017,regular,4,AP Top 25,,10,194,Ohio State,Big Ten,0,1015
+2017,regular,4,AP Top 25,,8,130,Michigan,Big Ten,0,1081
+2017,regular,4,AP Top 25,,4,213,Penn State,Big Ten,0,1306
+2017,regular,4,AP Top 25,,9,275,Wisconsin,Big Ten,0,1031
+2017,regular,4,AP Top 25,,3,201,Oklahoma,Big 12,1,1432
+2017,regular,4,AP Top 25,,21,58,South Florida,American Athletic,0,272
+2017,regular,4,AP Top 25,,12,52,Florida State,ACC,0,922
+2017,regular,4,AP Top 25,,2,228,Clemson,ACC,15,1446
+2017,regular,4,AP Top 25,,13,259,Virginia Tech,ACC,0,730
+2017,regular,4,AP Top 25,,14,2390,Miami,ACC,0,606
+2017,regular,4,AP Top 25,,19,97,Louisville,ACC,0,356
+2017,regular,4,AP Top 25,,22,21,San Diego State,Mountain West,0,201
+2017,regular,4,AFCA Division II Coaches Poll,,2,2837,East Texas A&M,Lone Star,0,808
+2017,regular,4,AFCA Division II Coaches Poll,,21,2075,Bowie State,CIAA,0,209
+2017,regular,4,AFCA Division II Coaches Poll,,16,2120,Central Washington,Great Northwest,0,325
+2017,regular,4,AFCA Division II Coaches Poll,,20,308,Ashland,GLIAC,0,210
+2017,regular,4,AFCA Division II Coaches Poll,,19,2278,Humboldt State,Great Northwest,0,215
+2017,regular,4,AFCA Division II Coaches Poll,,3,2974,Shepherd,Mountain East,0,763
+2017,regular,4,AFCA Division II Coaches Poll,,24,2089,LIU Post,Northeast 10,0,125
+2017,regular,4,AFCA Division II Coaches Poll,,7,2894,Sioux Falls,Northern Sun,0,663
+2017,regular,4,AFCA Division II Coaches Poll,,8,11,Colorado Mesa,Rocky Mountain,0,599
+2017,regular,4,AFCA Division II Coaches Poll,,17,2570,CSU Pueblo,Rocky Mountain,0,294
+2017,regular,4,AFCA Division II Coaches Poll,,23,2107,Catawba,South Atlantic,0,170
+2017,regular,4,AFCA Division II Coaches Poll,,15,2222,Ferris State,GLIAC,0,329
+2017,regular,4,AFCA Division II Coaches Poll,,9,125,Grand Valley State,GLIAC,0,515
+2017,regular,4,AFCA Division II Coaches Poll,,11,2033,Arkansas Tech,Great American,0,454
+2017,regular,4,AFCA Division II Coaches Poll,,10,2292,Indianapolis,Great Lakes,0,487
+2017,regular,4,AFCA Division II Coaches Poll,,13,2170,Delta State,Gulf South,0,428
+2017,regular,4,AFCA Division II Coaches Poll,,6,2364,Minnesota State,Northern Sun,0,665
+2017,regular,4,AFCA Division II Coaches Poll,,12,2395,Midwestern State,Lone Star,0,451
+2017,regular,4,AFCA Division II Coaches Poll,,14,2231,Fort Hays,Mid America,0,394
+2017,regular,4,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,4,AFCA Division II Coaches Poll,,22,2038,Assumption,Northeast 10,0,176
+2017,regular,4,AFCA Division II Coaches Poll,,25,2851,Winona State,Northern Sun,0,59
+2017,regular,4,AFCA Division II Coaches Poll,,5,2858,California (PA),Pennsylvania State Athletic,0,691
+2017,regular,4,AFCA Division II Coaches Poll,,4,2291,IU Pennsylvania,Pennsylvania State Athletic,0,717
+2017,regular,4,AFCA Division II Coaches Poll,,18,215,Slippery Rock,Pennsylvania State Athletic,0,253
+2017,regular,4,FCS Coaches Poll,,22,2755,Grambling,SWAC,0,104
+2017,regular,4,FCS Coaches Poll,,19,155,North Dakota,Big Sky,0,168
+2017,regular,4,FCS Coaches Poll,,8,222,Villanova,CAA,0,476
+2017,regular,4,FCS Coaches Poll,,16,160,New Hampshire,CAA,0,213
+2017,regular,4,FCS Coaches Poll,,6,257,Richmond,CAA,0,506
+2017,regular,4,FCS Coaches Poll,,1,256,James Madison,CAA,25,649
+2017,regular,4,FCS Coaches Poll,,13,2110,Central Arkansas,Southland,0,309
+2017,regular,4,FCS Coaches Poll,,7,55,Jacksonville State,OVC,0,497
+2017,regular,4,FCS Coaches Poll,,3,2534,Sam Houston,Southland,0,591
+2017,regular,4,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,1,625
+2017,regular,4,FCS Coaches Poll,,12,2287,Illinois State,MVFC,0,334
+2017,regular,4,FCS Coaches Poll,,24,2460,Northern Iowa,MVFC,0,56
+2017,regular,4,FCS Coaches Poll,,21,2710,Western Illinois,MVFC,0,162
+2017,regular,4,FCS Coaches Poll,,5,2754,Youngstown State,MVFC,0,530
+2017,regular,4,FCS Coaches Poll,,14,233,South Dakota,MVFC,0,288
+2017,regular,4,FCS Coaches Poll,,4,2571,South Dakota State,MVFC,0,575
+2017,regular,4,FCS Coaches Poll,,17,2535,Samford,Southern,0,211
+2017,regular,4,FCS Coaches Poll,,11,331,Eastern Washington,Big Sky,0,369
+2017,regular,4,FCS Coaches Poll,,25,107,Holy Cross,Patriot,0,49
+2017,regular,4,FCS Coaches Poll,,23,2447,Nicholls,Southland,0,76
+2017,regular,4,FCS Coaches Poll,,15,2448,North Carolina A&T,MEAC,0,256
+2017,regular,4,FCS Coaches Poll,,20,2634,Tennessee State,OVC,0,166
+2017,regular,4,FCS Coaches Poll,,10,2643,The Citadel,Southern,0,372
+2017,regular,4,FCS Coaches Poll,,18,2692,Weber State,Big Sky,0,196
+2017,regular,4,FCS Coaches Poll,,9,2747,Wofford,Southern,0,432
+2017,regular,3,Coaches Poll,,13,61,Georgia,SEC,0,830
+2017,regular,3,Coaches Poll,,25,57,Florida,SEC,0,134
+2017,regular,3,Coaches Poll,,23,2633,Tennessee,SEC,0,219
+2017,regular,3,Coaches Poll,,8,197,Oklahoma State,Big 12,0,1026
+2017,regular,3,Coaches Poll,,18,2306,Kansas State,Big 12,0,487
+2017,regular,3,Coaches Poll,,20,2628,TCU,Big 12,0,271
+2017,regular,3,Coaches Poll,,19,24,Stanford,Pac-12,0,372
+2017,regular,3,Coaches Poll,,6,264,Washington,Pac-12,0,1173
+2017,regular,3,Coaches Poll,,22,265,Washington State,Pac-12,0,244
+2017,regular,3,Coaches Poll,,4,30,USC,Pac-12,0,1308
+2017,regular,3,Coaches Poll,,17,2,Auburn,SEC,0,488
+2017,regular,3,Coaches Poll,,11,99,LSU,SEC,0,920
+2017,regular,3,Coaches Poll,,24,254,Utah,Pac-12,0,182
+2017,regular,3,Coaches Poll,,1,333,Alabama,SEC,58,1497
+2017,regular,3,Coaches Poll,,9,194,Ohio State,Big Ten,0,962
+2017,regular,3,Coaches Poll,,7,130,Michigan,Big Ten,0,1082
+2017,regular,3,Coaches Poll,,5,213,Penn State,Big Ten,0,1256
+2017,regular,3,Coaches Poll,,12,275,Wisconsin,Big Ten,0,919
+2017,regular,3,Coaches Poll,,3,201,Oklahoma,Big 12,0,1385
+2017,regular,3,Coaches Poll,,21,58,South Florida,American Athletic,0,249
+2017,regular,3,Coaches Poll,,10,52,Florida State,ACC,0,926
+2017,regular,3,Coaches Poll,,2,228,Clemson,ACC,2,1386
+2017,regular,3,Coaches Poll,,16,259,Virginia Tech,ACC,0,509
+2017,regular,3,Coaches Poll,,15,2390,Miami,ACC,0,551
+2017,regular,3,Coaches Poll,,14,97,Louisville,ACC,0,658
+2017,regular,3,AP Top 25,,13,61,Georgia,SEC,0,882
+2017,regular,3,AP Top 25,,24,57,Florida,SEC,0,146
+2017,regular,3,AP Top 25,,23,2633,Tennessee,SEC,0,159
+2017,regular,3,AP Top 25,,9,197,Oklahoma State,Big 12,0,1002
+2017,regular,3,AP Top 25,,18,2306,Kansas State,Big 12,0,475
+2017,regular,3,AP Top 25,,20,2628,TCU,Big 12,0,352
+2017,regular,3,AP Top 25,,19,24,Stanford,Pac-12,0,364
+2017,regular,3,AP Top 25,,6,264,Washington,Pac-12,0,1124
+2017,regular,3,AP Top 25,,21,265,Washington State,Pac-12,0,233
+2017,regular,3,AP Top 25,,4,30,USC,Pac-12,0,1324
+2017,regular,3,AP Top 25,,15,2,Auburn,SEC,0,591
+2017,regular,3,AP Top 25,,12,99,LSU,SEC,0,935
+2017,regular,3,AP Top 25,,25,26,UCLA,Pac-12,0,119
+2017,regular,3,AP Top 25,,1,333,Alabama,SEC,58,1522
+2017,regular,3,AP Top 25,,8,194,Ohio State,Big Ten,0,1003
+2017,regular,3,AP Top 25,,7,130,Michigan,Big Ten,0,1107
+2017,regular,3,AP Top 25,,5,213,Penn State,Big Ten,0,1299
+2017,regular,3,AP Top 25,,10,275,Wisconsin,Big Ten,0,993
+2017,regular,3,AP Top 25,,2,201,Oklahoma,Big 12,2,1447
+2017,regular,3,AP Top 25,,22,58,South Florida,American Athletic,0,188
+2017,regular,3,AP Top 25,,11,52,Florida State,ACC,0,944
+2017,regular,3,AP Top 25,,3,228,Clemson,ACC,1,1380
+2017,regular,3,AP Top 25,,16,259,Virginia Tech,ACC,0,559
+2017,regular,3,AP Top 25,,17,2390,Miami,ACC,0,542
+2017,regular,3,AP Top 25,,14,97,Louisville,ACC,0,658
+2017,regular,3,AFCA Division II Coaches Poll,,3,2837,East Texas A&M,Lone Star,0,779
+2017,regular,3,AFCA Division II Coaches Poll,,23,2075,Bowie State,CIAA,0,72
+2017,regular,3,AFCA Division II Coaches Poll,,20,2120,Central Washington,Great Northwest,0,247
+2017,regular,3,AFCA Division II Coaches Poll,,22,2278,Humboldt State,Great Northwest,0,77
+2017,regular,3,AFCA Division II Coaches Poll,,4,2974,Shepherd,Mountain East,0,737
+2017,regular,3,AFCA Division II Coaches Poll,,9,2089,LIU Post,Northeast 10,0,572
+2017,regular,3,AFCA Division II Coaches Poll,,7,2894,Sioux Falls,Northern Sun,0,619
+2017,regular,3,AFCA Division II Coaches Poll,,11,11,Colorado Mesa,Rocky Mountain,0,501
+2017,regular,3,AFCA Division II Coaches Poll,,19,2570,CSU Pueblo,Rocky Mountain,0,257
+2017,regular,3,AFCA Division II Coaches Poll,,25,2107,Catawba,South Atlantic,0,54
+2017,regular,3,AFCA Division II Coaches Poll,,2,2222,Ferris State,GLIAC,0,811
+2017,regular,3,AFCA Division II Coaches Poll,,12,125,Grand Valley State,GLIAC,0,456
+2017,regular,3,AFCA Division II Coaches Poll,,16,2033,Arkansas Tech,Great American,0,300
+2017,regular,3,AFCA Division II Coaches Poll,,14,2292,Indianapolis,Great Lakes,0,402
+2017,regular,3,AFCA Division II Coaches Poll,,17,2170,Delta State,Gulf South,0,268
+2017,regular,3,AFCA Division II Coaches Poll,,8,2364,Minnesota State,Northern Sun,0,607
+2017,regular,3,AFCA Division II Coaches Poll,,13,2395,Midwestern State,Lone Star,0,443
+2017,regular,3,AFCA Division II Coaches Poll,,15,2214,Emporia State,Mid America,0,367
+2017,regular,3,AFCA Division II Coaches Poll,,18,2231,Fort Hays,Mid America,0,259
+2017,regular,3,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,3,AFCA Division II Coaches Poll,,24,2038,Assumption,Northeast 10,0,60
+2017,regular,3,AFCA Division II Coaches Poll,,10,2453,North Alabama,Gulf South,0,547
+2017,regular,3,AFCA Division II Coaches Poll,,5,2858,California (PA),Pennsylvania State Athletic,0,693
+2017,regular,3,AFCA Division II Coaches Poll,,6,2291,IU Pennsylvania,Pennsylvania State Athletic,0,673
+2017,regular,3,AFCA Division II Coaches Poll,,21,215,Slippery Rock,Pennsylvania State Athletic,0,166
+2017,regular,3,FCS Coaches Poll,,25,2755,Grambling,SWAC,0,87
+2017,regular,3,FCS Coaches Poll,,10,155,North Dakota,Big Sky,0,405
+2017,regular,3,FCS Coaches Poll,,8,222,Villanova,CAA,0,438
+2017,regular,3,FCS Coaches Poll,,11,160,New Hampshire,CAA,0,402
+2017,regular,3,FCS Coaches Poll,,6,257,Richmond,CAA,0,455
+2017,regular,3,FCS Coaches Poll,,1,256,James Madison,CAA,24,648
+2017,regular,3,FCS Coaches Poll,,16,2110,Central Arkansas,Southland,0,250
+2017,regular,3,FCS Coaches Poll,,6,55,Jacksonville State,OVC,0,455
+2017,regular,3,FCS Coaches Poll,,3,2534,Sam Houston,Southland,0,585
+2017,regular,3,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,2,626
+2017,regular,3,FCS Coaches Poll,,14,2287,Illinois State,MVFC,0,273
+2017,regular,3,FCS Coaches Poll,,18,2460,Northern Iowa,MVFC,0,181
+2017,regular,3,FCS Coaches Poll,,22,2710,Western Illinois,MVFC,0,112
+2017,regular,3,FCS Coaches Poll,,5,2754,Youngstown State,MVFC,0,515
+2017,regular,3,FCS Coaches Poll,,23,233,South Dakota,MVFC,0,102
+2017,regular,3,FCS Coaches Poll,,4,2571,South Dakota State,MVFC,0,574
+2017,regular,3,FCS Coaches Poll,,17,2535,Samford,Southern,0,213
+2017,regular,3,FCS Coaches Poll,,19,2127,Charleston Southern,Big South,0,175
+2017,regular,3,FCS Coaches Poll,,15,236,Chattanooga,Southern,0,260
+2017,regular,3,FCS Coaches Poll,,12,331,Eastern Washington,Big Sky,0,364
+2017,regular,3,FCS Coaches Poll,,20,2448,North Carolina A&T,MEAC,0,134
+2017,regular,3,FCS Coaches Poll,,24,2634,Tennessee State,OVC,0,93
+2017,regular,3,FCS Coaches Poll,,13,2643,The Citadel,Southern,0,349
+2017,regular,3,FCS Coaches Poll,,21,2692,Weber State,Big Sky,0,123
+2017,regular,3,FCS Coaches Poll,,9,2747,Wofford,Southern,0,415
+2017,regular,2,Coaches Poll,,15,61,Georgia,SEC,0,767
+2017,regular,2,Coaches Poll,,24,57,Florida,SEC,0,179
+2017,regular,2,Coaches Poll,,21,2633,Tennessee,SEC,0,197
+2017,regular,2,Coaches Poll,,10,197,Oklahoma State,Big 12,0,1020
+2017,regular,2,Coaches Poll,,19,2306,Kansas State,Big 12,0,434
+2017,regular,2,Coaches Poll,,14,24,Stanford,Pac-12,0,839
+2017,regular,2,Coaches Poll,,7,264,Washington,Pac-12,0,1202
+2017,regular,2,Coaches Poll,,22,265,Washington State,Pac-12,0,192
+2017,regular,2,Coaches Poll,,5,30,USC,Pac-12,0,1338
+2017,regular,2,Coaches Poll,,13,2,Auburn,SEC,0,863
+2017,regular,2,Coaches Poll,,12,99,LSU,SEC,0,941
+2017,regular,2,Coaches Poll,,23,254,Utah,Pac-12,0,185
+2017,regular,2,Coaches Poll,,1,333,Alabama,SEC,60,1619
+2017,regular,2,Coaches Poll,,2,194,Ohio State,Big Ten,2,1526
+2017,regular,2,Coaches Poll,,8,130,Michigan,Big Ten,0,1105
+2017,regular,2,Coaches Poll,,4,213,Penn State,Big Ten,0,1343
+2017,regular,2,Coaches Poll,,11,275,Wisconsin,Big Ten,0,963
+2017,regular,2,Coaches Poll,,6,201,Oklahoma,Big 12,0,1274
+2017,regular,2,Coaches Poll,,25,87,Notre Dame,FBS Independents,0,116
+2017,regular,2,Coaches Poll,,20,58,South Florida,American Athletic,0,257
+2017,regular,2,Coaches Poll,,9,52,Florida State,ACC,0,1044
+2017,regular,2,Coaches Poll,,3,228,Clemson,ACC,3,1466
+2017,regular,2,Coaches Poll,,18,259,Virginia Tech,ACC,0,502
+2017,regular,2,Coaches Poll,,17,2390,Miami,ACC,0,549
+2017,regular,2,Coaches Poll,,16,97,Louisville,ACC,0,574
+2017,regular,2,AP Top 25,,15,61,Georgia,SEC,0,685
+2017,regular,2,AP Top 25,,22,57,Florida,SEC,0,164
+2017,regular,2,AP Top 25,,25,2633,Tennessee,SEC,0,124
+2017,regular,2,AP Top 25,,11,197,Oklahoma State,Big 12,0,950
+2017,regular,2,AP Top 25,,19,2306,Kansas State,Big 12,0,398
+2017,regular,2,AP Top 25,,23,2628,TCU,Big 12,0,154
+2017,regular,2,AP Top 25,,14,24,Stanford,Pac-12,0,772
+2017,regular,2,AP Top 25,,7,264,Washington,Pac-12,0,1083
+2017,regular,2,AP Top 25,,20,265,Washington State,Pac-12,0,216
+2017,regular,2,AP Top 25,,6,30,USC,Pac-12,0,1224
+2017,regular,2,AP Top 25,,13,2,Auburn,SEC,0,873
+2017,regular,2,AP Top 25,,12,99,LSU,SEC,0,898
+2017,regular,2,AP Top 25,,1,333,Alabama,SEC,60,1524
+2017,regular,2,AP Top 25,,2,194,Ohio State,Big Ten,1,1445
+2017,regular,2,AP Top 25,,8,130,Michigan,Big Ten,0,1051
+2017,regular,2,AP Top 25,,4,213,Penn State,Big Ten,0,1303
+2017,regular,2,AP Top 25,,9,275,Wisconsin,Big Ten,0,979
+2017,regular,2,AP Top 25,,5,201,Oklahoma,Big 12,0,1253
+2017,regular,2,AP Top 25,,24,87,Notre Dame,FBS Independents,0,141
+2017,regular,2,AP Top 25,,21,58,South Florida,American Athletic,0,207
+2017,regular,2,AP Top 25,,10,52,Florida State,ACC,0,976
+2017,regular,2,AP Top 25,,3,228,Clemson,ACC,0,1317
+2017,regular,2,AP Top 25,,18,259,Virginia Tech,ACC,0,490
+2017,regular,2,AP Top 25,,16,2390,Miami,ACC,0,537
+2017,regular,2,AP Top 25,,17,97,Louisville,ACC,0,529
+2017,regular,2,AFCA Division II Coaches Poll,,3,2837,East Texas A&M,Lone Star,0,782
+2017,regular,2,AFCA Division II Coaches Poll,,20,134,Minnesota Duluth,Northern Sun,0,171
+2017,regular,2,AFCA Division II Coaches Poll,,23,2120,Central Washington,Great Northwest,0,103
+2017,regular,2,AFCA Division II Coaches Poll,,4,2974,Shepherd,Mountain East,0,715
+2017,regular,2,AFCA Division II Coaches Poll,,9,2089,LIU Post,Northeast 10,0,560
+2017,regular,2,AFCA Division II Coaches Poll,,22,2049,Azusa Pacific,Great Northwest,0,115
+2017,regular,2,AFCA Division II Coaches Poll,,7,2894,Sioux Falls,Northern Sun,0,617
+2017,regular,2,AFCA Division II Coaches Poll,,11,11,Colorado Mesa,Rocky Mountain,0,453
+2017,regular,2,AFCA Division II Coaches Poll,,18,2570,CSU Pueblo,Rocky Mountain,0,244
+2017,regular,2,AFCA Division II Coaches Poll,,2,2222,Ferris State,GLIAC,0,810
+2017,regular,2,AFCA Division II Coaches Poll,,12,125,Grand Valley State,GLIAC,0,417
+2017,regular,2,AFCA Division II Coaches Poll,,19,2033,Arkansas Tech,Great American,0,180
+2017,regular,2,AFCA Division II Coaches Poll,,15,2292,Indianapolis,Great Lakes,0,389
+2017,regular,2,AFCA Division II Coaches Poll,,24,2170,Delta State,Gulf South,0,92
+2017,regular,2,AFCA Division II Coaches Poll,,8,2364,Minnesota State,Northern Sun,0,561
+2017,regular,2,AFCA Division II Coaches Poll,,13,2395,Midwestern State,Lone Star,0,402
+2017,regular,2,AFCA Division II Coaches Poll,,14,2214,Emporia State,Mid America,0,397
+2017,regular,2,AFCA Division II Coaches Poll,,21,2231,Fort Hays,Mid America,0,152
+2017,regular,2,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,2,AFCA Division II Coaches Poll,,17,2698,West Georgia,Gulf South,0,261
+2017,regular,2,AFCA Division II Coaches Poll,,10,2453,North Alabama,Gulf South,0,532
+2017,regular,2,AFCA Division II Coaches Poll,,5,2858,California (PA),Pennsylvania State Athletic,0,703
+2017,regular,2,AFCA Division II Coaches Poll,,6,2291,IU Pennsylvania,Pennsylvania State Athletic,0,674
+2017,regular,2,AFCA Division II Coaches Poll,,25,215,Slippery Rock,Pennsylvania State Athletic,0,69
+2017,regular,2,AFCA Division II Coaches Poll,,16,2013,Albany State,SIAC,0,369
+2017,regular,2,FCS Coaches Poll,,23,2755,Grambling,SWAC,0,83
+2017,regular,2,FCS Coaches Poll,,11,155,North Dakota,Big Sky,0,355
+2017,regular,2,FCS Coaches Poll,,8,222,Villanova,CAA,0,447
+2017,regular,2,FCS Coaches Poll,,12,160,New Hampshire,CAA,0,313
+2017,regular,2,FCS Coaches Poll,,9,257,Richmond,CAA,0,404
+2017,regular,2,FCS Coaches Poll,,1,256,James Madison,CAA,25,649
+2017,regular,2,FCS Coaches Poll,,16,2110,Central Arkansas,Southland,0,239
+2017,regular,2,FCS Coaches Poll,,5,55,Jacksonville State,OVC,0,514
+2017,regular,2,FCS Coaches Poll,,3,2534,Sam Houston,Southland,1,596
+2017,regular,2,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,622
+2017,regular,2,FCS Coaches Poll,,15,2287,Illinois State,MVFC,0,279
+2017,regular,2,FCS Coaches Poll,,21,2460,Northern Iowa,MVFC,0,124
+2017,regular,2,FCS Coaches Poll,,6,2754,Youngstown State,MVFC,0,466
+2017,regular,2,FCS Coaches Poll,,4,2571,South Dakota State,MVFC,0,525
+2017,regular,2,FCS Coaches Poll,,17,2535,Samford,Southern,0,219
+2017,regular,2,FCS Coaches Poll,,18,2127,Charleston Southern,Big South,0,203
+2017,regular,2,FCS Coaches Poll,,14,236,Chattanooga,Southern,0,286
+2017,regular,2,FCS Coaches Poll,,25,2142,Colgate,Patriot,0,71
+2017,regular,2,FCS Coaches Poll,,6,331,Eastern Washington,Big Sky,0,466
+2017,regular,2,FCS Coaches Poll,,19,2329,Lehigh,Patriot,0,182
+2017,regular,2,FCS Coaches Poll,,21,2448,North Carolina A&T,MEAC,0,124
+2017,regular,2,FCS Coaches Poll,,24,2634,Tennessee State,OVC,0,81
+2017,regular,2,FCS Coaches Poll,,13,2643,The Citadel,Southern,0,297
+2017,regular,2,FCS Coaches Poll,,20,2692,Weber State,Big Sky,0,150
+2017,regular,2,FCS Coaches Poll,,10,2747,Wofford,Southern,0,363
+2017,regular,1,Coaches Poll,,15,61,Georgia,SEC,0,701
+2017,regular,1,Coaches Poll,,16,57,Florida,SEC,0,681
+2017,regular,1,Coaches Poll,,24,2633,Tennessee,SEC,0,155
+2017,regular,1,Coaches Poll,,11,197,Oklahoma State,Big 12,0,912
+2017,regular,1,Coaches Poll,,19,2306,Kansas State,Big 12,0,339
+2017,regular,1,Coaches Poll,,20,277,West Virginia,Big 12,0,319
+2017,regular,1,Coaches Poll,,14,24,Stanford,Pac-12,0,732
+2017,regular,1,Coaches Poll,,7,264,Washington,Pac-12,0,1245
+2017,regular,1,Coaches Poll,,4,30,USC,Pac-12,0,1415
+2017,regular,1,Coaches Poll,,13,2,Auburn,SEC,0,819
+2017,regular,1,Coaches Poll,,12,99,LSU,SEC,0,834
+2017,regular,1,Coaches Poll,,25,254,Utah,Pac-12,0,109
+2017,regular,1,Coaches Poll,,1,333,Alabama,SEC,49,1603
+2017,regular,1,Coaches Poll,,2,194,Ohio State,Big Ten,5,1512
+2017,regular,1,Coaches Poll,,9,130,Michigan,Big Ten,0,959
+2017,regular,1,Coaches Poll,,6,213,Penn State,Big Ten,0,1257
+2017,regular,1,Coaches Poll,,10,275,Wisconsin,Big Ten,0,936
+2017,regular,1,Coaches Poll,,23,251,Texas,Big 12,0,193
+2017,regular,1,Coaches Poll,,8,201,Oklahoma,Big 12,0,1237
+2017,regular,1,Coaches Poll,,21,58,South Florida,American Athletic,0,247
+2017,regular,1,Coaches Poll,,3,52,Florida State,ACC,4,1434
+2017,regular,1,Coaches Poll,,5,228,Clemson,ACC,7,1367
+2017,regular,1,Coaches Poll,,22,259,Virginia Tech,ACC,0,235
+2017,regular,1,Coaches Poll,,18,2390,Miami,ACC,0,472
+2017,regular,1,Coaches Poll,,17,97,Louisville,ACC,0,676
+2017,regular,1,AP Top 25,,15,61,Georgia,SEC,0,690
+2017,regular,1,AP Top 25,,17,57,Florida,SEC,0,624
+2017,regular,1,AP Top 25,,25,2633,Tennessee,SEC,0,114
+2017,regular,1,AP Top 25,,10,197,Oklahoma State,Big 12,0,889
+2017,regular,1,AP Top 25,,20,2306,Kansas State,Big 12,0,317
+2017,regular,1,AP Top 25,,22,277,West Virginia,Big 12,0,207
+2017,regular,1,AP Top 25,,14,24,Stanford,Pac-12,0,695
+2017,regular,1,AP Top 25,,8,264,Washington,Pac-12,0,1150
+2017,regular,1,AP Top 25,,24,265,Washington State,Pac-12,0,133
+2017,regular,1,AP Top 25,,4,30,USC,Pac-12,2,1325
+2017,regular,1,AP Top 25,,12,2,Auburn,SEC,0,880
+2017,regular,1,AP Top 25,,13,99,LSU,SEC,0,784
+2017,regular,1,AP Top 25,,1,333,Alabama,SEC,52,1513
+2017,regular,1,AP Top 25,,2,194,Ohio State,Big Ten,3,1414
+2017,regular,1,AP Top 25,,11,130,Michigan,Big Ten,0,881
+2017,regular,1,AP Top 25,,6,213,Penn State,Big Ten,0,1196
+2017,regular,1,AP Top 25,,9,275,Wisconsin,Big Ten,0,926
+2017,regular,1,AP Top 25,,23,251,Texas,Big 12,0,173
+2017,regular,1,AP Top 25,,7,201,Oklahoma,Big 12,0,1170
+2017,regular,1,AP Top 25,,19,58,South Florida,American Athletic,0,327
+2017,regular,1,AP Top 25,,3,52,Florida State,ACC,4,1396
+2017,regular,1,AP Top 25,,5,228,Clemson,ACC,0,1201
+2017,regular,1,AP Top 25,,21,259,Virginia Tech,ACC,0,240
+2017,regular,1,AP Top 25,,18,2390,Miami,ACC,0,492
+2017,regular,1,AP Top 25,,16,97,Louisville,ACC,0,629
+2017,regular,1,AFCA Division II Coaches Poll,,5,2837,East Texas A&M,Lone Star,0,634
+2017,regular,1,AFCA Division II Coaches Poll,,25,132,Bemidji State,Northern Sun,0,133
+2017,regular,1,AFCA Division II Coaches Poll,,10,134,Minnesota Duluth,Northern Sun,0,431
+2017,regular,1,AFCA Division II Coaches Poll,,19,2882,UNC Pembroke,Independent DII,0,220
+2017,regular,1,AFCA Division II Coaches Poll,,7,2974,Shepherd,Mountain East,0,574
+2017,regular,1,AFCA Division II Coaches Poll,,14,2089,LIU Post,Northeast 10,0,288
+2017,regular,1,AFCA Division II Coaches Poll,,13,2049,Azusa Pacific,Great Northwest,0,302
+2017,regular,1,AFCA Division II Coaches Poll,,17,2894,Sioux Falls,Northern Sun,0,235
+2017,regular,1,AFCA Division II Coaches Poll,,23,11,Colorado Mesa,Rocky Mountain,0,154
+2017,regular,1,AFCA Division II Coaches Poll,,16,2146,Colorado School of Mines,Rocky Mountain,0,254
+2017,regular,1,AFCA Division II Coaches Poll,,12,2570,CSU Pueblo,Rocky Mountain,0,349
+2017,regular,1,AFCA Division II Coaches Poll,,3,2222,Ferris State,GLIAC,0,716
+2017,regular,1,AFCA Division II Coaches Poll,,2,125,Grand Valley State,GLIAC,0,765
+2017,regular,1,AFCA Division II Coaches Poll,,15,2264,Harding,Great American,0,281
+2017,regular,1,AFCA Division II Coaches Poll,,22,2568,Southern Arkansas,Great American,0,157
+2017,regular,1,AFCA Division II Coaches Poll,,18,2586,Southwest Baptist,Great Lakes,0,227
+2017,regular,1,AFCA Division II Coaches Poll,,20,2364,Minnesota State,Northern Sun,0,201
+2017,regular,1,AFCA Division II Coaches Poll,,11,2673,Valdosta State,Gulf South,0,390
+2017,regular,1,AFCA Division II Coaches Poll,,24,2395,Midwestern State,Lone Star,0,138
+2017,regular,1,AFCA Division II Coaches Poll,,21,2118,Central Missouri,Mid America,0,189
+2017,regular,1,AFCA Division II Coaches Poll,,4,2214,Emporia State,Mid America,0,652
+2017,regular,1,AFCA Division II Coaches Poll,,1,138,Northwest Missouri State,Mid America,34,850
+2017,regular,1,AFCA Division II Coaches Poll,,6,2453,North Alabama,Gulf South,0,622
+2017,regular,1,AFCA Division II Coaches Poll,,8,2858,California (PA),Pennsylvania State Athletic,0,568
+2017,regular,1,AFCA Division II Coaches Poll,,9,2291,IU Pennsylvania,Pennsylvania State Athletic,0,500
+2017,regular,1,FCS Coaches Poll,,21,2755,Grambling,SWAC,0,133
+2017,regular,1,FCS Coaches Poll,,10,155,North Dakota,Big Sky,0,412
+2017,regular,1,FCS Coaches Poll,,9,222,Villanova,CAA,0,413
+2017,regular,1,FCS Coaches Poll,,16,160,New Hampshire,CAA,0,244
+2017,regular,1,FCS Coaches Poll,,7,257,Richmond,CAA,0,474
+2017,regular,1,FCS Coaches Poll,,1,256,James Madison,CAA,20,642
+2017,regular,1,FCS Coaches Poll,,24,2428,North Carolina Central,MEAC,0,83
+2017,regular,1,FCS Coaches Poll,,15,2110,Central Arkansas,Southland,0,251
+2017,regular,1,FCS Coaches Poll,,5,55,Jacksonville State,OVC,0,493
+2017,regular,1,FCS Coaches Poll,,3,2534,Sam Houston,Southland,3,577
+2017,regular,1,FCS Coaches Poll,,23,13,Cal Poly,Big Sky,0,85
+2017,regular,1,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,2,618
+2017,regular,1,FCS Coaches Poll,,18,2287,Illinois State,MVFC,0,149
+2017,regular,1,FCS Coaches Poll,,20,2460,Northern Iowa,MVFC,0,136
+2017,regular,1,FCS Coaches Poll,,8,2754,Youngstown State,MVFC,0,450
+2017,regular,1,FCS Coaches Poll,,6,2571,South Dakota State,MVFC,1,479
+2017,regular,1,FCS Coaches Poll,,19,2535,Samford,Southern,0,144
+2017,regular,1,FCS Coaches Poll,,14,2127,Charleston Southern,Big South,0,261
+2017,regular,1,FCS Coaches Poll,,13,236,Chattanooga,Southern,0,330
+2017,regular,1,FCS Coaches Poll,,4,331,Eastern Washington,Big Sky,0,525
+2017,regular,1,FCS Coaches Poll,,17,2329,Lehigh,Patriot,0,177
+2017,regular,1,FCS Coaches Poll,,25,2448,North Carolina A&T,MEAC,0,78
+2017,regular,1,FCS Coaches Poll,,12,2643,The Citadel,Southern,0,333
+2017,regular,1,FCS Coaches Poll,,22,2692,Weber State,Big Sky,0,102
+2017,regular,1,FCS Coaches Poll,,11,2747,Wofford,Southern,0,381

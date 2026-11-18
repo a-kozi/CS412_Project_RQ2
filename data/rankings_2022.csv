@@ -1,0 +1,1951 @@
+season,seasonType,week,poll,isFinal,rank,teamId,school,conference,firstPlaceVotes,points
+2022,postseason,1,FCS Coaches Poll,,22,70,Idaho,Big Sky,0,100
+2022,postseason,1,FCS Coaches Poll,,11,2296,Jackson State,SWAC,0,364
+2022,postseason,1,FCS Coaches Poll,,16,2230,Fordham,Patriot,0,262
+2022,postseason,1,FCS Coaches Poll,,6,107,Holy Cross,Patriot,0,512
+2022,postseason,1,FCS Coaches Poll,,24,48,Delaware,CAA,0,69
+2022,postseason,1,FCS Coaches Poll,,2,2449,North Dakota State,MVFC,0,622
+2022,postseason,1,FCS Coaches Poll,,17,2428,North Carolina Central,MEAC,0,247
+2022,postseason,1,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,650
+2022,postseason,1,FCS Coaches Poll,,21,2382,Mercer,Southern,0,105
+2022,postseason,1,FCS Coaches Poll,,3,2916,Incarnate Word,Southland,0,565
+2022,postseason,1,FCS Coaches Poll,,7,2535,Samford,Southern,0,472
+2022,postseason,1,FCS Coaches Poll,,19,2545,SE Louisiana,Southland,0,208
+2022,postseason,1,FCS Coaches Poll,,4,16,Sacramento State,Big Sky,0,558
+2022,postseason,1,FCS Coaches Poll,,24,236,Chattanooga,Southern,0,69
+2022,postseason,1,FCS Coaches Poll,,18,2210,Elon,CAA,0,210
+2022,postseason,1,FCS Coaches Poll,,23,50,Florida A&M,SWAC,0,84
+2022,postseason,1,FCS Coaches Poll,,10,231,Furman,Southern,0,419
+2022,postseason,1,FCS Coaches Poll,,14,149,Montana,Big Sky,0,284
+2022,postseason,1,FCS Coaches Poll,,5,147,Montana State,Big Sky,0,545
+2022,postseason,1,FCS Coaches Poll,,15,160,New Hampshire,CAA,0,276
+2022,postseason,1,FCS Coaches Poll,,12,257,Richmond,CAA,0,325
+2022,postseason,1,FCS Coaches Poll,,13,2546,Southeast Missouri State,OVC,0,294
+2022,postseason,1,FCS Coaches Poll,,20,2900,St. Thomas (MN),Pioneer,0,120
+2022,postseason,1,FCS Coaches Poll,,9,2692,Weber State,Big Sky,0,432
+2022,postseason,1,FCS Coaches Poll,,8,2729,William & Mary,CAA,0,445
+2022,postseason,1,Coaches Poll,,1,61,Georgia,SEC,63,1575
+2022,postseason,1,Coaches Poll,,6,2633,Tennessee,SEC,0,1273
+2022,postseason,1,Coaches Poll,,23,2579,South Carolina,SEC,0,164
+2022,postseason,1,Coaches Poll,,14,2306,Kansas State,Big 12,0,769
+2022,postseason,1,Coaches Poll,,2,2628,TCU,Big 12,0,1482
+2022,postseason,1,Coaches Poll,,15,99,LSU,SEC,0,766
+2022,postseason,1,Coaches Poll,,17,204,Oregon State,Pac-12,0,690
+2022,postseason,1,Coaches Poll,,13,30,USC,Pac-12,0,829
+2022,postseason,1,Coaches Poll,,21,26,UCLA,Pac-12,0,238
+2022,postseason,1,Coaches Poll,,20,2653,Troy,Sun Belt,0,314
+2022,postseason,1,Coaches Poll,,5,333,Alabama,SEC,0,1329
+2022,postseason,1,Coaches Poll,,19,344,Mississippi State,SEC,0,364
+2022,postseason,1,Coaches Poll,,16,2483,Oregon,Pac-12,0,708
+2022,postseason,1,Coaches Poll,,8,264,Washington,Pac-12,0,1091
+2022,postseason,1,Coaches Poll,,11,254,Utah,Pac-12,0,878
+2022,postseason,1,Coaches Poll,,4,194,Ohio State,Big Ten,0,1404
+2022,postseason,1,Coaches Poll,,3,130,Michigan,Big Ten,0,1423
+2022,postseason,1,Coaches Poll,,7,213,Penn State,Big Ten,0,1199
+2022,postseason,1,Coaches Poll,,25,251,Texas,Big 12,0,69
+2022,postseason,1,Coaches Poll,,18,87,Notre Dame,FBS Independents,0,498
+2022,postseason,1,Coaches Poll,,9,2655,Tulane,American Athletic,0,981
+2022,postseason,1,Coaches Poll,,10,52,Florida State,ACC,0,926
+2022,postseason,1,Coaches Poll,,12,228,Clemson,ACC,0,839
+2022,postseason,1,Coaches Poll,,22,221,Pittsburgh,ACC,0,193
+2022,postseason,1,Coaches Poll,,24,278,Fresno State,Mountain West,0,134
+2022,postseason,1,AP Top 25,,1,61,Georgia,SEC,63,1575
+2022,postseason,1,AP Top 25,,6,2633,Tennessee,SEC,0,1294
+2022,postseason,1,AP Top 25,,23,2579,South Carolina,SEC,0,180
+2022,postseason,1,AP Top 25,,14,2306,Kansas State,Big 12,0,784
+2022,postseason,1,AP Top 25,,2,2628,TCU,Big 12,0,1484
+2022,postseason,1,AP Top 25,,16,99,LSU,SEC,0,757
+2022,postseason,1,AP Top 25,,17,204,Oregon State,Pac-12,0,742
+2022,postseason,1,AP Top 25,,12,30,USC,Pac-12,0,795
+2022,postseason,1,AP Top 25,,21,26,UCLA,Pac-12,0,243
+2022,postseason,1,AP Top 25,,19,2653,Troy,Sun Belt,0,322
+2022,postseason,1,AP Top 25,,5,333,Alabama,SEC,0,1303
+2022,postseason,1,AP Top 25,,20,344,Mississippi State,SEC,0,320
+2022,postseason,1,AP Top 25,,15,2483,Oregon,Pac-12,0,758
+2022,postseason,1,AP Top 25,,8,264,Washington,Pac-12,0,1097
+2022,postseason,1,AP Top 25,,10,254,Utah,Pac-12,0,876
+2022,postseason,1,AP Top 25,,4,194,Ohio State,Big Ten,0,1394
+2022,postseason,1,AP Top 25,,3,130,Michigan,Big Ten,0,1438
+2022,postseason,1,AP Top 25,,7,213,Penn State,Big Ten,0,1200
+2022,postseason,1,AP Top 25,,25,251,Texas,Big 12,0,95
+2022,postseason,1,AP Top 25,,18,87,Notre Dame,FBS Independents,0,535
+2022,postseason,1,AP Top 25,,9,2655,Tulane,American Athletic,0,1025
+2022,postseason,1,AP Top 25,,11,52,Florida State,ACC,0,814
+2022,postseason,1,AP Top 25,,13,228,Clemson,ACC,0,791
+2022,postseason,1,AP Top 25,,22,221,Pittsburgh,ACC,0,233
+2022,postseason,1,AP Top 25,,24,278,Fresno State,Mountain West,0,164
+2022,postseason,1,AFCA Division II Coaches Poll,,24,132,Bemidji State,Northern Sun,0,90
+2022,postseason,1,AFCA Division II Coaches Poll,,14,2364,Minnesota State,Northern Sun,0,341
+2022,postseason,1,AFCA Division II Coaches Poll,,18,2676,Virginia Union,CIAA,0,197
+2022,postseason,1,AFCA Division II Coaches Poll,,20,110254,Davenport,GLIAC,0,166
+2022,postseason,1,AFCA Division II Coaches Poll,,6,2974,Shepherd,Pennsylvania State Athletic,0,538
+2022,postseason,1,AFCA Division II Coaches Poll,,16,215,Slippery Rock,Pennsylvania State Athletic,0,296
+2022,postseason,1,AFCA Division II Coaches Poll,,11,2291,IU Pennsylvania,Pennsylvania State Athletic,0,394
+2022,postseason,1,AFCA Division II Coaches Poll,,12,490,Benedict,SIAC,0,388
+2022,postseason,1,AFCA Division II Coaches Poll,,13,308,Ashland,Great Midwest Athletic,0,372
+2022,postseason,1,AFCA Division II Coaches Poll,,21,2444,Newberry,South Atlantic,0,109
+2022,postseason,1,AFCA Division II Coaches Poll,,15,351,Wingate,South Atlantic,0,331
+2022,postseason,1,AFCA Division II Coaches Poll,,2,2146,Colorado School of Mines,Rocky Mountain,0,690
+2022,postseason,1,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,28,725
+2022,postseason,1,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,0,649
+2022,postseason,1,AFCA Division II Coaches Poll,,22,2264,Harding,Great American,0,103
+2022,postseason,1,AFCA Division II Coaches Poll,,10,2888,Ouachita Baptist,Great American,0,408
+2022,postseason,1,AFCA Division II Coaches Poll,,17,2292,Indianapolis,Great Lakes,0,241
+2022,postseason,1,AFCA Division II Coaches Poll,,25,2654,Truman State,Great Lakes,0,72
+2022,postseason,1,AFCA Division II Coaches Poll,,9,2170,Delta State,Gulf South,0,458
+2022,postseason,1,AFCA Division II Coaches Poll,,7,2025,Angelo State,Lone Star,0,533
+2022,postseason,1,AFCA Division II Coaches Poll,,8,138,Northwest Missouri State,Mid America,0,495
+2022,postseason,1,AFCA Division II Coaches Poll,,5,90,Pittsburg State,Mid America,0,581
+2022,postseason,1,AFCA Division II Coaches Poll,,23,587,Notre Dame College,Mountain East,0,94
+2022,postseason,1,AFCA Division II Coaches Poll,,4,110242,West Florida,Gulf South,0,622
+2022,postseason,1,AFCA Division II Coaches Poll,,19,2698,West Georgia,Gulf South,0,171
+2022,postseason,1,AFCA Division III Coaches Poll,,10,175,Ithaca,Liberty League,0,712
+2022,postseason,1,AFCA Division III Coaches Poll,,19,2782,SUNY Cortland,Empire 8,0,312
+2022,postseason,1,AFCA Division III Coaches Poll,,4,2685,Wartburg,American Rivers,0,991
+2022,postseason,1,AFCA Division III Coaches Poll,,12,2810,Hardin Simmons,American Southwest,0,582
+2022,postseason,1,AFCA Division III Coaches Poll,,3,2371,Mary Hardin Baylor,American Southwest,0,1008
+2022,postseason,1,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,45,1125
+2022,postseason,1,AFCA Division III Coaches Poll,,17,396,Wheaton (IL),CCIW,0,351
+2022,postseason,1,AFCA Division III Coaches Poll,,18,2800,Alma,Michigan,0,326
+2022,postseason,1,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,852
+2022,postseason,1,AFCA Division III Coaches Poll,,23,2938,Huntingdon,USA South,0,132
+2022,postseason,1,AFCA Division III Coaches Poll,,11,2740,Wisconsin La Crosse,Wisconsin,0,626
+2022,postseason,1,AFCA Division III Coaches Poll,,16,2745,Wisconsin Whitewater,Wisconsin,0,432
+2022,postseason,1,AFCA Division III Coaches Poll,,14,2102,Carnegie Mellon,Presidents',0,566
+2022,postseason,1,AFCA Division III Coaches Poll,,21,118,Johns Hopkins,Centennial,0,283
+2022,postseason,1,AFCA Division III Coaches Poll,,25,452,Endicott,Commonwealth Coast,0,71
+2022,postseason,1,AFCA Division III Coaches Poll,,22,390,Utica,Empire 8,0,207
+2022,postseason,1,AFCA Division III Coaches Poll,,20,216,Susquehanna,Centennial,0,300
+2022,postseason,1,AFCA Division III Coaches Poll,,24,2419,Mount St Joseph,Heartland,0,109
+2022,postseason,1,AFCA Division III Coaches Poll,,7,2808,Delaware Valley,Mid Atlantic,0,818
+2022,postseason,1,AFCA Division III Coaches Poll,,8,2802,Bethel (MN),Minnesota,0,775
+2022,postseason,1,AFCA Division III Coaches Poll,,6,2600,Saint John's (MN),Minnesota,0,826
+2022,postseason,1,AFCA Division III Coaches Poll,,15,2044,Aurora,NACC,0,529
+2022,postseason,1,AFCA Division III Coaches Poll,,9,203,Linfield,Northwest,0,722
+2022,postseason,1,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,0,1080
+2022,postseason,1,AFCA Division III Coaches Poll,,13,2516,Randolph Macon,Old Dominion,0,572
+2022,regular,13,FCS Coaches Poll,,24,70,Idaho,Big Sky,0,61
+2022,regular,13,FCS Coaches Poll,,5,2296,Jackson State,SWAC,0,556
+2022,regular,13,FCS Coaches Poll,,13,2230,Fordham,Patriot,0,355
+2022,regular,13,FCS Coaches Poll,,6,107,Holy Cross,Patriot,0,536
+2022,regular,13,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,603
+2022,regular,13,FCS Coaches Poll,,21,2428,North Carolina Central,MEAC,0,109
+2022,regular,13,FCS Coaches Poll,,24,155,North Dakota,MVFC,0,61
+2022,regular,13,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,24,696
+2022,regular,13,FCS Coaches Poll,,18,2382,Mercer,Southern,0,177
+2022,regular,13,FCS Coaches Poll,,7,2916,Incarnate Word,Southland,0,533
+2022,regular,13,FCS Coaches Poll,,9,2535,Samford,Southern,0,496
+2022,regular,13,FCS Coaches Poll,,23,2545,SE Louisiana,Southland,0,63
+2022,regular,13,FCS Coaches Poll,,2,16,Sacramento State,Big Sky,4,672
+2022,regular,13,FCS Coaches Poll,,22,236,Chattanooga,Southern,0,95
+2022,regular,13,FCS Coaches Poll,,15,2210,Elon,CAA,0,307
+2022,regular,13,FCS Coaches Poll,,20,50,Florida A&M,SWAC,0,136
+2022,regular,13,FCS Coaches Poll,,11,231,Furman,Southern,0,387
+2022,regular,13,FCS Coaches Poll,,17,149,Montana,Big Sky,0,212
+2022,regular,13,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,641
+2022,regular,13,FCS Coaches Poll,,16,160,New Hampshire,CAA,0,246
+2022,regular,13,FCS Coaches Poll,,14,257,Richmond,CAA,0,326
+2022,regular,13,FCS Coaches Poll,,12,2546,Southeast Missouri State,OVC,0,359
+2022,regular,13,FCS Coaches Poll,,19,2900,St. Thomas (MN),Pioneer,0,163
+2022,regular,13,FCS Coaches Poll,,10,2692,Weber State,Big Sky,0,463
+2022,regular,13,FCS Coaches Poll,,8,2729,William & Mary,CAA,0,522
+2022,regular,13,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2022,regular,13,Playoff Committee Rankings,False,10,2633,Tennessee,SEC,0,0
+2022,regular,13,Playoff Committee Rankings,False,12,2306,Kansas State,Big 12,0,0
+2022,regular,13,Playoff Committee Rankings,False,4,2628,TCU,Big 12,0,0
+2022,regular,13,Playoff Committee Rankings,False,5,99,LSU,SEC,0,0
+2022,regular,13,Playoff Committee Rankings,False,21,204,Oregon State,Pac-12,0,0
+2022,regular,13,Playoff Committee Rankings,False,6,30,USC,Pac-12,0,0
+2022,regular,13,Playoff Committee Rankings,False,18,26,UCLA,Pac-12,0,0
+2022,regular,13,Playoff Committee Rankings,False,7,333,Alabama,SEC,0,0
+2022,regular,13,Playoff Committee Rankings,False,20,145,Ole Miss,SEC,0,0
+2022,regular,13,Playoff Committee Rankings,False,9,2483,Oregon,Pac-12,0,0
+2022,regular,13,Playoff Committee Rankings,False,13,264,Washington,Pac-12,0,0
+2022,regular,13,Playoff Committee Rankings,False,14,254,Utah,Pac-12,0,0
+2022,regular,13,Playoff Committee Rankings,False,2,194,Ohio State,Big Ten,0,0
+2022,regular,13,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2022,regular,13,Playoff Committee Rankings,False,11,213,Penn State,Big Ten,0,0
+2022,regular,13,Playoff Committee Rankings,False,23,251,Texas,Big 12,0,0
+2022,regular,13,Playoff Committee Rankings,False,15,87,Notre Dame,FBS Independents,0,0
+2022,regular,13,Playoff Committee Rankings,False,22,2116,UCF,American Athletic,0,0
+2022,regular,13,Playoff Committee Rankings,False,24,2132,Cincinnati,American Athletic,0,0
+2022,regular,13,Playoff Committee Rankings,False,19,2655,Tulane,American Athletic,0,0
+2022,regular,13,Playoff Committee Rankings,False,16,52,Florida State,ACC,0,0
+2022,regular,13,Playoff Committee Rankings,False,8,228,Clemson,ACC,0,0
+2022,regular,13,Playoff Committee Rankings,False,17,153,North Carolina,ACC,0,0
+2022,regular,13,Playoff Committee Rankings,False,25,97,Louisville,ACC,0,0
+2022,regular,13,AP Top 25,,1,61,Georgia,SEC,62,1574
+2022,regular,13,AP Top 25,,9,2633,Tennessee,SEC,0,1058
+2022,regular,13,AP Top 25,,15,2306,Kansas State,Big 12,0,697
+2022,regular,13,AP Top 25,,4,2628,TCU,Big 12,0,1395
+2022,regular,13,AP Top 25,,6,99,LSU,SEC,0,1241
+2022,regular,13,AP Top 25,,22,204,Oregon State,Pac-12,0,271
+2022,regular,13,AP Top 25,,5,30,USC,Pac-12,0,1293
+2022,regular,13,AP Top 25,,17,26,UCLA,Pac-12,0,562
+2022,regular,13,AP Top 25,,23,324,Coastal Carolina,Sun Belt,0,186
+2022,regular,13,AP Top 25,,8,333,Alabama,SEC,0,1131
+2022,regular,13,AP Top 25,,20,145,Ole Miss,SEC,0,395
+2022,regular,13,AP Top 25,,10,2483,Oregon,Pac-12,0,1009
+2022,regular,13,AP Top 25,,12,264,Washington,Pac-12,0,879
+2022,regular,13,AP Top 25,,14,254,Utah,Pac-12,0,709
+2022,regular,13,AP Top 25,,2,194,Ohio State,Big Ten,1,1507
+2022,regular,13,AP Top 25,,3,130,Michigan,Big Ten,0,1446
+2022,regular,13,AP Top 25,,11,213,Penn State,Big Ten,0,994
+2022,regular,13,AP Top 25,,24,251,Texas,Big 12,0,128
+2022,regular,13,AP Top 25,,13,87,Notre Dame,FBS Independents,0,710
+2022,regular,13,AP Top 25,,25,2116,UCF,American Athletic,0,87
+2022,regular,13,AP Top 25,,21,2132,Cincinnati,American Athletic,0,353
+2022,regular,13,AP Top 25,,19,2655,Tulane,American Athletic,0,441
+2022,regular,13,AP Top 25,,16,52,Florida State,ACC,0,579
+2022,regular,13,AP Top 25,,7,228,Clemson,ACC,0,1152
+2022,regular,13,AP Top 25,,18,153,North Carolina,ACC,0,464
+2022,regular,13,Coaches Poll,,1,61,Georgia,SEC,59,1546
+2022,regular,13,Coaches Poll,,11,2633,Tennessee,SEC,0,950
+2022,regular,13,Coaches Poll,,13,2306,Kansas State,Big 12,0,761
+2022,regular,13,Coaches Poll,,4,2628,TCU,Big 12,0,1372
+2022,regular,13,Coaches Poll,,6,99,LSU,SEC,0,1229
+2022,regular,13,Coaches Poll,,22,204,Oregon State,Pac-12,0,257
+2022,regular,13,Coaches Poll,,25,2636,UTSA,Conference USA,0,70
+2022,regular,13,Coaches Poll,,5,30,USC,Pac-12,0,1277
+2022,regular,13,Coaches Poll,,18,26,UCLA,Pac-12,0,483
+2022,regular,13,Coaches Poll,,23,324,Coastal Carolina,Sun Belt,0,222
+2022,regular,13,Coaches Poll,,7,333,Alabama,SEC,0,1147
+2022,regular,13,Coaches Poll,,19,145,Ole Miss,SEC,0,429
+2022,regular,13,Coaches Poll,,9,2483,Oregon,Pac-12,0,1004
+2022,regular,13,Coaches Poll,,12,264,Washington,Pac-12,0,855
+2022,regular,13,Coaches Poll,,14,254,Utah,Pac-12,0,703
+2022,regular,13,Coaches Poll,,2,194,Ohio State,Big Ten,1,1484
+2022,regular,13,Coaches Poll,,3,130,Michigan,Big Ten,2,1420
+2022,regular,13,Coaches Poll,,10,213,Penn State,Big Ten,0,990
+2022,regular,13,Coaches Poll,,24,251,Texas,Big 12,0,112
+2022,regular,13,Coaches Poll,,15,87,Notre Dame,FBS Independents,0,657
+2022,regular,13,Coaches Poll,,21,2132,Cincinnati,American Athletic,0,376
+2022,regular,13,Coaches Poll,,20,2655,Tulane,American Athletic,0,386
+2022,regular,13,Coaches Poll,,16,52,Florida State,ACC,0,562
+2022,regular,13,Coaches Poll,,8,228,Clemson,ACC,0,1142
+2022,regular,13,Coaches Poll,,17,153,North Carolina,ACC,0,496
+2022,regular,11,FCS Coaches Poll,,20,70,Idaho,Big Sky,0,153
+2022,regular,11,FCS Coaches Poll,,24,2198,Eastern Kentucky,Atlantic Sun,0,40
+2022,regular,11,FCS Coaches Poll,,5,2296,Jackson State,SWAC,0,541
+2022,regular,11,FCS Coaches Poll,,18,2230,Fordham,Patriot,0,221
+2022,regular,11,FCS Coaches Poll,,6,107,Holy Cross,Patriot,0,520
+2022,regular,11,FCS Coaches Poll,,15,48,Delaware,CAA,0,277
+2022,regular,11,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,589
+2022,regular,11,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,21,669
+2022,regular,11,FCS Coaches Poll,,11,2382,Mercer,Southern,0,390
+2022,regular,11,FCS Coaches Poll,,7,2916,Incarnate Word,Southland,0,511
+2022,regular,11,FCS Coaches Poll,,9,2535,Samford,Southern,0,449
+2022,regular,11,FCS Coaches Poll,,2,16,Sacramento State,Big Sky,6,639
+2022,regular,11,FCS Coaches Poll,,12,236,Chattanooga,Southern,0,370
+2022,regular,11,FCS Coaches Poll,,21,2210,Elon,CAA,0,145
+2022,regular,11,FCS Coaches Poll,,16,231,Furman,Southern,0,234
+2022,regular,11,FCS Coaches Poll,,14,149,Montana,Big Sky,0,320
+2022,regular,11,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,630
+2022,regular,11,FCS Coaches Poll,,25,160,New Hampshire,CAA,0,36
+2022,regular,11,FCS Coaches Poll,,16,163,Princeton,Ivy,0,234
+2022,regular,11,FCS Coaches Poll,,22,227,Rhode Island,CAA,0,140
+2022,regular,11,FCS Coaches Poll,,13,257,Richmond,CAA,0,335
+2022,regular,11,FCS Coaches Poll,,19,2546,Southeast Missouri State,OVC,0,197
+2022,regular,11,FCS Coaches Poll,,23,2900,St. Thomas (MN),Pioneer,0,51
+2022,regular,11,FCS Coaches Poll,,10,2692,Weber State,Big Sky,0,438
+2022,regular,11,FCS Coaches Poll,,8,2729,William & Mary,CAA,0,481
+2022,regular,11,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2022,regular,11,Playoff Committee Rankings,False,5,2633,Tennessee,SEC,0,0
+2022,regular,11,Playoff Committee Rankings,False,24,96,Kentucky,SEC,0,0
+2022,regular,11,Playoff Committee Rankings,False,19,2306,Kansas State,Big 12,0,0
+2022,regular,11,Playoff Committee Rankings,False,4,2628,TCU,Big 12,0,0
+2022,regular,11,Playoff Committee Rankings,False,7,99,LSU,SEC,0,0
+2022,regular,11,Playoff Committee Rankings,False,8,30,USC,Pac-12,0,0
+2022,regular,11,Playoff Committee Rankings,False,12,26,UCLA,Pac-12,0,0
+2022,regular,11,Playoff Committee Rankings,False,9,333,Alabama,SEC,0,0
+2022,regular,11,Playoff Committee Rankings,False,11,145,Ole Miss,SEC,0,0
+2022,regular,11,Playoff Committee Rankings,False,6,2483,Oregon,Pac-12,0,0
+2022,regular,11,Playoff Committee Rankings,False,25,264,Washington,Pac-12,0,0
+2022,regular,11,Playoff Committee Rankings,False,13,254,Utah,Pac-12,0,0
+2022,regular,11,Playoff Committee Rankings,False,2,194,Ohio State,Big Ten,0,0
+2022,regular,11,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2022,regular,11,Playoff Committee Rankings,False,14,213,Penn State,Big Ten,0,0
+2022,regular,11,Playoff Committee Rankings,False,21,356,Illinois,Big Ten,0,0
+2022,regular,11,Playoff Committee Rankings,False,18,251,Texas,Big 12,0,0
+2022,regular,11,Playoff Committee Rankings,False,20,87,Notre Dame,FBS Independents,0,0
+2022,regular,11,Playoff Committee Rankings,False,22,2116,UCF,American Athletic,0,0
+2022,regular,11,Playoff Committee Rankings,False,17,2655,Tulane,American Athletic,0,0
+2022,regular,11,Playoff Committee Rankings,False,23,52,Florida State,ACC,0,0
+2022,regular,11,Playoff Committee Rankings,False,10,228,Clemson,ACC,0,0
+2022,regular,11,Playoff Committee Rankings,False,16,152,NC State,ACC,0,0
+2022,regular,11,Playoff Committee Rankings,False,15,153,North Carolina,ACC,0,0
+2022,regular,11,AP Top 25,,1,61,Georgia,SEC,62,1574
+2022,regular,11,AP Top 25,,5,2633,Tennessee,SEC,0,1339
+2022,regular,11,AP Top 25,,23,2306,Kansas State,Big 12,0,247
+2022,regular,11,AP Top 25,,4,2628,TCU,Big 12,0,1361
+2022,regular,11,AP Top 25,,19,2335,Liberty,FBS Independents,0,358
+2022,regular,11,AP Top 25,,7,99,LSU,SEC,0,1132
+2022,regular,11,AP Top 25,,8,30,USC,Pac-12,0,1061
+2022,regular,11,AP Top 25,,9,26,UCLA,Pac-12,0,1040
+2022,regular,11,AP Top 25,,10,333,Alabama,SEC,0,1009
+2022,regular,11,AP Top 25,,11,145,Ole Miss,SEC,0,962
+2022,regular,11,AP Top 25,,6,2483,Oregon,Pac-12,0,1258
+2022,regular,11,AP Top 25,,24,264,Washington,Pac-12,0,187
+2022,regular,11,AP Top 25,,13,254,Utah,Pac-12,0,881
+2022,regular,11,AP Top 25,,2,194,Ohio State,Big Ten,1,1500
+2022,regular,11,AP Top 25,,3,130,Michigan,Big Ten,0,1455
+2022,regular,11,AP Top 25,,14,213,Penn State,Big Ten,0,735
+2022,regular,11,AP Top 25,,21,356,Illinois,Big Ten,0,262
+2022,regular,11,AP Top 25,,18,251,Texas,Big 12,0,399
+2022,regular,11,AP Top 25,,20,87,Notre Dame,FBS Independents,0,316
+2022,regular,11,AP Top 25,,22,2116,UCF,American Athletic,0,257
+2022,regular,11,AP Top 25,,16,2655,Tulane,American Athletic,0,607
+2022,regular,11,AP Top 25,,25,52,Florida State,ACC,0,78
+2022,regular,11,AP Top 25,,12,228,Clemson,ACC,0,938
+2022,regular,11,AP Top 25,,17,152,NC State,ACC,0,547
+2022,regular,11,AP Top 25,,15,153,North Carolina,ACC,0,676
+2022,regular,11,Coaches Poll,,1,61,Georgia,SEC,61,1572
+2022,regular,11,Coaches Poll,,5,2633,Tennessee,SEC,0,1284
+2022,regular,11,Coaches Poll,,24,96,Kentucky,SEC,0,173
+2022,regular,11,Coaches Poll,,22,2306,Kansas State,Big 12,0,243
+2022,regular,11,Coaches Poll,,4,2628,TCU,Big 12,0,1355
+2022,regular,11,Coaches Poll,,19,2335,Liberty,FBS Independents,0,366
+2022,regular,11,Coaches Poll,,8,99,LSU,SEC,0,1082
+2022,regular,11,Coaches Poll,,7,30,USC,Pac-12,0,1140
+2022,regular,11,Coaches Poll,,10,26,UCLA,Pac-12,0,988
+2022,regular,11,Coaches Poll,,11,333,Alabama,SEC,0,973
+2022,regular,11,Coaches Poll,,9,145,Ole Miss,SEC,0,1056
+2022,regular,11,Coaches Poll,,6,2483,Oregon,Pac-12,0,1272
+2022,regular,11,Coaches Poll,,23,264,Washington,Pac-12,0,175
+2022,regular,11,Coaches Poll,,13,254,Utah,Pac-12,0,888
+2022,regular,11,Coaches Poll,,2,194,Ohio State,Big Ten,0,1505
+2022,regular,11,Coaches Poll,,3,130,Michigan,Big Ten,2,1447
+2022,regular,11,Coaches Poll,,15,213,Penn State,Big Ten,0,717
+2022,regular,11,Coaches Poll,,20,356,Illinois,Big Ten,0,302
+2022,regular,11,Coaches Poll,,18,251,Texas,Big 12,0,368
+2022,regular,11,Coaches Poll,,25,87,Notre Dame,FBS Independents,0,133
+2022,regular,11,Coaches Poll,,21,2116,UCF,American Athletic,0,273
+2022,regular,11,Coaches Poll,,17,2655,Tulane,American Athletic,0,555
+2022,regular,11,Coaches Poll,,12,228,Clemson,ACC,0,896
+2022,regular,11,Coaches Poll,,16,152,NC State,ACC,0,568
+2022,regular,11,Coaches Poll,,14,153,North Carolina,ACC,0,737
+2022,regular,11,AFCA Division II Coaches Poll,,23,2364,Minnesota State,Northern Sun,0,101
+2022,regular,11,AFCA Division II Coaches Poll,,15,2676,Virginia Union,CIAA,0,325
+2022,regular,11,AFCA Division II Coaches Poll,,18,110254,Davenport,GLIAC,0,239
+2022,regular,11,AFCA Division II Coaches Poll,,3,2974,Shepherd,Pennsylvania State Athletic,0,682
+2022,regular,11,AFCA Division II Coaches Poll,,9,215,Slippery Rock,Pennsylvania State Athletic,0,496
+2022,regular,11,AFCA Division II Coaches Poll,,19,2291,IU Pennsylvania,Pennsylvania State Athletic,0,234
+2022,regular,11,AFCA Division II Coaches Poll,,25,2851,Winona State,Northern Sun,0,36
+2022,regular,11,AFCA Division II Coaches Poll,,8,490,Benedict,SIAC,0,532
+2022,regular,11,AFCA Division II Coaches Poll,,13,308,Ashland,Great Midwest Athletic,0,383
+2022,regular,11,AFCA Division II Coaches Poll,,21,2444,Newberry,South Atlantic,0,148
+2022,regular,11,AFCA Division II Coaches Poll,,11,2146,Colorado School of Mines,Rocky Mountain,0,427
+2022,regular,11,AFCA Division II Coaches Poll,,6,2222,Ferris State,GLIAC,0,596
+2022,regular,11,AFCA Division II Coaches Poll,,1,125,Grand Valley State,GLIAC,28,748
+2022,regular,11,AFCA Division II Coaches Poll,,17,2264,Harding,Great American,0,254
+2022,regular,11,AFCA Division II Coaches Poll,,24,2271,Henderson State,Great American,0,46
+2022,regular,11,AFCA Division II Coaches Poll,,4,2888,Ouachita Baptist,Great American,0,655
+2022,regular,11,AFCA Division II Coaches Poll,,14,2292,Indianapolis,Great Lakes,0,357
+2022,regular,11,AFCA Division II Coaches Poll,,20,2654,Truman State,Great Lakes,0,202
+2022,regular,11,AFCA Division II Coaches Poll,,12,2170,Delta State,Gulf South,0,389
+2022,regular,11,AFCA Division II Coaches Poll,,2,2025,Angelo State,Lone Star,2,722
+2022,regular,11,AFCA Division II Coaches Poll,,22,2214,Emporia State,Mid America,0,136
+2022,regular,11,AFCA Division II Coaches Poll,,10,138,Northwest Missouri State,Mid America,0,459
+2022,regular,11,AFCA Division II Coaches Poll,,5,90,Pittsburg State,Mid America,0,633
+2022,regular,11,AFCA Division II Coaches Poll,,7,110242,West Florida,Gulf South,0,560
+2022,regular,11,AFCA Division II Coaches Poll,,16,2698,West Georgia,Gulf South,0,296
+2022,regular,10,FCS Coaches Poll,,24,70,Idaho,Big Sky,0,93
+2022,regular,10,FCS Coaches Poll,,5,2296,Jackson State,SWAC,0,553
+2022,regular,10,FCS Coaches Poll,,18,2230,Fordham,Patriot,0,210
+2022,regular,10,FCS Coaches Poll,,7,107,Holy Cross,Patriot,0,509
+2022,regular,10,FCS Coaches Poll,,16,48,Delaware,CAA,0,230
+2022,regular,10,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,566
+2022,regular,10,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,25,673
+2022,regular,10,FCS Coaches Poll,,11,2382,Mercer,Southern,0,372
+2022,regular,10,FCS Coaches Poll,,8,2916,Incarnate Word,Southland,0,497
+2022,regular,10,FCS Coaches Poll,,10,2535,Samford,Southern,0,431
+2022,regular,10,FCS Coaches Poll,,3,16,Sacramento State,Big Sky,2,624
+2022,regular,10,FCS Coaches Poll,,12,236,Chattanooga,Southern,0,327
+2022,regular,10,FCS Coaches Poll,,23,2210,Elon,CAA,0,98
+2022,regular,10,FCS Coaches Poll,,19,231,Furman,Southern,0,193
+2022,regular,10,FCS Coaches Poll,,13,149,Montana,Big Sky,0,297
+2022,regular,10,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,638
+2022,regular,10,FCS Coaches Poll,,21,160,New Hampshire,CAA,0,132
+2022,regular,10,FCS Coaches Poll,,17,163,Princeton,Ivy,0,228
+2022,regular,10,FCS Coaches Poll,,22,227,Rhode Island,CAA,0,110
+2022,regular,10,FCS Coaches Poll,,14,257,Richmond,CAA,0,285
+2022,regular,10,FCS Coaches Poll,,20,2546,Southeast Missouri State,OVC,0,165
+2022,regular,10,FCS Coaches Poll,,25,2900,St. Thomas (MN),Pioneer,0,69
+2022,regular,10,FCS Coaches Poll,,15,2630,UT Martin,OVC,0,245
+2022,regular,10,FCS Coaches Poll,,6,2692,Weber State,Big Sky,0,542
+2022,regular,10,FCS Coaches Poll,,9,2729,William & Mary,CAA,0,464
+2022,regular,10,Playoff Committee Rankings,False,3,61,Georgia,SEC,0,0
+2022,regular,10,Playoff Committee Rankings,False,1,2633,Tennessee,SEC,0,0
+2022,regular,10,Playoff Committee Rankings,False,18,197,Oklahoma State,Big 12,0,0
+2022,regular,10,Playoff Committee Rankings,False,13,2306,Kansas State,Big 12,0,0
+2022,regular,10,Playoff Committee Rankings,False,7,2628,TCU,Big 12,0,0
+2022,regular,10,Playoff Committee Rankings,False,10,99,LSU,SEC,0,0
+2022,regular,10,Playoff Committee Rankings,False,23,204,Oregon State,Pac-12,0,0
+2022,regular,10,Playoff Committee Rankings,False,9,30,USC,Pac-12,0,0
+2022,regular,10,Playoff Committee Rankings,False,12,26,UCLA,Pac-12,0,0
+2022,regular,10,Playoff Committee Rankings,False,6,333,Alabama,SEC,0,0
+2022,regular,10,Playoff Committee Rankings,False,11,145,Ole Miss,SEC,0,0
+2022,regular,10,Playoff Committee Rankings,False,8,2483,Oregon,Pac-12,0,0
+2022,regular,10,Playoff Committee Rankings,False,14,254,Utah,Pac-12,0,0
+2022,regular,10,Playoff Committee Rankings,False,2,194,Ohio State,Big Ten,0,0
+2022,regular,10,Playoff Committee Rankings,False,5,130,Michigan,Big Ten,0,0
+2022,regular,10,Playoff Committee Rankings,False,15,213,Penn State,Big Ten,0,0
+2022,regular,10,Playoff Committee Rankings,False,16,356,Illinois,Big Ten,0,0
+2022,regular,10,Playoff Committee Rankings,False,24,251,Texas,Big 12,0,0
+2022,regular,10,Playoff Committee Rankings,False,25,2116,UCF,American Athletic,0,0
+2022,regular,10,Playoff Committee Rankings,False,19,2655,Tulane,American Athletic,0,0
+2022,regular,10,Playoff Committee Rankings,False,4,228,Clemson,ACC,0,0
+2022,regular,10,Playoff Committee Rankings,False,22,152,NC State,ACC,0,0
+2022,regular,10,Playoff Committee Rankings,False,21,154,Wake Forest,ACC,0,0
+2022,regular,10,Playoff Committee Rankings,False,17,153,North Carolina,ACC,0,0
+2022,regular,10,Playoff Committee Rankings,False,20,183,Syracuse,ACC,0,0
+2022,regular,10,AP Top 25,,1,61,Georgia,SEC,30,1528
+2022,regular,10,AP Top 25,,2,2633,Tennessee,SEC,18,1500
+2022,regular,10,AP Top 25,,18,197,Oklahoma State,Big 12,0,513
+2022,regular,10,AP Top 25,,13,2306,Kansas State,Big 12,0,772
+2022,regular,10,AP Top 25,,7,2628,TCU,Big 12,0,1220
+2022,regular,10,AP Top 25,,23,2335,Liberty,FBS Independents,0,136
+2022,regular,10,AP Top 25,,15,99,LSU,SEC,0,679
+2022,regular,10,AP Top 25,,24,204,Oregon State,Pac-12,0,129
+2022,regular,10,AP Top 25,,9,30,USC,Pac-12,0,1010
+2022,regular,10,AP Top 25,,10,26,UCLA,Pac-12,0,979
+2022,regular,10,AP Top 25,,6,333,Alabama,SEC,0,1258
+2022,regular,10,AP Top 25,,11,145,Ole Miss,SEC,0,905
+2022,regular,10,AP Top 25,,8,2483,Oregon,Pac-12,0,1135
+2022,regular,10,AP Top 25,,12,254,Utah,Pac-12,0,876
+2022,regular,10,AP Top 25,,2,194,Ohio State,Big Ten,15,1500
+2022,regular,10,AP Top 25,,4,130,Michigan,Big Ten,0,1378
+2022,regular,10,AP Top 25,,16,213,Penn State,Big Ten,0,641
+2022,regular,10,AP Top 25,,14,356,Illinois,Big Ten,0,741
+2022,regular,10,AP Top 25,,25,2116,UCF,American Athletic,0,111
+2022,regular,10,AP Top 25,,19,2655,Tulane,American Athletic,0,455
+2022,regular,10,AP Top 25,,5,228,Clemson,ACC,0,1312
+2022,regular,10,AP Top 25,,21,152,NC State,ACC,0,285
+2022,regular,10,AP Top 25,,20,154,Wake Forest,ACC,0,388
+2022,regular,10,AP Top 25,,17,153,North Carolina,ACC,0,542
+2022,regular,10,AP Top 25,,22,183,Syracuse,ACC,0,205
+2022,regular,10,Coaches Poll,,1,61,Georgia,SEC,45,1552
+2022,regular,10,Coaches Poll,,3,2633,Tennessee,SEC,5,1455
+2022,regular,10,Coaches Poll,,24,96,Kentucky,SEC,0,109
+2022,regular,10,Coaches Poll,,18,197,Oklahoma State,Big 12,0,471
+2022,regular,10,Coaches Poll,,14,2306,Kansas State,Big 12,0,713
+2022,regular,10,Coaches Poll,,7,2628,TCU,Big 12,0,1182
+2022,regular,10,Coaches Poll,,23,2335,Liberty,FBS Independents,0,147
+2022,regular,10,Coaches Poll,,17,99,LSU,SEC,0,596
+2022,regular,10,Coaches Poll,,9,30,USC,Pac-12,0,1018
+2022,regular,10,Coaches Poll,,11,26,UCLA,Pac-12,0,937
+2022,regular,10,Coaches Poll,,6,333,Alabama,SEC,0,1262
+2022,regular,10,Coaches Poll,,10,145,Ole Miss,SEC,0,973
+2022,regular,10,Coaches Poll,,8,2483,Oregon,Pac-12,0,1118
+2022,regular,10,Coaches Poll,,12,254,Utah,Pac-12,0,874
+2022,regular,10,Coaches Poll,,2,194,Ohio State,Big Ten,13,1505
+2022,regular,10,Coaches Poll,,4,130,Michigan,Big Ten,0,1391
+2022,regular,10,Coaches Poll,,16,213,Penn State,Big Ten,0,602
+2022,regular,10,Coaches Poll,,13,356,Illinois,Big Ten,0,767
+2022,regular,10,Coaches Poll,,25,2116,UCF,American Athletic,0,89
+2022,regular,10,Coaches Poll,,21,2655,Tulane,American Athletic,0,369
+2022,regular,10,Coaches Poll,,5,228,Clemson,ACC,0,1315
+2022,regular,10,Coaches Poll,,20,152,NC State,ACC,0,386
+2022,regular,10,Coaches Poll,,19,154,Wake Forest,ACC,0,437
+2022,regular,10,Coaches Poll,,15,153,North Carolina,ACC,0,630
+2022,regular,10,Coaches Poll,,22,183,Syracuse,ACC,0,188
+2022,regular,10,AFCA Division II Coaches Poll,,24,2364,Minnesota State,Northern Sun,0,68
+2022,regular,10,AFCA Division II Coaches Poll,,16,2676,Virginia Union,CIAA,0,276
+2022,regular,10,AFCA Division II Coaches Poll,,13,110254,Davenport,GLIAC,0,376
+2022,regular,10,AFCA Division II Coaches Poll,,3,2974,Shepherd,Pennsylvania State Athletic,0,677
+2022,regular,10,AFCA Division II Coaches Poll,,10,215,Slippery Rock,Pennsylvania State Athletic,0,453
+2022,regular,10,AFCA Division II Coaches Poll,,17,2291,IU Pennsylvania,Pennsylvania State Athletic,0,248
+2022,regular,10,AFCA Division II Coaches Poll,,25,2894,Sioux Falls,Northern Sun,0,46
+2022,regular,10,AFCA Division II Coaches Poll,,9,490,Benedict,SIAC,0,456
+2022,regular,10,AFCA Division II Coaches Poll,,14,308,Ashland,Great Midwest Athletic,0,348
+2022,regular,10,AFCA Division II Coaches Poll,,22,2444,Newberry,South Atlantic,0,138
+2022,regular,10,AFCA Division II Coaches Poll,,20,351,Wingate,South Atlantic,0,190
+2022,regular,10,AFCA Division II Coaches Poll,,12,2146,Colorado School of Mines,Rocky Mountain,0,379
+2022,regular,10,AFCA Division II Coaches Poll,,7,2222,Ferris State,GLIAC,0,573
+2022,regular,10,AFCA Division II Coaches Poll,,1,125,Grand Valley State,GLIAC,28,748
+2022,regular,10,AFCA Division II Coaches Poll,,17,2264,Harding,Great American,0,248
+2022,regular,10,AFCA Division II Coaches Poll,,4,2888,Ouachita Baptist,Great American,0,652
+2022,regular,10,AFCA Division II Coaches Poll,,15,2292,Indianapolis,Great Lakes,0,334
+2022,regular,10,AFCA Division II Coaches Poll,,21,2654,Truman State,Great Lakes,0,143
+2022,regular,10,AFCA Division II Coaches Poll,,6,2170,Delta State,Gulf South,0,583
+2022,regular,10,AFCA Division II Coaches Poll,,2,2025,Angelo State,Lone Star,2,720
+2022,regular,10,AFCA Division II Coaches Poll,,23,2214,Emporia State,Mid America,0,80
+2022,regular,10,AFCA Division II Coaches Poll,,11,138,Northwest Missouri State,Mid America,0,446
+2022,regular,10,AFCA Division II Coaches Poll,,5,90,Pittsburg State,Mid America,0,632
+2022,regular,10,AFCA Division II Coaches Poll,,8,110242,West Florida,Gulf South,0,512
+2022,regular,10,AFCA Division II Coaches Poll,,19,2698,West Georgia,Gulf South,0,223
+2022,regular,10,AFCA Division III Coaches Poll,,11,175,Ithaca,Liberty League,0,696
+2022,regular,10,AFCA Division III Coaches Poll,,9,2782,SUNY Cortland,Empire 8,0,758
+2022,regular,10,AFCA Division III Coaches Poll,,14,2685,Wartburg,American Rivers,0,556
+2022,regular,10,AFCA Division III Coaches Poll,,10,2810,Hardin Simmons,American Southwest,0,745
+2022,regular,10,AFCA Division III Coaches Poll,,3,2371,Mary Hardin Baylor,American Southwest,2,1068
+2022,regular,10,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,41,1168
+2022,regular,10,AFCA Division III Coaches Poll,,20,396,Wheaton (IL),CCIW,0,281
+2022,regular,10,AFCA Division III Coaches Poll,,19,2790,Albion,Michigan,0,370
+2022,regular,10,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,959
+2022,regular,10,AFCA Division III Coaches Poll,,21,2938,Huntingdon,USA South,0,231
+2022,regular,10,AFCA Division III Coaches Poll,,7,2740,Wisconsin La Crosse,Wisconsin,0,840
+2022,regular,10,AFCA Division III Coaches Poll,,25,2723,Wisconsin River Falls,Wisconsin,0,72
+2022,regular,10,AFCA Division III Coaches Poll,,13,2745,Wisconsin Whitewater,Wisconsin,0,598
+2022,regular,10,AFCA Division III Coaches Poll,,17,2102,Carnegie Mellon,Presidents',0,405
+2022,regular,10,AFCA Division III Coaches Poll,,18,118,Johns Hopkins,Centennial,0,385
+2022,regular,10,AFCA Division III Coaches Poll,,23,452,Endicott,Commonwealth Coast,0,129
+2022,regular,10,AFCA Division III Coaches Poll,,15,216,Susquehanna,Centennial,0,550
+2022,regular,10,AFCA Division III Coaches Poll,,22,2419,Mount St Joseph,Heartland,0,168
+2022,regular,10,AFCA Division III Coaches Poll,,8,2808,Delaware Valley,Mid Atlantic,0,789
+2022,regular,10,AFCA Division III Coaches Poll,,12,2802,Bethel (MN),Minnesota,0,621
+2022,regular,10,AFCA Division III Coaches Poll,,6,2600,Saint John's (MN),Minnesota,0,931
+2022,regular,10,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,1,1018
+2022,regular,10,AFCA Division III Coaches Poll,,24,2302,John Carroll,Ohio,0,113
+2022,regular,10,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,3,1128
+2022,regular,10,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,478
+2022,regular,9,FCS Coaches Poll,,23,70,Idaho,Big Sky,0,111
+2022,regular,9,FCS Coaches Poll,,21,2046,Austin Peay,Atlantic Sun,0,116
+2022,regular,9,FCS Coaches Poll,,5,2296,Jackson State,SWAC,0,507
+2022,regular,9,FCS Coaches Poll,,15,2230,Fordham,Patriot,0,263
+2022,regular,9,FCS Coaches Poll,,8,107,Holy Cross,Patriot,0,458
+2022,regular,9,FCS Coaches Poll,,11,48,Delaware,CAA,0,395
+2022,regular,9,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,546
+2022,regular,9,FCS Coaches Poll,,24,79,Southern Illinois,MVFC,0,58
+2022,regular,9,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,25,649
+2022,regular,9,FCS Coaches Poll,,16,2382,Mercer,Southern,0,250
+2022,regular,9,FCS Coaches Poll,,9,2916,Incarnate Word,Southland,0,452
+2022,regular,9,FCS Coaches Poll,,13,2535,Samford,Southern,0,328
+2022,regular,9,FCS Coaches Poll,,3,16,Sacramento State,Big Sky,1,603
+2022,regular,9,FCS Coaches Poll,,6,236,Chattanooga,Southern,0,500
+2022,regular,9,FCS Coaches Poll,,10,149,Montana,Big Sky,0,408
+2022,regular,9,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,611
+2022,regular,9,FCS Coaches Poll,,25,160,New Hampshire,CAA,0,57
+2022,regular,9,FCS Coaches Poll,,22,163,Princeton,Ivy,0,113
+2022,regular,9,FCS Coaches Poll,,17,227,Rhode Island,CAA,0,216
+2022,regular,9,FCS Coaches Poll,,20,257,Richmond,CAA,0,164
+2022,regular,9,FCS Coaches Poll,,14,2546,Southeast Missouri State,OVC,0,265
+2022,regular,9,FCS Coaches Poll,,19,2617,Stephen F. Austin,Western Athletic,0,170
+2022,regular,9,FCS Coaches Poll,,18,2630,UT Martin,OVC,0,207
+2022,regular,9,FCS Coaches Poll,,7,2692,Weber State,Big Sky,0,485
+2022,regular,9,FCS Coaches Poll,,12,2729,William & Mary,CAA,0,360
+2022,regular,9,AP Top 25,,1,61,Georgia,SEC,31,1530
+2022,regular,9,AP Top 25,,3,2633,Tennessee,SEC,13,1476
+2022,regular,9,AP Top 25,,25,2579,South Carolina,SEC,0,113
+2022,regular,9,AP Top 25,,19,96,Kentucky,SEC,0,429
+2022,regular,9,AP Top 25,,9,197,Oklahoma State,Big 12,0,1064
+2022,regular,9,AP Top 25,,22,2306,Kansas State,Big 12,0,272
+2022,regular,9,AP Top 25,,7,2628,TCU,Big 12,0,1213
+2022,regular,9,AP Top 25,,18,99,LSU,SEC,0,502
+2022,regular,9,AP Top 25,,10,30,USC,Pac-12,0,927
+2022,regular,9,AP Top 25,,12,26,UCLA,Pac-12,0,803
+2022,regular,9,AP Top 25,,6,333,Alabama,SEC,0,1266
+2022,regular,9,AP Top 25,,15,145,Ole Miss,SEC,0,744
+2022,regular,9,AP Top 25,,8,2483,Oregon,Pac-12,0,1114
+2022,regular,9,AP Top 25,,14,254,Utah,Pac-12,0,766
+2022,regular,9,AP Top 25,,2,194,Ohio State,Big Ten,18,1513
+2022,regular,9,AP Top 25,,4,130,Michigan,Big Ten,0,1382
+2022,regular,9,AP Top 25,,13,213,Penn State,Big Ten,0,783
+2022,regular,9,AP Top 25,,17,356,Illinois,Big Ten,0,508
+2022,regular,9,AP Top 25,,20,2132,Cincinnati,American Athletic,0,386
+2022,regular,9,AP Top 25,,23,2655,Tulane,American Athletic,0,243
+2022,regular,9,AP Top 25,,5,228,Clemson,ACC,1,1318
+2022,regular,9,AP Top 25,,24,152,NC State,ACC,0,169
+2022,regular,9,AP Top 25,,10,154,Wake Forest,ACC,0,927
+2022,regular,9,AP Top 25,,21,153,North Carolina,ACC,0,278
+2022,regular,9,AP Top 25,,16,183,Syracuse,ACC,0,626
+2022,regular,9,Coaches Poll,,1,61,Georgia,SEC,43,1550
+2022,regular,9,Coaches Poll,,3,2633,Tennessee,SEC,2,1424
+2022,regular,9,Coaches Poll,,25,2579,South Carolina,SEC,0,87
+2022,regular,9,Coaches Poll,,17,96,Kentucky,SEC,0,473
+2022,regular,9,Coaches Poll,,9,197,Oklahoma State,Big 12,0,1031
+2022,regular,9,Coaches Poll,,22,2306,Kansas State,Big 12,0,261
+2022,regular,9,Coaches Poll,,7,2628,TCU,Big 12,0,1184
+2022,regular,9,Coaches Poll,,20,99,LSU,SEC,0,350
+2022,regular,9,Coaches Poll,,11,30,USC,Pac-12,0,941
+2022,regular,9,Coaches Poll,,15,26,UCLA,Pac-12,0,744
+2022,regular,9,Coaches Poll,,6,333,Alabama,SEC,0,1264
+2022,regular,9,Coaches Poll,,12,145,Ole Miss,SEC,0,816
+2022,regular,9,Coaches Poll,,8,2483,Oregon,Pac-12,0,1125
+2022,regular,9,Coaches Poll,,14,254,Utah,Pac-12,0,782
+2022,regular,9,Coaches Poll,,2,194,Ohio State,Big Ten,17,1516
+2022,regular,9,Coaches Poll,,4,130,Michigan,Big Ten,1,1407
+2022,regular,9,Coaches Poll,,13,213,Penn State,Big Ten,0,789
+2022,regular,9,Coaches Poll,,18,356,Illinois,Big Ten,0,469
+2022,regular,9,Coaches Poll,,19,2132,Cincinnati,American Athletic,0,441
+2022,regular,9,Coaches Poll,,24,2655,Tulane,American Athletic,0,206
+2022,regular,9,Coaches Poll,,5,228,Clemson,ACC,0,1325
+2022,regular,9,Coaches Poll,,23,152,NC State,ACC,0,259
+2022,regular,9,Coaches Poll,,10,154,Wake Forest,ACC,0,949
+2022,regular,9,Coaches Poll,,21,153,North Carolina,ACC,0,347
+2022,regular,9,Coaches Poll,,16,183,Syracuse,ACC,0,554
+2022,regular,9,AFCA Division II Coaches Poll,,10,2676,Virginia Union,CIAA,0,488
+2022,regular,9,AFCA Division II Coaches Poll,,18,110254,Davenport,GLIAC,0,235
+2022,regular,9,AFCA Division II Coaches Poll,,3,2974,Shepherd,Pennsylvania State Athletic,0,677
+2022,regular,9,AFCA Division II Coaches Poll,,13,215,Slippery Rock,Pennsylvania State Athletic,0,350
+2022,regular,9,AFCA Division II Coaches Poll,,11,2291,IU Pennsylvania,Pennsylvania State Athletic,0,447
+2022,regular,9,AFCA Division II Coaches Poll,,19,2894,Sioux Falls,Northern Sun,0,191
+2022,regular,9,AFCA Division II Coaches Poll,,15,490,Benedict,SIAC,0,328
+2022,regular,9,AFCA Division II Coaches Poll,,6,308,Ashland,Great Midwest Athletic,0,593
+2022,regular,9,AFCA Division II Coaches Poll,,22,2331,Lenoir Rhyne,South Atlantic,0,138
+2022,regular,9,AFCA Division II Coaches Poll,,12,2444,Newberry,South Atlantic,0,381
+2022,regular,9,AFCA Division II Coaches Poll,,16,2146,Colorado School of Mines,Rocky Mountain,0,272
+2022,regular,9,AFCA Division II Coaches Poll,,7,2222,Ferris State,GLIAC,0,565
+2022,regular,9,AFCA Division II Coaches Poll,,1,125,Grand Valley State,GLIAC,28,748
+2022,regular,9,AFCA Division II Coaches Poll,,23,129,Saginaw Valley State,GLIAC,0,128
+2022,regular,9,AFCA Division II Coaches Poll,,21,2264,Harding,Great American,0,143
+2022,regular,9,AFCA Division II Coaches Poll,,4,2888,Ouachita Baptist,Great American,0,654
+2022,regular,9,AFCA Division II Coaches Poll,,17,2292,Indianapolis,Great Lakes,0,241
+2022,regular,9,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,555
+2022,regular,9,AFCA Division II Coaches Poll,,2,2025,Angelo State,Lone Star,2,718
+2022,regular,9,AFCA Division II Coaches Poll,,20,2658,Texas A&M-Kingsville,Lone Star,0,163
+2022,regular,9,AFCA Division II Coaches Poll,,13,138,Northwest Missouri State,Mid America,0,350
+2022,regular,9,AFCA Division II Coaches Poll,,5,90,Pittsburg State,Mid America,0,627
+2022,regular,9,AFCA Division II Coaches Poll,,25,2441,New Haven,Northeast 10,0,45
+2022,regular,9,AFCA Division II Coaches Poll,,9,110242,West Florida,Gulf South,0,497
+2022,regular,9,AFCA Division II Coaches Poll,,24,2698,West Georgia,Gulf South,0,103
+2022,regular,9,AFCA Division III Coaches Poll,,12,175,Ithaca,Liberty League,0,666
+2022,regular,9,AFCA Division III Coaches Poll,,10,2782,SUNY Cortland,Empire 8,0,724
+2022,regular,9,AFCA Division III Coaches Poll,,15,2685,Wartburg,American Rivers,0,541
+2022,regular,9,AFCA Division III Coaches Poll,,11,2810,Hardin Simmons,American Southwest,0,704
+2022,regular,9,AFCA Division III Coaches Poll,,3,2371,Mary Hardin Baylor,American Southwest,1,1065
+2022,regular,9,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,41,1168
+2022,regular,9,AFCA Division III Coaches Poll,,20,396,Wheaton (IL),CCIW,0,270
+2022,regular,9,AFCA Division III Coaches Poll,,19,2790,Albion,Michigan,0,367
+2022,regular,9,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,946
+2022,regular,9,AFCA Division III Coaches Poll,,21,2938,Huntingdon,USA South,0,200
+2022,regular,9,AFCA Division III Coaches Poll,,8,2740,Wisconsin La Crosse,Wisconsin,0,794
+2022,regular,9,AFCA Division III Coaches Poll,,22,2723,Wisconsin River Falls,Wisconsin,0,198
+2022,regular,9,AFCA Division III Coaches Poll,,14,2745,Wisconsin Whitewater,Wisconsin,0,559
+2022,regular,9,AFCA Division III Coaches Poll,,17,2102,Carnegie Mellon,Presidents',0,399
+2022,regular,9,AFCA Division III Coaches Poll,,6,118,Johns Hopkins,Centennial,0,907
+2022,regular,9,AFCA Division III Coaches Poll,,24,452,Endicott,Commonwealth Coast,0,103
+2022,regular,9,AFCA Division III Coaches Poll,,18,216,Susquehanna,Centennial,0,374
+2022,regular,9,AFCA Division III Coaches Poll,,23,2419,Mount St Joseph,Heartland,0,137
+2022,regular,9,AFCA Division III Coaches Poll,,9,2808,Delaware Valley,Mid Atlantic,0,731
+2022,regular,9,AFCA Division III Coaches Poll,,13,2802,Bethel (MN),Minnesota,0,592
+2022,regular,9,AFCA Division III Coaches Poll,,7,2600,Saint John's (MN),Minnesota,0,872
+2022,regular,9,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,1,1015
+2022,regular,9,AFCA Division III Coaches Poll,,25,2302,John Carroll,Ohio,0,61
+2022,regular,9,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,4,1129
+2022,regular,9,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,469
+2022,regular,8,FCS Coaches Poll,,24,70,Idaho,Big Sky,0,57
+2022,regular,8,FCS Coaches Poll,,22,2046,Austin Peay,Atlantic Sun,0,93
+2022,regular,8,FCS Coaches Poll,,6,2296,Jackson State,SWAC,0,513
+2022,regular,8,FCS Coaches Poll,,16,2230,Fordham,Patriot,0,278
+2022,regular,8,FCS Coaches Poll,,9,107,Holy Cross,Patriot,0,467
+2022,regular,8,FCS Coaches Poll,,12,48,Delaware,CAA,0,371
+2022,regular,8,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,593
+2022,regular,8,FCS Coaches Poll,,17,79,Southern Illinois,MVFC,0,237
+2022,regular,8,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,26,671
+2022,regular,8,FCS Coaches Poll,,11,2382,Mercer,Southern,0,403
+2022,regular,8,FCS Coaches Poll,,10,2916,Incarnate Word,Southland,0,438
+2022,regular,8,FCS Coaches Poll,,15,2535,Samford,Southern,0,286
+2022,regular,8,FCS Coaches Poll,,3,16,Sacramento State,Big Sky,1,616
+2022,regular,8,FCS Coaches Poll,,8,236,Chattanooga,Southern,0,468
+2022,regular,8,FCS Coaches Poll,,25,2210,Elon,CAA,0,56
+2022,regular,8,FCS Coaches Poll,,7,149,Montana,Big Sky,0,482
+2022,regular,8,FCS Coaches Poll,,2,147,Montana State,Big Sky,0,621
+2022,regular,8,FCS Coaches Poll,,23,163,Princeton,Ivy,0,87
+2022,regular,8,FCS Coaches Poll,,19,227,Rhode Island,CAA,0,170
+2022,regular,8,FCS Coaches Poll,,21,257,Richmond,CAA,0,124
+2022,regular,8,FCS Coaches Poll,,18,2546,Southeast Missouri State,OVC,0,171
+2022,regular,8,FCS Coaches Poll,,20,2617,Stephen F. Austin,Western Athletic,0,147
+2022,regular,8,FCS Coaches Poll,,14,2630,UT Martin,OVC,0,295
+2022,regular,8,FCS Coaches Poll,,5,2692,Weber State,Big Sky,0,573
+2022,regular,8,FCS Coaches Poll,,13,2729,William & Mary,CAA,0,343
+2022,regular,8,AP Top 25,,1,61,Georgia,SEC,31,1530
+2022,regular,8,AP Top 25,,3,2633,Tennessee,SEC,15,1474
+2022,regular,8,AP Top 25,,19,96,Kentucky,SEC,0,414
+2022,regular,8,AP Top 25,,11,197,Oklahoma State,Big 12,0,913
+2022,regular,8,AP Top 25,,17,2306,Kansas State,Big 12,0,599
+2022,regular,8,AP Top 25,,8,2628,TCU,Big 12,0,1166
+2022,regular,8,AP Top 25,,12,30,USC,Pac-12,0,861
+2022,regular,8,AP Top 25,,9,26,UCLA,Pac-12,0,1048
+2022,regular,8,AP Top 25,,6,333,Alabama,SEC,0,1232
+2022,regular,8,AP Top 25,,7,145,Ole Miss,SEC,0,1173
+2022,regular,8,AP Top 25,,24,344,Mississippi State,SEC,0,150
+2022,regular,8,AP Top 25,,10,2483,Oregon,Pac-12,0,953
+2022,regular,8,AP Top 25,,15,254,Utah,Pac-12,0,715
+2022,regular,8,AP Top 25,,2,194,Ohio State,Big Ten,17,1509
+2022,regular,8,AP Top 25,,4,130,Michigan,Big Ten,0,1384
+2022,regular,8,AP Top 25,,16,213,Penn State,Big Ten,0,629
+2022,regular,8,AP Top 25,,18,356,Illinois,Big Ten,0,433
+2022,regular,8,AP Top 25,,20,251,Texas,Big 12,0,368
+2022,regular,8,AP Top 25,,21,2132,Cincinnati,American Athletic,0,321
+2022,regular,8,AP Top 25,,25,2655,Tulane,American Athletic,0,115
+2022,regular,8,AP Top 25,,5,228,Clemson,ACC,0,1336
+2022,regular,8,AP Top 25,,23,152,NC State,ACC,0,155
+2022,regular,8,AP Top 25,,13,154,Wake Forest,ACC,0,790
+2022,regular,8,AP Top 25,,22,153,North Carolina,ACC,0,210
+2022,regular,8,AP Top 25,,14,183,Syracuse,ACC,0,751
+2022,regular,8,Coaches Poll,,1,61,Georgia,SEC,43,1550
+2022,regular,8,Coaches Poll,,4,2633,Tennessee,SEC,2,1408
+2022,regular,8,Coaches Poll,,18,96,Kentucky,SEC,0,450
+2022,regular,8,Coaches Poll,,11,197,Oklahoma State,Big 12,0,868
+2022,regular,8,Coaches Poll,,17,2306,Kansas State,Big 12,0,637
+2022,regular,8,Coaches Poll,,8,2628,TCU,Big 12,0,1089
+2022,regular,8,Coaches Poll,,12,30,USC,Pac-12,0,852
+2022,regular,8,Coaches Poll,,10,26,UCLA,Pac-12,0,995
+2022,regular,8,Coaches Poll,,6,333,Alabama,SEC,0,1236
+2022,regular,8,Coaches Poll,,7,145,Ole Miss,SEC,0,1210
+2022,regular,8,Coaches Poll,,24,344,Mississippi State,SEC,0,212
+2022,regular,8,Coaches Poll,,9,2483,Oregon,Pac-12,0,1000
+2022,regular,8,Coaches Poll,,15,254,Utah,Pac-12,0,663
+2022,regular,8,Coaches Poll,,2,194,Ohio State,Big Ten,17,1511
+2022,regular,8,Coaches Poll,,3,130,Michigan,Big Ten,1,1411
+2022,regular,8,Coaches Poll,,16,213,Penn State,Big Ten,0,653
+2022,regular,8,Coaches Poll,,20,356,Illinois,Big Ten,0,341
+2022,regular,8,Coaches Poll,,21,251,Texas,Big 12,0,336
+2022,regular,8,Coaches Poll,,19,2132,Cincinnati,American Athletic,0,370
+2022,regular,8,Coaches Poll,,25,2655,Tulane,American Athletic,0,83
+2022,regular,8,Coaches Poll,,5,228,Clemson,ACC,0,1351
+2022,regular,8,Coaches Poll,,23,152,NC State,ACC,0,232
+2022,regular,8,Coaches Poll,,13,154,Wake Forest,ACC,0,823
+2022,regular,8,Coaches Poll,,22,153,North Carolina,ACC,0,236
+2022,regular,8,Coaches Poll,,14,183,Syracuse,ACC,0,738
+2022,regular,8,AFCA Division II Coaches Poll,,21,2043,Augustana (SD),Northern Sun,0,143
+2022,regular,8,AFCA Division II Coaches Poll,,10,2676,Virginia Union,CIAA,0,486
+2022,regular,8,AFCA Division II Coaches Poll,,22,110254,Davenport,GLIAC,0,95
+2022,regular,8,AFCA Division II Coaches Poll,,3,2974,Shepherd,Pennsylvania State Athletic,0,672
+2022,regular,8,AFCA Division II Coaches Poll,,17,215,Slippery Rock,Pennsylvania State Athletic,0,277
+2022,regular,8,AFCA Division II Coaches Poll,,13,2291,IU Pennsylvania,Pennsylvania State Athletic,0,393
+2022,regular,8,AFCA Division II Coaches Poll,,11,2894,Sioux Falls,Northern Sun,0,427
+2022,regular,8,AFCA Division II Coaches Poll,,18,490,Benedict,SIAC,0,229
+2022,regular,8,AFCA Division II Coaches Poll,,6,308,Ashland,Great Midwest Athletic,0,596
+2022,regular,8,AFCA Division II Coaches Poll,,12,2331,Lenoir Rhyne,South Atlantic,0,413
+2022,regular,8,AFCA Division II Coaches Poll,,16,2444,Newberry,South Atlantic,0,281
+2022,regular,8,AFCA Division II Coaches Poll,,18,2146,Colorado School of Mines,Rocky Mountain,0,229
+2022,regular,8,AFCA Division II Coaches Poll,,7,2222,Ferris State,GLIAC,0,583
+2022,regular,8,AFCA Division II Coaches Poll,,1,125,Grand Valley State,GLIAC,29,749
+2022,regular,8,AFCA Division II Coaches Poll,,24,129,Saginaw Valley State,GLIAC,0,76
+2022,regular,8,AFCA Division II Coaches Poll,,23,2264,Harding,Great American,0,79
+2022,regular,8,AFCA Division II Coaches Poll,,4,2888,Ouachita Baptist,Great American,0,650
+2022,regular,8,AFCA Division II Coaches Poll,,20,2292,Indianapolis,Great Lakes,0,208
+2022,regular,8,AFCA Division II Coaches Poll,,8,2170,Delta State,Gulf South,0,534
+2022,regular,8,AFCA Division II Coaches Poll,,2,2025,Angelo State,Lone Star,1,713
+2022,regular,8,AFCA Division II Coaches Poll,,15,2658,Texas A&M-Kingsville,Lone Star,0,288
+2022,regular,8,AFCA Division II Coaches Poll,,14,138,Northwest Missouri State,Mid America,0,298
+2022,regular,8,AFCA Division II Coaches Poll,,5,90,Pittsburg State,Mid America,0,598
+2022,regular,8,AFCA Division II Coaches Poll,,9,110242,West Florida,Gulf South,0,511
+2022,regular,8,AFCA Division II Coaches Poll,,25,2698,West Georgia,Gulf South,0,65
+2022,regular,8,AFCA Division III Coaches Poll,,21,143,Washington St. Louis,CCIW,0,231
+2022,regular,8,AFCA Division III Coaches Poll,,13,175,Ithaca,Liberty League,0,642
+2022,regular,8,AFCA Division III Coaches Poll,,11,2782,SUNY Cortland,Empire 8,0,672
+2022,regular,8,AFCA Division III Coaches Poll,,15,2685,Wartburg,American Rivers,0,499
+2022,regular,8,AFCA Division III Coaches Poll,,12,2810,Hardin Simmons,American Southwest,0,671
+2022,regular,8,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,1027
+2022,regular,8,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,40,1165
+2022,regular,8,AFCA Division III Coaches Poll,,20,396,Wheaton (IL),CCIW,0,258
+2022,regular,8,AFCA Division III Coaches Poll,,18,2790,Albion,Michigan,0,379
+2022,regular,8,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,915
+2022,regular,8,AFCA Division III Coaches Poll,,22,2938,Huntingdon,USA South,0,180
+2022,regular,8,AFCA Division III Coaches Poll,,9,2740,Wisconsin La Crosse,Wisconsin,0,751
+2022,regular,8,AFCA Division III Coaches Poll,,23,2723,Wisconsin River Falls,Wisconsin,0,88
+2022,regular,8,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,1,1075
+2022,regular,8,AFCA Division III Coaches Poll,,17,2102,Carnegie Mellon,Presidents',0,396
+2022,regular,8,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,880
+2022,regular,8,AFCA Division III Coaches Poll,,25,452,Endicott,Commonwealth Coast,0,59
+2022,regular,8,AFCA Division III Coaches Poll,,19,216,Susquehanna,Centennial,0,366
+2022,regular,8,AFCA Division III Coaches Poll,,24,2419,Mount St Joseph,Heartland,0,72
+2022,regular,8,AFCA Division III Coaches Poll,,10,2808,Delaware Valley,Mid Atlantic,0,707
+2022,regular,8,AFCA Division III Coaches Poll,,14,2802,Bethel (MN),Minnesota,0,557
+2022,regular,8,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,845
+2022,regular,8,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,1,965
+2022,regular,8,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,4,1126
+2022,regular,8,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,476
+2022,regular,8,AFCA Division III Coaches Poll,,21,143,Washington St. Louis,CCIW,0,231
+2022,regular,8,AFCA Division III Coaches Poll,,13,175,Ithaca,Liberty League,0,642
+2022,regular,8,AFCA Division III Coaches Poll,,11,2782,SUNY Cortland,Empire 8,0,672
+2022,regular,8,AFCA Division III Coaches Poll,,15,2685,Wartburg,American Rivers,0,499
+2022,regular,8,AFCA Division III Coaches Poll,,12,2810,Hardin Simmons,American Southwest,0,671
+2022,regular,8,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,1027
+2022,regular,8,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,40,1165
+2022,regular,8,AFCA Division III Coaches Poll,,20,396,Wheaton (IL),CCIW,0,258
+2022,regular,8,AFCA Division III Coaches Poll,,18,2790,Albion,Michigan,0,379
+2022,regular,8,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,915
+2022,regular,8,AFCA Division III Coaches Poll,,22,2938,Huntingdon,USA South,0,180
+2022,regular,8,AFCA Division III Coaches Poll,,9,2740,Wisconsin La Crosse,Wisconsin,0,751
+2022,regular,8,AFCA Division III Coaches Poll,,23,2723,Wisconsin River Falls,Wisconsin,0,88
+2022,regular,8,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,1,1075
+2022,regular,8,AFCA Division III Coaches Poll,,17,2102,Carnegie Mellon,Presidents',0,396
+2022,regular,8,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,880
+2022,regular,8,AFCA Division III Coaches Poll,,25,452,Endicott,Commonwealth Coast,0,59
+2022,regular,8,AFCA Division III Coaches Poll,,19,216,Susquehanna,Centennial,0,366
+2022,regular,8,AFCA Division III Coaches Poll,,24,2419,Mount St Joseph,Heartland,0,72
+2022,regular,8,AFCA Division III Coaches Poll,,10,2808,Delaware Valley,Mid Atlantic,0,707
+2022,regular,8,AFCA Division III Coaches Poll,,14,2802,Bethel (MN),Minnesota,0,557
+2022,regular,8,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,845
+2022,regular,8,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,1,965
+2022,regular,8,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,4,1126
+2022,regular,8,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,476
+2022,regular,8,AFCA Division III Coaches Poll,,21,143,Washington St. Louis,CCIW,0,231
+2022,regular,8,AFCA Division III Coaches Poll,,13,175,Ithaca,Liberty League,0,642
+2022,regular,8,AFCA Division III Coaches Poll,,11,2782,SUNY Cortland,Empire 8,0,672
+2022,regular,8,AFCA Division III Coaches Poll,,15,2685,Wartburg,American Rivers,0,499
+2022,regular,8,AFCA Division III Coaches Poll,,12,2810,Hardin Simmons,American Southwest,0,671
+2022,regular,8,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,1027
+2022,regular,8,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,40,1165
+2022,regular,8,AFCA Division III Coaches Poll,,20,396,Wheaton (IL),CCIW,0,258
+2022,regular,8,AFCA Division III Coaches Poll,,18,2790,Albion,Michigan,0,379
+2022,regular,8,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,915
+2022,regular,8,AFCA Division III Coaches Poll,,22,2938,Huntingdon,USA South,0,180
+2022,regular,8,AFCA Division III Coaches Poll,,9,2740,Wisconsin La Crosse,Wisconsin,0,751
+2022,regular,8,AFCA Division III Coaches Poll,,23,2723,Wisconsin River Falls,Wisconsin,0,88
+2022,regular,8,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,1,1075
+2022,regular,8,AFCA Division III Coaches Poll,,17,2102,Carnegie Mellon,Presidents',0,396
+2022,regular,8,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,880
+2022,regular,8,AFCA Division III Coaches Poll,,25,452,Endicott,Commonwealth Coast,0,59
+2022,regular,8,AFCA Division III Coaches Poll,,19,216,Susquehanna,Centennial,0,366
+2022,regular,8,AFCA Division III Coaches Poll,,24,2419,Mount St Joseph,Heartland,0,72
+2022,regular,8,AFCA Division III Coaches Poll,,10,2808,Delaware Valley,Mid Atlantic,0,707
+2022,regular,8,AFCA Division III Coaches Poll,,14,2802,Bethel (MN),Minnesota,0,557
+2022,regular,8,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,845
+2022,regular,8,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,1,965
+2022,regular,8,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,4,1126
+2022,regular,8,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,476
+2022,regular,8,AFCA Division III Coaches Poll,,21,143,Washington St. Louis,CCIW,0,231
+2022,regular,8,AFCA Division III Coaches Poll,,13,175,Ithaca,Liberty League,0,642
+2022,regular,8,AFCA Division III Coaches Poll,,11,2782,SUNY Cortland,Empire 8,0,672
+2022,regular,8,AFCA Division III Coaches Poll,,15,2685,Wartburg,American Rivers,0,499
+2022,regular,8,AFCA Division III Coaches Poll,,12,2810,Hardin Simmons,American Southwest,0,671
+2022,regular,8,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,1027
+2022,regular,8,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,40,1165
+2022,regular,8,AFCA Division III Coaches Poll,,20,396,Wheaton (IL),CCIW,0,258
+2022,regular,8,AFCA Division III Coaches Poll,,18,2790,Albion,Michigan,0,379
+2022,regular,8,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,915
+2022,regular,8,AFCA Division III Coaches Poll,,22,2938,Huntingdon,USA South,0,180
+2022,regular,8,AFCA Division III Coaches Poll,,9,2740,Wisconsin La Crosse,Wisconsin,0,751
+2022,regular,8,AFCA Division III Coaches Poll,,23,2723,Wisconsin River Falls,Wisconsin,0,88
+2022,regular,8,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,1,1075
+2022,regular,8,AFCA Division III Coaches Poll,,17,2102,Carnegie Mellon,Presidents',0,396
+2022,regular,8,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,880
+2022,regular,8,AFCA Division III Coaches Poll,,25,452,Endicott,Commonwealth Coast,0,59
+2022,regular,8,AFCA Division III Coaches Poll,,19,216,Susquehanna,Centennial,0,366
+2022,regular,8,AFCA Division III Coaches Poll,,24,2419,Mount St Joseph,Heartland,0,72
+2022,regular,8,AFCA Division III Coaches Poll,,10,2808,Delaware Valley,Mid Atlantic,0,707
+2022,regular,8,AFCA Division III Coaches Poll,,14,2802,Bethel (MN),Minnesota,0,557
+2022,regular,8,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,845
+2022,regular,8,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,1,965
+2022,regular,8,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,4,1126
+2022,regular,8,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,476
+2022,regular,7,FCS Coaches Poll,,24,2046,Austin Peay,Atlantic Sun,0,34
+2022,regular,7,FCS Coaches Poll,,7,2296,Jackson State,SWAC,0,470
+2022,regular,7,FCS Coaches Poll,,17,2230,Fordham,Patriot,0,240
+2022,regular,7,FCS Coaches Poll,,8,107,Holy Cross,Patriot,0,440
+2022,regular,7,FCS Coaches Poll,,12,48,Delaware,CAA,0,352
+2022,regular,7,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,23,645
+2022,regular,7,FCS Coaches Poll,,19,79,Southern Illinois,MVFC,0,177
+2022,regular,7,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,0,598
+2022,regular,7,FCS Coaches Poll,,11,2382,Mercer,Southern,0,382
+2022,regular,7,FCS Coaches Poll,,10,2916,Incarnate Word,Southland,0,406
+2022,regular,7,FCS Coaches Poll,,15,2535,Samford,Southern,0,285
+2022,regular,7,FCS Coaches Poll,,5,16,Sacramento State,Big Sky,0,546
+2022,regular,7,FCS Coaches Poll,,9,236,Chattanooga,Southern,0,412
+2022,regular,7,FCS Coaches Poll,,18,2210,Elon,CAA,0,233
+2022,regular,7,FCS Coaches Poll,,2,149,Montana,Big Sky,3,623
+2022,regular,7,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,552
+2022,regular,7,FCS Coaches Poll,,23,163,Princeton,Ivy,0,57
+2022,regular,7,FCS Coaches Poll,,22,227,Rhode Island,CAA,0,131
+2022,regular,7,FCS Coaches Poll,,25,257,Richmond,CAA,0,24
+2022,regular,7,FCS Coaches Poll,,21,2546,Southeast Missouri State,OVC,0,133
+2022,regular,7,FCS Coaches Poll,,20,2617,Stephen F. Austin,Western Athletic,0,143
+2022,regular,7,FCS Coaches Poll,,14,2630,UT Martin,OVC,0,302
+2022,regular,7,FCS Coaches Poll,,16,222,Villanova,CAA,0,268
+2022,regular,7,FCS Coaches Poll,,6,2692,Weber State,Big Sky,0,512
+2022,regular,7,FCS Coaches Poll,,13,2729,William & Mary,CAA,0,322
+2022,regular,7,AP Top 25,,1,61,Georgia,SEC,32,1535
+2022,regular,7,AP Top 25,,6,2633,Tennessee,SEC,0,1232
+2022,regular,7,AP Top 25,,22,96,Kentucky,SEC,0,150
+2022,regular,7,AP Top 25,,8,197,Oklahoma State,Big 12,0,1150
+2022,regular,7,AP Top 25,,17,2306,Kansas State,Big 12,0,559
+2022,regular,7,AP Top 25,,19,2305,Kansas,Big 12,0,330
+2022,regular,7,AP Top 25,,13,2628,TCU,Big 12,0,819
+2022,regular,7,AP Top 25,,25,256,James Madison,Sun Belt,0,105
+2022,regular,7,AP Top 25,,7,30,USC,Pac-12,0,1214
+2022,regular,7,AP Top 25,,11,26,UCLA,Pac-12,0,907
+2022,regular,7,AP Top 25,,3,333,Alabama,SEC,11,1489
+2022,regular,7,AP Top 25,,9,145,Ole Miss,SEC,0,1061
+2022,regular,7,AP Top 25,,16,344,Mississippi State,SEC,0,589
+2022,regular,7,AP Top 25,,12,2483,Oregon,Pac-12,0,893
+2022,regular,7,AP Top 25,,20,254,Utah,Pac-12,0,328
+2022,regular,7,AP Top 25,,2,194,Ohio State,Big Ten,20,1507
+2022,regular,7,AP Top 25,,5,130,Michigan,Big Ten,0,1319
+2022,regular,7,AP Top 25,,10,213,Penn State,Big Ten,0,974
+2022,regular,7,AP Top 25,,24,356,Illinois,Big Ten,0,117
+2022,regular,7,AP Top 25,,22,251,Texas,Big 12,0,150
+2022,regular,7,AP Top 25,,21,2132,Cincinnati,American Athletic,0,257
+2022,regular,7,AP Top 25,,4,228,Clemson,ACC,0,1348
+2022,regular,7,AP Top 25,,15,152,NC State,ACC,0,746
+2022,regular,7,AP Top 25,,14,154,Wake Forest,ACC,0,748
+2022,regular,7,AP Top 25,,18,183,Syracuse,ACC,0,393
+2022,regular,7,Coaches Poll,,2,61,Georgia,SEC,18,1516
+2022,regular,7,Coaches Poll,,8,2633,Tennessee,SEC,0,1168
+2022,regular,7,Coaches Poll,,22,96,Kentucky,SEC,0,219
+2022,regular,7,Coaches Poll,,7,197,Oklahoma State,Big 12,0,1197
+2022,regular,7,Coaches Poll,,16,2306,Kansas State,Big 12,0,539
+2022,regular,7,Coaches Poll,,23,239,Baylor,Big 12,0,210
+2022,regular,7,Coaches Poll,,20,2305,Kansas,Big 12,0,290
+2022,regular,7,Coaches Poll,,15,2628,TCU,Big 12,0,765
+2022,regular,7,Coaches Poll,,6,30,USC,Pac-12,0,1219
+2022,regular,7,Coaches Poll,,12,26,UCLA,Pac-12,0,815
+2022,regular,7,Coaches Poll,,1,333,Alabama,SEC,35,1540
+2022,regular,7,Coaches Poll,,9,145,Ole Miss,SEC,0,1075
+2022,regular,7,Coaches Poll,,17,344,Mississippi State,SEC,0,533
+2022,regular,7,Coaches Poll,,11,2483,Oregon,Pac-12,0,885
+2022,regular,7,Coaches Poll,,19,254,Utah,Pac-12,0,364
+2022,regular,7,Coaches Poll,,3,194,Ohio State,Big Ten,10,1477
+2022,regular,7,Coaches Poll,,4,130,Michigan,Big Ten,0,1354
+2022,regular,7,Coaches Poll,,10,213,Penn State,Big Ten,0,992
+2022,regular,7,Coaches Poll,,24,251,Texas,Big 12,0,155
+2022,regular,7,Coaches Poll,,21,2132,Cincinnati,American Athletic,0,248
+2022,regular,7,Coaches Poll,,5,228,Clemson,ACC,0,1328
+2022,regular,7,Coaches Poll,,13,152,NC State,ACC,0,808
+2022,regular,7,Coaches Poll,,14,154,Wake Forest,ACC,0,776
+2022,regular,7,Coaches Poll,,25,153,North Carolina,ACC,0,99
+2022,regular,7,Coaches Poll,,18,183,Syracuse,ACC,0,424
+2022,regular,5,FCS Coaches Poll,,16,2046,Austin Peay,Atlantic Sun,0,215
+2022,regular,5,FCS Coaches Poll,,8,2296,Jackson State,SWAC,0,490
+2022,regular,5,FCS Coaches Poll,,20,2230,Fordham,Patriot,0,175
+2022,regular,5,FCS Coaches Poll,,11,107,Holy Cross,Patriot,0,408
+2022,regular,5,FCS Coaches Poll,,6,48,Delaware,CAA,0,555
+2022,regular,5,FCS Coaches Poll,,9,2623,Missouri State,MVFC,0,432
+2022,regular,5,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,24,694
+2022,regular,5,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,0,646
+2022,regular,5,FCS Coaches Poll,,13,2382,Mercer,Southern,0,339
+2022,regular,5,FCS Coaches Poll,,12,2916,Incarnate Word,Southland,0,375
+2022,regular,5,FCS Coaches Poll,,19,2535,Samford,Southern,0,181
+2022,regular,5,FCS Coaches Poll,,24,2545,SE Louisiana,Southland,0,78
+2022,regular,5,FCS Coaches Poll,,5,16,Sacramento State,Big Sky,0,584
+2022,regular,5,FCS Coaches Poll,,10,236,Chattanooga,Southern,0,431
+2022,regular,5,FCS Coaches Poll,,18,331,Eastern Washington,Big Sky,0,184
+2022,regular,5,FCS Coaches Poll,,23,2210,Elon,CAA,0,106
+2022,regular,5,FCS Coaches Poll,,2,149,Montana,Big Sky,4,672
+2022,regular,5,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,592
+2022,regular,5,FCS Coaches Poll,,25,227,Rhode Island,CAA,0,71
+2022,regular,5,FCS Coaches Poll,,22,257,Richmond,CAA,0,155
+2022,regular,5,FCS Coaches Poll,,14,2617,Stephen F. Austin,Western Athletic,0,244
+2022,regular,5,FCS Coaches Poll,,17,2630,UT Martin,OVC,0,213
+2022,regular,5,FCS Coaches Poll,,15,222,Villanova,CAA,0,221
+2022,regular,5,FCS Coaches Poll,,7,2692,Weber State,Big Sky,0,498
+2022,regular,5,FCS Coaches Poll,,21,2729,William & Mary,CAA,0,168
+2022,regular,5,AP Top 25,,1,61,Georgia,SEC,55,1565
+2022,regular,5,AP Top 25,,8,2633,Tennessee,SEC,0,1119
+2022,regular,5,AP Top 25,,7,96,Kentucky,SEC,0,1127
+2022,regular,5,AP Top 25,,9,197,Oklahoma State,Big 12,0,1081
+2022,regular,5,AP Top 25,,25,2306,Kansas State,Big 12,0,166
+2022,regular,5,AP Top 25,,16,239,Baylor,Big 12,0,550
+2022,regular,5,AP Top 25,,19,252,BYU,FBS Independents,0,482
+2022,regular,5,AP Top 25,,6,30,USC,Pac-12,0,1236
+2022,regular,5,AP Top 25,,2,333,Alabama,SEC,4,1487
+2022,regular,5,AP Top 25,,14,145,Ole Miss,SEC,0,691
+2022,regular,5,AP Top 25,,20,8,Arkansas,SEC,0,457
+2022,regular,5,AP Top 25,,13,2483,Oregon,Pac-12,0,727
+2022,regular,5,AP Top 25,,15,264,Washington,Pac-12,0,657
+2022,regular,5,AP Top 25,,12,254,Utah,Pac-12,0,760
+2022,regular,5,AP Top 25,,17,245,Texas A&M,SEC,0,543
+2022,regular,5,AP Top 25,,3,194,Ohio State,Big Ten,4,1483
+2022,regular,5,AP Top 25,,4,130,Michigan,Big Ten,0,1354
+2022,regular,5,AP Top 25,,11,213,Penn State,Big Ten,0,876
+2022,regular,5,AP Top 25,,21,135,Minnesota,Big Ten,0,288
+2022,regular,5,AP Top 25,,18,201,Oklahoma,Big 12,0,529
+2022,regular,5,AP Top 25,,23,52,Florida State,ACC,0,244
+2022,regular,5,AP Top 25,,5,228,Clemson,ACC,0,1311
+2022,regular,5,AP Top 25,,10,152,NC State,ACC,0,920
+2022,regular,5,AP Top 25,,22,154,Wake Forest,ACC,0,265
+2022,regular,5,AP Top 25,,24,221,Pittsburgh,ACC,0,209
+2022,regular,5,Coaches Poll,,1,61,Georgia,SEC,34,1563
+2022,regular,5,Coaches Poll,,9,2633,Tennessee,SEC,0,1077
+2022,regular,5,Coaches Poll,,8,96,Kentucky,SEC,0,1136
+2022,regular,5,Coaches Poll,,7,197,Oklahoma State,Big 12,0,1176
+2022,regular,5,Coaches Poll,,14,239,Baylor,Big 12,0,638
+2022,regular,5,Coaches Poll,,20,252,BYU,FBS Independents,0,359
+2022,regular,5,Coaches Poll,,6,30,USC,Pac-12,0,1226
+2022,regular,5,Coaches Poll,,2,333,Alabama,SEC,26,1558
+2022,regular,5,Coaches Poll,,11,145,Ole Miss,SEC,0,864
+2022,regular,5,Coaches Poll,,19,8,Arkansas,SEC,0,509
+2022,regular,5,Coaches Poll,,15,2483,Oregon,Pac-12,0,622
+2022,regular,5,Coaches Poll,,18,264,Washington,Pac-12,0,539
+2022,regular,5,Coaches Poll,,13,254,Utah,Pac-12,0,822
+2022,regular,5,Coaches Poll,,17,245,Texas A&M,SEC,0,574
+2022,regular,5,Coaches Poll,,3,194,Ohio State,Big Ten,4,1486
+2022,regular,5,Coaches Poll,,4,130,Michigan,Big Ten,0,1379
+2022,regular,5,Coaches Poll,,12,213,Penn State,Big Ten,0,824
+2022,regular,5,Coaches Poll,,23,135,Minnesota,Big Ten,0,238
+2022,regular,5,Coaches Poll,,16,201,Oklahoma,Big 12,0,601
+2022,regular,5,Coaches Poll,,22,52,Florida State,ACC,0,252
+2022,regular,5,Coaches Poll,,5,228,Clemson,ACC,0,1339
+2022,regular,5,Coaches Poll,,10,152,NC State,ACC,0,1015
+2022,regular,5,Coaches Poll,,21,154,Wake Forest,ACC,0,352
+2022,regular,5,Coaches Poll,,25,183,Syracuse,ACC,0,74
+2022,regular,5,Coaches Poll,,24,221,Pittsburgh,ACC,0,223
+2022,regular,5,AFCA Division II Coaches Poll,,11,2043,Augustana (SD),Northern Sun,0,402
+2022,regular,5,AFCA Division II Coaches Poll,,20,2676,Virginia Union,CIAA,0,172
+2022,regular,5,AFCA Division II Coaches Poll,,4,2974,Shepherd,Pennsylvania State Athletic,0,649
+2022,regular,5,AFCA Division II Coaches Poll,,8,215,Slippery Rock,Pennsylvania State Athletic,0,526
+2022,regular,5,AFCA Division II Coaches Poll,,21,2013,Albany State,SIAC,0,171
+2022,regular,5,AFCA Division II Coaches Poll,,9,308,Ashland,Great Midwest Athletic,0,477
+2022,regular,5,AFCA Division II Coaches Poll,,19,2331,Lenoir Rhyne,South Atlantic,0,244
+2022,regular,5,AFCA Division II Coaches Poll,,7,2444,Newberry,South Atlantic,0,553
+2022,regular,5,AFCA Division II Coaches Poll,,22,2146,Colorado School of Mines,Rocky Mountain,0,163
+2022,regular,5,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,29,749
+2022,regular,5,AFCA Division II Coaches Poll,,2,125,Grand Valley State,GLIAC,1,719
+2022,regular,5,AFCA Division II Coaches Poll,,17,129,Saginaw Valley State,GLIAC,0,258
+2022,regular,5,AFCA Division II Coaches Poll,,16,2264,Harding,Great American,0,310
+2022,regular,5,AFCA Division II Coaches Poll,,6,2888,Ouachita Baptist,Great American,0,605
+2022,regular,5,AFCA Division II Coaches Poll,,14,2292,Indianapolis,Great Lakes,0,321
+2022,regular,5,AFCA Division II Coaches Poll,,25,2170,Delta State,Gulf South,0,78
+2022,regular,5,AFCA Division II Coaches Poll,,13,2673,Valdosta State,Gulf South,0,328
+2022,regular,5,AFCA Division II Coaches Poll,,3,2025,Angelo State,Lone Star,0,686
+2022,regular,5,AFCA Division II Coaches Poll,,23,2438,Nebraska Kearney,Mid America,0,108
+2022,regular,5,AFCA Division II Coaches Poll,,12,138,Northwest Missouri State,Mid America,0,384
+2022,regular,5,AFCA Division II Coaches Poll,,10,90,Pittsburg State,Mid America,0,421
+2022,regular,5,AFCA Division II Coaches Poll,,18,587,Notre Dame College,Mountain East,0,245
+2022,regular,5,AFCA Division II Coaches Poll,,24,2441,New Haven,Northeast 10,0,80
+2022,regular,5,AFCA Division II Coaches Poll,,14,110242,West Florida,Gulf South,0,321
+2022,regular,5,AFCA Division II Coaches Poll,,5,2698,West Georgia,Gulf South,0,623
+2022,regular,5,AFCA Division III Coaches Poll,,12,175,Ithaca,Liberty League,0,623
+2022,regular,5,AFCA Division III Coaches Poll,,11,2782,SUNY Cortland,Empire 8,0,662
+2022,regular,5,AFCA Division III Coaches Poll,,24,2964,Central College,American Rivers,0,77
+2022,regular,5,AFCA Division III Coaches Poll,,22,2685,Wartburg,American Rivers,0,232
+2022,regular,5,AFCA Division III Coaches Poll,,14,2810,Hardin Simmons,American Southwest,0,544
+2022,regular,5,AFCA Division III Coaches Poll,,3,2371,Mary Hardin Baylor,American Southwest,1,1024
+2022,regular,5,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,40,1167
+2022,regular,5,AFCA Division III Coaches Poll,,13,396,Wheaton (IL),CCIW,0,566
+2022,regular,5,AFCA Division III Coaches Poll,,20,2790,Albion,Michigan,0,316
+2022,regular,5,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,924
+2022,regular,5,AFCA Division III Coaches Poll,,8,2740,Wisconsin La Crosse,Wisconsin,0,833
+2022,regular,5,AFCA Division III Coaches Poll,,15,271,Wisconsin Oshkosh,Wisconsin,0,488
+2022,regular,5,AFCA Division III Coaches Poll,,17,2723,Wisconsin River Falls,Wisconsin,0,424
+2022,regular,5,AFCA Division III Coaches Poll,,4,2745,Wisconsin Whitewater,Wisconsin,1,1014
+2022,regular,5,AFCA Division III Coaches Poll,,19,2102,Carnegie Mellon,Presidents',0,348
+2022,regular,5,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,861
+2022,regular,5,AFCA Division III Coaches Poll,,21,216,Susquehanna,Centennial,0,296
+2022,regular,5,AFCA Division III Coaches Poll,,10,2808,Delaware Valley,Mid Atlantic,0,705
+2022,regular,5,AFCA Division III Coaches Poll,,25,471,Stevenson,Mid Atlantic,0,57
+2022,regular,5,AFCA Division III Coaches Poll,,18,2802,Bethel (MN),Minnesota,0,405
+2022,regular,5,AFCA Division III Coaches Poll,,9,2600,Saint John's (MN),Minnesota,0,711
+2022,regular,5,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,187
+2022,regular,5,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,0,936
+2022,regular,5,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,5,1129
+2022,regular,5,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,443
+2022,regular,4,FCS Coaches Poll,,23,2046,Austin Peay,Atlantic Sun,0,64
+2022,regular,4,FCS Coaches Poll,,20,2198,Eastern Kentucky,Atlantic Sun,0,130
+2022,regular,4,FCS Coaches Poll,,11,2296,Jackson State,SWAC,0,406
+2022,regular,4,FCS Coaches Poll,,18,2230,Fordham,Patriot,0,150
+2022,regular,4,FCS Coaches Poll,,13,107,Holy Cross,Patriot,0,357
+2022,regular,4,FCS Coaches Poll,,8,48,Delaware,CAA,0,468
+2022,regular,4,FCS Coaches Poll,,4,2623,Missouri State,MVFC,0,512
+2022,regular,4,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,21,642
+2022,regular,4,FCS Coaches Poll,,24,2754,Youngstown State,MVFC,0,51
+2022,regular,4,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,0,595
+2022,regular,4,FCS Coaches Poll,,16,2382,Mercer,Southern,0,174
+2022,regular,4,FCS Coaches Poll,,7,2916,Incarnate Word,Southland,0,500
+2022,regular,4,FCS Coaches Poll,,22,2535,Samford,Southern,0,83
+2022,regular,4,FCS Coaches Poll,,6,16,Sacramento State,Big Sky,0,502
+2022,regular,4,FCS Coaches Poll,,9,236,Chattanooga,Southern,0,461
+2022,regular,4,FCS Coaches Poll,,15,331,Eastern Washington,Big Sky,0,253
+2022,regular,4,FCS Coaches Poll,,2,149,Montana,Big Sky,5,626
+2022,regular,4,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,512
+2022,regular,4,FCS Coaches Poll,,21,227,Rhode Island,CAA,0,121
+2022,regular,4,FCS Coaches Poll,,24,257,Richmond,CAA,0,51
+2022,regular,4,FCS Coaches Poll,,17,2617,Stephen F. Austin,Western Athletic,0,160
+2022,regular,4,FCS Coaches Poll,,19,2630,UT Martin,OVC,0,141
+2022,regular,4,FCS Coaches Poll,,10,222,Villanova,CAA,0,438
+2022,regular,4,FCS Coaches Poll,,12,2692,Weber State,Big Sky,0,367
+2022,regular,4,FCS Coaches Poll,,14,2729,William & Mary,CAA,0,301
+2022,regular,4,AP Top 25,,1,61,Georgia,SEC,59,1569
+2022,regular,4,AP Top 25,,20,57,Florida,SEC,0,360
+2022,regular,4,AP Top 25,,11,2633,Tennessee,SEC,0,866
+2022,regular,4,AP Top 25,,8,96,Kentucky,SEC,0,1096
+2022,regular,4,AP Top 25,,9,197,Oklahoma State,Big 12,0,1071
+2022,regular,4,AP Top 25,,17,239,Baylor,Big 12,0,494
+2022,regular,4,AP Top 25,,19,252,BYU,FBS Independents,0,381
+2022,regular,4,AP Top 25,,7,30,USC,Pac-12,0,1197
+2022,regular,4,AP Top 25,,2,333,Alabama,SEC,3,1492
+2022,regular,4,AP Top 25,,16,145,Ole Miss,SEC,0,585
+2022,regular,4,AP Top 25,,10,8,Arkansas,SEC,0,920
+2022,regular,4,AP Top 25,,15,2483,Oregon,Pac-12,0,593
+2022,regular,4,AP Top 25,,18,264,Washington,Pac-12,0,485
+2022,regular,4,AP Top 25,,13,254,Utah,Pac-12,0,684
+2022,regular,4,AP Top 25,,23,245,Texas A&M,SEC,0,309
+2022,regular,4,AP Top 25,,3,194,Ohio State,Big Ten,1,1473
+2022,regular,4,AP Top 25,,4,130,Michigan,Big Ten,0,1364
+2022,regular,4,AP Top 25,,14,213,Penn State,Big Ten,0,666
+2022,regular,4,AP Top 25,,22,251,Texas,Big 12,0,339
+2022,regular,4,AP Top 25,,6,201,Oklahoma,Big 12,0,1257
+2022,regular,4,AP Top 25,,5,228,Clemson,ACC,0,1268
+2022,regular,4,AP Top 25,,12,152,NC State,ACC,0,781
+2022,regular,4,AP Top 25,,21,154,Wake Forest,ACC,0,345
+2022,regular,4,AP Top 25,,25,2390,Miami,ACC,0,123
+2022,regular,4,AP Top 25,,24,221,Pittsburgh,ACC,0,181
+2022,regular,4,Coaches Poll,,1,61,Georgia,SEC,40,1594
+2022,regular,4,Coaches Poll,,22,57,Florida,SEC,0,297
+2022,regular,4,Coaches Poll,,12,2633,Tennessee,SEC,0,826
+2022,regular,4,Coaches Poll,,9,96,Kentucky,SEC,0,1063
+2022,regular,4,Coaches Poll,,8,197,Oklahoma State,Big 12,0,1161
+2022,regular,4,Coaches Poll,,17,239,Baylor,Big 12,0,507
+2022,regular,4,Coaches Poll,,23,252,BYU,FBS Independents,0,253
+2022,regular,4,Coaches Poll,,7,30,USC,Pac-12,0,1183
+2022,regular,4,Coaches Poll,,2,333,Alabama,SEC,24,1580
+2022,regular,4,Coaches Poll,,13,145,Ole Miss,SEC,0,734
+2022,regular,4,Coaches Poll,,10,8,Arkansas,SEC,0,934
+2022,regular,4,Coaches Poll,,18,2483,Oregon,Pac-12,0,468
+2022,regular,4,Coaches Poll,,24,264,Washington,Pac-12,0,244
+2022,regular,4,Coaches Poll,,14,254,Utah,Pac-12,0,726
+2022,regular,4,Coaches Poll,,20,245,Texas A&M,SEC,0,385
+2022,regular,4,Coaches Poll,,3,194,Ohio State,Big Ten,1,1505
+2022,regular,4,Coaches Poll,,21,127,Michigan State,Big Ten,0,305
+2022,regular,4,Coaches Poll,,4,130,Michigan,Big Ten,0,1379
+2022,regular,4,Coaches Poll,,15,213,Penn State,Big Ten,0,579
+2022,regular,4,Coaches Poll,,19,251,Texas,Big 12,0,438
+2022,regular,4,Coaches Poll,,6,201,Oklahoma,Big 12,0,1281
+2022,regular,4,Coaches Poll,,5,228,Clemson,ACC,0,1362
+2022,regular,4,Coaches Poll,,11,152,NC State,ACC,0,919
+2022,regular,4,Coaches Poll,,16,154,Wake Forest,ACC,0,529
+2022,regular,4,Coaches Poll,,25,2390,Miami,ACC,0,234
+2022,regular,4,AFCA Division II Coaches Poll,,13,2043,Augustana (SD),Northern Sun,0,372
+2022,regular,4,AFCA Division II Coaches Poll,,22,2676,Virginia Union,CIAA,0,125
+2022,regular,4,AFCA Division II Coaches Poll,,5,2974,Shepherd,Pennsylvania State Athletic,0,623
+2022,regular,4,AFCA Division II Coaches Poll,,11,215,Slippery Rock,Pennsylvania State Athletic,0,442
+2022,regular,4,AFCA Division II Coaches Poll,,20,2013,Albany State,SIAC,0,167
+2022,regular,4,AFCA Division II Coaches Poll,,12,308,Ashland,Great Midwest Athletic,0,405
+2022,regular,4,AFCA Division II Coaches Poll,,18,2331,Lenoir Rhyne,South Atlantic,0,229
+2022,regular,4,AFCA Division II Coaches Poll,,10,2444,Newberry,South Atlantic,0,475
+2022,regular,4,AFCA Division II Coaches Poll,,21,2146,Colorado School of Mines,Rocky Mountain,0,134
+2022,regular,4,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,29,748
+2022,regular,4,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,1,693
+2022,regular,4,AFCA Division II Coaches Poll,,19,129,Saginaw Valley State,GLIAC,0,192
+2022,regular,4,AFCA Division II Coaches Poll,,7,2264,Harding,Great American,0,572
+2022,regular,4,AFCA Division II Coaches Poll,,24,2271,Henderson State,Great American,0,87
+2022,regular,4,AFCA Division II Coaches Poll,,9,2888,Ouachita Baptist,Great American,0,490
+2022,regular,4,AFCA Division II Coaches Poll,,16,2292,Indianapolis,Great Lakes,0,250
+2022,regular,4,AFCA Division II Coaches Poll,,15,2673,Valdosta State,Gulf South,0,324
+2022,regular,4,AFCA Division II Coaches Poll,,4,2025,Angelo State,Lone Star,0,628
+2022,regular,4,AFCA Division II Coaches Poll,,25,2438,Nebraska Kearney,Mid America,0,59
+2022,regular,4,AFCA Division II Coaches Poll,,2,138,Northwest Missouri State,Mid America,0,714
+2022,regular,4,AFCA Division II Coaches Poll,,14,90,Pittsburg State,Mid America,0,342
+2022,regular,4,AFCA Division II Coaches Poll,,17,587,Notre Dame College,Mountain East,0,231
+2022,regular,4,AFCA Division II Coaches Poll,,23,2441,New Haven,Northeast 10,0,88
+2022,regular,4,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,607
+2022,regular,4,AFCA Division II Coaches Poll,,8,2698,West Georgia,Gulf South,0,528
+2022,regular,4,AFCA Division III Coaches Poll,,13,175,Ithaca,Liberty League,0,580
+2022,regular,4,AFCA Division III Coaches Poll,,12,2782,SUNY Cortland,Empire 8,0,643
+2022,regular,4,AFCA Division III Coaches Poll,,25,2964,Central College,American Rivers,0,122
+2022,regular,4,AFCA Division III Coaches Poll,,23,2685,Wartburg,American Rivers,0,196
+2022,regular,4,AFCA Division III Coaches Poll,,6,2810,Hardin Simmons,American Southwest,1,901
+2022,regular,4,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,951
+2022,regular,4,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,34,1149
+2022,regular,4,AFCA Division III Coaches Poll,,14,396,Wheaton (IL),CCIW,0,499
+2022,regular,4,AFCA Division III Coaches Poll,,20,2790,Albion,Michigan,0,244
+2022,regular,4,AFCA Division III Coaches Poll,,8,386,Trinity (TX),Southern Athletic,0,819
+2022,regular,4,AFCA Division III Coaches Poll,,10,2740,Wisconsin La Crosse,Wisconsin,0,781
+2022,regular,4,AFCA Division III Coaches Poll,,16,271,Wisconsin Oshkosh,Wisconsin,0,358
+2022,regular,4,AFCA Division III Coaches Poll,,17,2723,Wisconsin River Falls,Wisconsin,0,312
+2022,regular,4,AFCA Division III Coaches Poll,,5,2745,Wisconsin Whitewater,Wisconsin,0,941
+2022,regular,4,AFCA Division III Coaches Poll,,19,2102,Carnegie Mellon,Presidents',0,253
+2022,regular,4,AFCA Division III Coaches Poll,,9,118,Johns Hopkins,Centennial,0,817
+2022,regular,4,AFCA Division III Coaches Poll,,21,216,Susquehanna,Centennial,0,229
+2022,regular,4,AFCA Division III Coaches Poll,,24,237,Union,Liberty League,0,158
+2022,regular,4,AFCA Division III Coaches Poll,,11,2808,Delaware Valley,Mid Atlantic,0,645
+2022,regular,4,AFCA Division III Coaches Poll,,2,2600,Saint John's (MN),Minnesota,9,1107
+2022,regular,4,AFCA Division III Coaches Poll,,22,83,DePauw,North Coast,0,202
+2022,regular,4,AFCA Division III Coaches Poll,,7,203,Linfield,Northwest,0,827
+2022,regular,4,AFCA Division III Coaches Poll,,18,191,Heidelberg,Ohio,0,308
+2022,regular,4,AFCA Division III Coaches Poll,,3,426,Mount Union,Ohio,2,1085
+2022,regular,4,AFCA Division III Coaches Poll,,15,2516,Randolph Macon,Old Dominion,0,375
+2022,regular,3,FCS Coaches Poll,,24,2198,Eastern Kentucky,Atlantic Sun,0,55
+2022,regular,3,FCS Coaches Poll,,22,338,Kennesaw State,Atlantic Sun,0,57
+2022,regular,3,FCS Coaches Poll,,11,2296,Jackson State,SWAC,0,367
+2022,regular,3,FCS Coaches Poll,,21,2230,Fordham,Patriot,0,60
+2022,regular,3,FCS Coaches Poll,,12,107,Holy Cross,Patriot,0,363
+2022,regular,3,FCS Coaches Poll,,10,48,Delaware,CAA,0,415
+2022,regular,3,FCS Coaches Poll,,6,2623,Missouri State,MVFC,0,528
+2022,regular,3,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,26,674
+2022,regular,3,FCS Coaches Poll,,23,2754,Youngstown State,MVFC,0,56
+2022,regular,3,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,0,617
+2022,regular,3,FCS Coaches Poll,,19,2193,East Tennessee State,Southern,0,210
+2022,regular,3,FCS Coaches Poll,,20,2382,Mercer,Southern,0,129
+2022,regular,3,FCS Coaches Poll,,8,2916,Incarnate Word,Southland,0,487
+2022,regular,3,FCS Coaches Poll,,25,2535,Samford,Southern,0,46
+2022,regular,3,FCS Coaches Poll,,7,16,Sacramento State,Big Sky,0,489
+2022,regular,3,FCS Coaches Poll,,9,236,Chattanooga,Southern,0,456
+2022,regular,3,FCS Coaches Poll,,15,331,Eastern Washington,Big Sky,0,262
+2022,regular,3,FCS Coaches Poll,,2,149,Montana,Big Sky,1,642
+2022,regular,3,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,599
+2022,regular,3,FCS Coaches Poll,,14,227,Rhode Island,CAA,0,272
+2022,regular,3,FCS Coaches Poll,,16,2617,Stephen F. Austin,Western Athletic,0,233
+2022,regular,3,FCS Coaches Poll,,18,2630,UT Martin,OVC,0,218
+2022,regular,3,FCS Coaches Poll,,5,222,Villanova,CAA,0,557
+2022,regular,3,FCS Coaches Poll,,13,2692,Weber State,Big Sky,0,355
+2022,regular,3,FCS Coaches Poll,,17,2729,William & Mary,CAA,0,227
+2022,regular,3,AP Top 25,,1,61,Georgia,SEC,53,1561
+2022,regular,3,AP Top 25,,18,57,Florida,SEC,0,484
+2022,regular,3,AP Top 25,,15,2633,Tennessee,SEC,0,658
+2022,regular,3,AP Top 25,,9,96,Kentucky,SEC,0,992
+2022,regular,3,AP Top 25,,8,197,Oklahoma State,Big 12,0,1004
+2022,regular,3,AP Top 25,,17,239,Baylor,Big 12,0,562
+2022,regular,3,AP Top 25,,12,252,BYU,FBS Independents,0,880
+2022,regular,3,AP Top 25,,7,30,USC,Pac-12,0,1139
+2022,regular,3,AP Top 25,,2,333,Alabama,SEC,9,1496
+2022,regular,3,AP Top 25,,20,145,Ole Miss,SEC,0,411
+2022,regular,3,AP Top 25,,10,8,Arkansas,SEC,0,938
+2022,regular,3,AP Top 25,,25,2483,Oregon,Pac-12,0,89
+2022,regular,3,AP Top 25,,14,254,Utah,Pac-12,0,673
+2022,regular,3,AP Top 25,,24,245,Texas A&M,SEC,0,145
+2022,regular,3,AP Top 25,,3,194,Ohio State,Big Ten,1,1475
+2022,regular,3,AP Top 25,,11,127,Michigan State,Big Ten,0,902
+2022,regular,3,AP Top 25,,4,130,Michigan,Big Ten,0,1359
+2022,regular,3,AP Top 25,,22,213,Penn State,Big Ten,0,271
+2022,regular,3,AP Top 25,,21,251,Texas,Big 12,0,276
+2022,regular,3,AP Top 25,,6,201,Oklahoma,Big 12,0,1209
+2022,regular,3,AP Top 25,,5,228,Clemson,ACC,0,1285
+2022,regular,3,AP Top 25,,16,152,NC State,ACC,0,623
+2022,regular,3,AP Top 25,,19,154,Wake Forest,ACC,0,449
+2022,regular,3,AP Top 25,,13,2390,Miami,ACC,0,772
+2022,regular,3,AP Top 25,,23,221,Pittsburgh,ACC,0,160
+2022,regular,3,Coaches Poll,,2,61,Georgia,SEC,25,1574
+2022,regular,3,Coaches Poll,,21,57,Florida,SEC,0,297
+2022,regular,3,Coaches Poll,,16,2633,Tennessee,SEC,0,556
+2022,regular,3,Coaches Poll,,10,96,Kentucky,SEC,0,901
+2022,regular,3,Coaches Poll,,7,197,Oklahoma State,Big 12,0,1137
+2022,regular,3,Coaches Poll,,19,239,Baylor,Big 12,0,531
+2022,regular,3,Coaches Poll,,14,252,BYU,FBS Independents,0,739
+2022,regular,3,Coaches Poll,,8,30,USC,Pac-12,0,1133
+2022,regular,3,Coaches Poll,,1,333,Alabama,SEC,39,1592
+2022,regular,3,Coaches Poll,,17,145,Ole Miss,SEC,0,552
+2022,regular,3,Coaches Poll,,11,8,Arkansas,SEC,0,857
+2022,regular,3,Coaches Poll,,24,2483,Oregon,Pac-12,0,197
+2022,regular,3,Coaches Poll,,15,254,Utah,Pac-12,0,673
+2022,regular,3,Coaches Poll,,22,245,Texas A&M,SEC,0,285
+2022,regular,3,Coaches Poll,,3,194,Ohio State,Big Ten,1,1514
+2022,regular,3,Coaches Poll,,9,127,Michigan State,Big Ten,0,1026
+2022,regular,3,Coaches Poll,,5,130,Michigan,Big Ten,0,1370
+2022,regular,3,Coaches Poll,,23,213,Penn State,Big Ten,0,279
+2022,regular,3,Coaches Poll,,20,251,Texas,Big 12,0,306
+2022,regular,3,Coaches Poll,,6,201,Oklahoma,Big 12,0,1253
+2022,regular,3,Coaches Poll,,4,228,Clemson,ACC,0,1387
+2022,regular,3,Coaches Poll,,12,152,NC State,ACC,0,816
+2022,regular,3,Coaches Poll,,18,154,Wake Forest,ACC,0,540
+2022,regular,3,Coaches Poll,,13,2390,Miami,ACC,0,805
+2022,regular,3,Coaches Poll,,25,221,Pittsburgh,ACC,0,157
+2022,regular,3,AFCA Division II Coaches Poll,,13,2043,Augustana (SD),Northern Sun,0,341
+2022,regular,3,AFCA Division II Coaches Poll,,24,2364,Minnesota State,Northern Sun,0,119
+2022,regular,3,AFCA Division II Coaches Poll,,20,2075,Bowie State,CIAA,0,132
+2022,regular,3,AFCA Division II Coaches Poll,,4,2974,Shepherd,Pennsylvania State Athletic,0,645
+2022,regular,3,AFCA Division II Coaches Poll,,11,215,Slippery Rock,Pennsylvania State Athletic,0,412
+2022,regular,3,AFCA Division II Coaches Poll,,21,2013,Albany State,SIAC,0,121
+2022,regular,3,AFCA Division II Coaches Poll,,12,308,Ashland,Great Midwest Athletic,0,370
+2022,regular,3,AFCA Division II Coaches Poll,,18,2331,Lenoir Rhyne,South Atlantic,0,144
+2022,regular,3,AFCA Division II Coaches Poll,,9,2444,Newberry,South Atlantic,0,471
+2022,regular,3,AFCA Division II Coaches Poll,,21,2146,Colorado School of Mines,Rocky Mountain,0,121
+2022,regular,3,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,29,749
+2022,regular,3,AFCA Division II Coaches Poll,,3,125,Grand Valley State,GLIAC,1,692
+2022,regular,3,AFCA Division II Coaches Poll,,23,129,Saginaw Valley State,GLIAC,0,120
+2022,regular,3,AFCA Division II Coaches Poll,,7,2264,Harding,Great American,0,567
+2022,regular,3,AFCA Division II Coaches Poll,,10,2888,Ouachita Baptist,Great American,0,468
+2022,regular,3,AFCA Division II Coaches Poll,,19,2292,Indianapolis,Great Lakes,0,140
+2022,regular,3,AFCA Division II Coaches Poll,,15,2673,Valdosta State,Gulf South,0,281
+2022,regular,3,AFCA Division II Coaches Poll,,5,2025,Angelo State,Lone Star,0,625
+2022,regular,3,AFCA Division II Coaches Poll,,14,2704,West Texas,Lone Star,0,283
+2022,regular,3,AFCA Division II Coaches Poll,,2,138,Northwest Missouri State,Mid America,0,712
+2022,regular,3,AFCA Division II Coaches Poll,,16,90,Pittsburg State,Mid America,0,204
+2022,regular,3,AFCA Division II Coaches Poll,,17,587,Notre Dame College,Mountain East,0,158
+2022,regular,3,AFCA Division II Coaches Poll,,25,2441,New Haven,Northeast 10,0,114
+2022,regular,3,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,609
+2022,regular,3,AFCA Division II Coaches Poll,,8,2698,West Georgia,Gulf South,0,543
+2022,regular,15,Playoff Committee Rankings,True,1,61,Georgia,SEC,0,0
+2022,regular,15,Playoff Committee Rankings,True,6,2633,Tennessee,SEC,0,0
+2022,regular,15,Playoff Committee Rankings,True,19,2579,South Carolina,SEC,0,0
+2022,regular,15,Playoff Committee Rankings,True,9,2306,Kansas State,Big 12,0,0
+2022,regular,15,Playoff Committee Rankings,True,3,2628,TCU,Big 12,0,0
+2022,regular,15,Playoff Committee Rankings,True,17,99,LSU,SEC,0,0
+2022,regular,15,Playoff Committee Rankings,True,14,204,Oregon State,Pac-12,0,0
+2022,regular,15,Playoff Committee Rankings,True,25,2636,UTSA,Conference USA,0,0
+2022,regular,15,Playoff Committee Rankings,True,10,30,USC,Pac-12,0,0
+2022,regular,15,Playoff Committee Rankings,True,18,26,UCLA,Pac-12,0,0
+2022,regular,15,Playoff Committee Rankings,True,24,2653,Troy,Sun Belt,0,0
+2022,regular,15,Playoff Committee Rankings,True,5,333,Alabama,SEC,0,0
+2022,regular,15,Playoff Committee Rankings,True,22,344,Mississippi State,SEC,0,0
+2022,regular,15,Playoff Committee Rankings,True,15,2483,Oregon,Pac-12,0,0
+2022,regular,15,Playoff Committee Rankings,True,12,264,Washington,Pac-12,0,0
+2022,regular,15,Playoff Committee Rankings,True,8,254,Utah,Pac-12,0,0
+2022,regular,15,Playoff Committee Rankings,True,4,194,Ohio State,Big Ten,0,0
+2022,regular,15,Playoff Committee Rankings,True,2,130,Michigan,Big Ten,0,0
+2022,regular,15,Playoff Committee Rankings,True,11,213,Penn State,Big Ten,0,0
+2022,regular,15,Playoff Committee Rankings,True,20,251,Texas,Big 12,0,0
+2022,regular,15,Playoff Committee Rankings,True,21,87,Notre Dame,FBS Independents,0,0
+2022,regular,15,Playoff Committee Rankings,True,16,2655,Tulane,American Athletic,0,0
+2022,regular,15,Playoff Committee Rankings,True,13,52,Florida State,ACC,0,0
+2022,regular,15,Playoff Committee Rankings,True,7,228,Clemson,ACC,0,0
+2022,regular,15,Playoff Committee Rankings,True,23,152,NC State,ACC,0,0
+2022,regular,15,Coaches Poll,,1,61,Georgia,SEC,59,1523
+2022,regular,15,Coaches Poll,,6,2633,Tennessee,SEC,0,1116
+2022,regular,15,Coaches Poll,,19,2579,South Carolina,SEC,0,354
+2022,regular,15,Coaches Poll,,9,2306,Kansas State,Big 12,0,1050
+2022,regular,15,Coaches Poll,,4,2628,TCU,Big 12,0,1353
+2022,regular,15,Coaches Poll,,15,99,LSU,SEC,0,635
+2022,regular,15,Coaches Poll,,16,204,Oregon State,Pac-12,0,629
+2022,regular,15,Coaches Poll,,22,2636,UTSA,Conference USA,0,206
+2022,regular,15,Coaches Poll,,8,30,USC,Pac-12,0,1054
+2022,regular,15,Coaches Poll,,18,26,UCLA,Pac-12,0,541
+2022,regular,15,Coaches Poll,,24,2653,Troy,Sun Belt,0,132
+2022,regular,15,Coaches Poll,,5,333,Alabama,SEC,0,1282
+2022,regular,15,Coaches Poll,,23,344,Mississippi State,SEC,0,139
+2022,regular,15,Coaches Poll,,14,2483,Oregon,Pac-12,0,661
+2022,regular,15,Coaches Poll,,12,264,Washington,Pac-12,0,864
+2022,regular,15,Coaches Poll,,10,254,Utah,Pac-12,0,1044
+2022,regular,15,Coaches Poll,,3,194,Ohio State,Big Ten,0,1359
+2022,regular,15,Coaches Poll,,2,130,Michigan,Big Ten,2,1466
+2022,regular,15,Coaches Poll,,7,213,Penn State,Big Ten,0,1074
+2022,regular,15,Coaches Poll,,21,251,Texas,Big 12,0,300
+2022,regular,15,Coaches Poll,,20,87,Notre Dame,FBS Independents,0,323
+2022,regular,15,Coaches Poll,,17,2655,Tulane,American Athletic,0,591
+2022,regular,15,Coaches Poll,,13,52,Florida State,ACC,0,741
+2022,regular,15,Coaches Poll,,11,228,Clemson,ACC,0,1003
+2022,regular,15,Coaches Poll,,25,153,North Carolina,ACC,0,95
+2022,regular,15,AP Top 25,,1,61,Georgia,SEC,62,1574
+2022,regular,15,AP Top 25,,6,2633,Tennessee,SEC,0,1233
+2022,regular,15,AP Top 25,,20,2579,South Carolina,SEC,0,382
+2022,regular,15,AP Top 25,,11,2306,Kansas State,Big 12,0,1032
+2022,regular,15,AP Top 25,,3,2628,TCU,Big 12,0,1430
+2022,regular,15,AP Top 25,,16,99,LSU,SEC,0,660
+2022,regular,15,AP Top 25,,17,204,Oregon State,Pac-12,0,644
+2022,regular,15,AP Top 25,,22,2636,UTSA,Conference USA,0,227
+2022,regular,15,AP Top 25,,8,30,USC,Pac-12,0,1068
+2022,regular,15,AP Top 25,,18,26,UCLA,Pac-12,0,570
+2022,regular,15,AP Top 25,,23,2653,Troy,Sun Belt,0,158
+2022,regular,15,AP Top 25,,5,333,Alabama,SEC,0,1285
+2022,regular,15,AP Top 25,,24,344,Mississippi State,SEC,0,119
+2022,regular,15,AP Top 25,,15,2483,Oregon,Pac-12,0,670
+2022,regular,15,AP Top 25,,12,264,Washington,Pac-12,0,933
+2022,regular,15,AP Top 25,,7,254,Utah,Pac-12,0,1110
+2022,regular,15,AP Top 25,,4,194,Ohio State,Big Ten,0,1398
+2022,regular,15,AP Top 25,,2,130,Michigan,Big Ten,1,1513
+2022,regular,15,AP Top 25,,9,213,Penn State,Big Ten,0,1063
+2022,regular,15,AP Top 25,,21,251,Texas,Big 12,0,305
+2022,regular,15,AP Top 25,,19,87,Notre Dame,FBS Independents,0,394
+2022,regular,15,AP Top 25,,14,2655,Tulane,American Athletic,0,681
+2022,regular,15,AP Top 25,,13,52,Florida State,ACC,0,708
+2022,regular,15,AP Top 25,,10,228,Clemson,ACC,0,1042
+2022,regular,15,AP Top 25,,25,152,NC State,ACC,0,59
+2022,regular,14,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2022,regular,14,Playoff Committee Rankings,False,7,2633,Tennessee,SEC,0,0
+2022,regular,14,Playoff Committee Rankings,False,19,2579,South Carolina,SEC,0,0
+2022,regular,14,Playoff Committee Rankings,False,10,2306,Kansas State,Big 12,0,0
+2022,regular,14,Playoff Committee Rankings,False,3,2628,TCU,Big 12,0,0
+2022,regular,14,Playoff Committee Rankings,False,14,99,LSU,SEC,0,0
+2022,regular,14,Playoff Committee Rankings,False,15,204,Oregon State,Pac-12,0,0
+2022,regular,14,Playoff Committee Rankings,False,4,30,USC,Pac-12,0,0
+2022,regular,14,Playoff Committee Rankings,False,17,26,UCLA,Pac-12,0,0
+2022,regular,14,Playoff Committee Rankings,False,6,333,Alabama,SEC,0,0
+2022,regular,14,Playoff Committee Rankings,False,24,344,Mississippi State,SEC,0,0
+2022,regular,14,Playoff Committee Rankings,False,16,2483,Oregon,Pac-12,0,0
+2022,regular,14,Playoff Committee Rankings,False,12,264,Washington,Pac-12,0,0
+2022,regular,14,Playoff Committee Rankings,False,11,254,Utah,Pac-12,0,0
+2022,regular,14,Playoff Committee Rankings,False,5,194,Ohio State,Big Ten,0,0
+2022,regular,14,Playoff Committee Rankings,False,2,130,Michigan,Big Ten,0,0
+2022,regular,14,Playoff Committee Rankings,False,8,213,Penn State,Big Ten,0,0
+2022,regular,14,Playoff Committee Rankings,False,20,251,Texas,Big 12,0,0
+2022,regular,14,Playoff Committee Rankings,False,21,87,Notre Dame,FBS Independents,0,0
+2022,regular,14,Playoff Committee Rankings,False,22,2116,UCF,American Athletic,0,0
+2022,regular,14,Playoff Committee Rankings,False,18,2655,Tulane,American Athletic,0,0
+2022,regular,14,Playoff Committee Rankings,False,13,52,Florida State,ACC,0,0
+2022,regular,14,Playoff Committee Rankings,False,9,228,Clemson,ACC,0,0
+2022,regular,14,Playoff Committee Rankings,False,25,152,NC State,ACC,0,0
+2022,regular,14,Playoff Committee Rankings,False,23,153,North Carolina,ACC,0,0
+2022,regular,14,AP Top 25,,1,61,Georgia,SEC,58,1570
+2022,regular,14,AP Top 25,,7,2633,Tennessee,SEC,0,1195
+2022,regular,14,AP Top 25,,20,2579,South Carolina,SEC,0,358
+2022,regular,14,AP Top 25,,13,2306,Kansas State,Big 12,0,815
+2022,regular,14,AP Top 25,,3,2628,TCU,Big 12,0,1449
+2022,regular,14,AP Top 25,,11,99,LSU,SEC,0,874
+2022,regular,14,AP Top 25,,16,204,Oregon State,Pac-12,0,662
+2022,regular,14,AP Top 25,,23,2636,UTSA,Conference USA,0,145
+2022,regular,14,AP Top 25,,4,30,USC,Pac-12,0,1382
+2022,regular,14,AP Top 25,,17,26,UCLA,Pac-12,0,618
+2022,regular,14,AP Top 25,,6,333,Alabama,SEC,0,1243
+2022,regular,14,AP Top 25,,25,344,Mississippi State,SEC,0,99
+2022,regular,14,AP Top 25,,15,2483,Oregon,Pac-12,0,701
+2022,regular,14,AP Top 25,,9,264,Washington,Pac-12,0,1048
+2022,regular,14,AP Top 25,,12,254,Utah,Pac-12,0,849
+2022,regular,14,AP Top 25,,5,194,Ohio State,Big Ten,0,1313
+2022,regular,14,AP Top 25,,2,130,Michigan,Big Ten,5,1516
+2022,regular,14,AP Top 25,,8,213,Penn State,Big Ten,0,1131
+2022,regular,14,AP Top 25,,21,251,Texas,Big 12,0,316
+2022,regular,14,AP Top 25,,19,87,Notre Dame,FBS Independents,0,384
+2022,regular,14,AP Top 25,,22,2116,UCF,American Athletic,0,170
+2022,regular,14,AP Top 25,,18,2655,Tulane,American Athletic,0,551
+2022,regular,14,AP Top 25,,14,52,Florida State,ACC,0,730
+2022,regular,14,AP Top 25,,10,228,Clemson,ACC,0,928
+2022,regular,14,AP Top 25,,24,153,North Carolina,ACC,0,114
+2022,regular,14,Coaches Poll,,1,61,Georgia,SEC,60,1572
+2022,regular,14,Coaches Poll,,8,2633,Tennessee,SEC,0,1143
+2022,regular,14,Coaches Poll,,20,2579,South Carolina,SEC,0,299
+2022,regular,14,Coaches Poll,,10,2306,Kansas State,Big 12,0,930
+2022,regular,14,Coaches Poll,,3,2628,TCU,Big 12,0,1446
+2022,regular,14,Coaches Poll,,13,99,LSU,SEC,0,845
+2022,regular,14,Coaches Poll,,16,204,Oregon State,Pac-12,0,613
+2022,regular,14,Coaches Poll,,24,2636,UTSA,Conference USA,0,127
+2022,regular,14,Coaches Poll,,4,30,USC,Pac-12,0,1381
+2022,regular,14,Coaches Poll,,17,26,UCLA,Pac-12,0,603
+2022,regular,14,Coaches Poll,,6,333,Alabama,SEC,0,1262
+2022,regular,14,Coaches Poll,,25,344,Mississippi State,SEC,0,88
+2022,regular,14,Coaches Poll,,15,2483,Oregon,Pac-12,0,681
+2022,regular,14,Coaches Poll,,9,264,Washington,Pac-12,0,1039
+2022,regular,14,Coaches Poll,,12,254,Utah,Pac-12,0,872
+2022,regular,14,Coaches Poll,,5,194,Ohio State,Big Ten,0,1312
+2022,regular,14,Coaches Poll,,2,130,Michigan,Big Ten,3,1512
+2022,regular,14,Coaches Poll,,7,213,Penn State,Big Ten,0,1153
+2022,regular,14,Coaches Poll,,21,251,Texas,Big 12,0,292
+2022,regular,14,Coaches Poll,,19,87,Notre Dame,FBS Independents,0,340
+2022,regular,14,Coaches Poll,,23,2116,UCF,American Athletic,0,141
+2022,regular,14,Coaches Poll,,18,2655,Tulane,American Athletic,0,558
+2022,regular,14,Coaches Poll,,14,52,Florida State,ACC,0,739
+2022,regular,14,Coaches Poll,,11,228,Clemson,ACC,0,900
+2022,regular,14,Coaches Poll,,22,153,North Carolina,ACC,0,175
+2022,regular,12,Playoff Committee Rankings,False,1,61,Georgia,SEC,0,0
+2022,regular,12,Playoff Committee Rankings,False,5,2633,Tennessee,SEC,0,0
+2022,regular,12,Playoff Committee Rankings,False,22,197,Oklahoma State,Big 12,0,0
+2022,regular,12,Playoff Committee Rankings,False,15,2306,Kansas State,Big 12,0,0
+2022,regular,12,Playoff Committee Rankings,False,4,2628,TCU,Big 12,0,0
+2022,regular,12,Playoff Committee Rankings,False,6,99,LSU,SEC,0,0
+2022,regular,12,Playoff Committee Rankings,False,23,204,Oregon State,Pac-12,0,0
+2022,regular,12,Playoff Committee Rankings,False,7,30,USC,Pac-12,0,0
+2022,regular,12,Playoff Committee Rankings,False,16,26,UCLA,Pac-12,0,0
+2022,regular,12,Playoff Committee Rankings,False,8,333,Alabama,SEC,0,0
+2022,regular,12,Playoff Committee Rankings,False,14,145,Ole Miss,SEC,0,0
+2022,regular,12,Playoff Committee Rankings,False,12,2483,Oregon,Pac-12,0,0
+2022,regular,12,Playoff Committee Rankings,False,17,264,Washington,Pac-12,0,0
+2022,regular,12,Playoff Committee Rankings,False,10,254,Utah,Pac-12,0,0
+2022,regular,12,Playoff Committee Rankings,False,2,194,Ohio State,Big Ten,0,0
+2022,regular,12,Playoff Committee Rankings,False,3,130,Michigan,Big Ten,0,0
+2022,regular,12,Playoff Committee Rankings,False,11,213,Penn State,Big Ten,0,0
+2022,regular,12,Playoff Committee Rankings,False,18,87,Notre Dame,FBS Independents,0,0
+2022,regular,12,Playoff Committee Rankings,False,20,2116,UCF,American Athletic,0,0
+2022,regular,12,Playoff Committee Rankings,False,25,2132,Cincinnati,American Athletic,0,0
+2022,regular,12,Playoff Committee Rankings,False,21,2655,Tulane,American Athletic,0,0
+2022,regular,12,Playoff Committee Rankings,False,19,52,Florida State,ACC,0,0
+2022,regular,12,Playoff Committee Rankings,False,9,228,Clemson,ACC,0,0
+2022,regular,12,Playoff Committee Rankings,False,24,152,NC State,ACC,0,0
+2022,regular,12,Playoff Committee Rankings,False,13,153,North Carolina,ACC,0,0
+2022,regular,12,AP Top 25,,1,61,Georgia,SEC,62,1574
+2022,regular,12,AP Top 25,,5,2633,Tennessee,SEC,0,1341
+2022,regular,12,AP Top 25,,24,197,Oklahoma State,Big 12,0,85
+2022,regular,12,AP Top 25,,19,2306,Kansas State,Big 12,0,468
+2022,regular,12,AP Top 25,,4,2628,TCU,Big 12,0,1374
+2022,regular,12,AP Top 25,,6,99,LSU,SEC,0,1218
+2022,regular,12,AP Top 25,,25,204,Oregon State,Pac-12,0,81
+2022,regular,12,AP Top 25,,7,30,USC,Pac-12,0,1152
+2022,regular,12,AP Top 25,,16,26,UCLA,Pac-12,0,648
+2022,regular,12,AP Top 25,,23,324,Coastal Carolina,Sun Belt,0,143
+2022,regular,12,AP Top 25,,8,333,Alabama,SEC,0,1140
+2022,regular,12,AP Top 25,,14,145,Ole Miss,SEC,0,797
+2022,regular,12,AP Top 25,,12,2483,Oregon,Pac-12,0,856
+2022,regular,12,AP Top 25,,15,264,Washington,Pac-12,0,693
+2022,regular,12,AP Top 25,,10,254,Utah,Pac-12,0,965
+2022,regular,12,AP Top 25,,2,194,Ohio State,Big Ten,1,1501
+2022,regular,12,AP Top 25,,3,130,Michigan,Big Ten,0,1453
+2022,regular,12,AP Top 25,,11,213,Penn State,Big Ten,0,882
+2022,regular,12,AP Top 25,,18,87,Notre Dame,FBS Independents,0,495
+2022,regular,12,AP Top 25,,17,2116,UCF,American Athletic,0,537
+2022,regular,12,AP Top 25,,22,2132,Cincinnati,American Athletic,0,237
+2022,regular,12,AP Top 25,,21,2655,Tulane,American Athletic,0,273
+2022,regular,12,AP Top 25,,20,52,Florida State,ACC,0,386
+2022,regular,12,AP Top 25,,9,228,Clemson,ACC,0,1055
+2022,regular,12,AP Top 25,,13,153,North Carolina,ACC,0,843
+2022,regular,12,Coaches Poll,,1,61,Georgia,SEC,61,1572
+2022,regular,12,Coaches Poll,,5,2633,Tennessee,SEC,0,1332
+2022,regular,12,Coaches Poll,,24,197,Oklahoma State,Big 12,0,115
+2022,regular,12,Coaches Poll,,17,2306,Kansas State,Big 12,0,547
+2022,regular,12,Coaches Poll,,4,2628,TCU,Big 12,0,1377
+2022,regular,12,Coaches Poll,,7,99,LSU,SEC,0,1199
+2022,regular,12,Coaches Poll,,6,30,USC,Pac-12,0,1214
+2022,regular,12,Coaches Poll,,16,26,UCLA,Pac-12,0,572
+2022,regular,12,Coaches Poll,,23,324,Coastal Carolina,Sun Belt,0,179
+2022,regular,12,Coaches Poll,,8,333,Alabama,SEC,0,1122
+2022,regular,12,Coaches Poll,,14,145,Ole Miss,SEC,0,824
+2022,regular,12,Coaches Poll,,13,2483,Oregon,Pac-12,0,828
+2022,regular,12,Coaches Poll,,15,264,Washington,Pac-12,0,670
+2022,regular,12,Coaches Poll,,10,254,Utah,Pac-12,0,961
+2022,regular,12,Coaches Poll,,2,194,Ohio State,Big Ten,1,1509
+2022,regular,12,Coaches Poll,,3,130,Michigan,Big Ten,1,1445
+2022,regular,12,Coaches Poll,,12,213,Penn State,Big Ten,0,859
+2022,regular,12,Coaches Poll,,19,87,Notre Dame,FBS Independents,0,412
+2022,regular,12,Coaches Poll,,18,2116,UCF,American Athletic,0,522
+2022,regular,12,Coaches Poll,,21,2132,Cincinnati,American Athletic,0,236
+2022,regular,12,Coaches Poll,,22,2655,Tulane,American Athletic,0,203
+2022,regular,12,Coaches Poll,,20,52,Florida State,ACC,0,364
+2022,regular,12,Coaches Poll,,9,228,Clemson,ACC,0,1059
+2022,regular,12,Coaches Poll,,25,152,NC State,ACC,0,89
+2022,regular,12,Coaches Poll,,11,153,North Carolina,ACC,0,904
+2022,regular,12,FCS Coaches Poll,,5,2296,Jackson State,SWAC,0,575
+2022,regular,12,FCS Coaches Poll,,14,2230,Fordham,Patriot,0,290
+2022,regular,12,FCS Coaches Poll,,6,107,Holy Cross,Patriot,0,531
+2022,regular,12,FCS Coaches Poll,,19,48,Delaware,CAA,0,165
+2022,regular,12,FCS Coaches Poll,,4,2449,North Dakota State,MVFC,0,602
+2022,regular,12,FCS Coaches Poll,,25,2428,North Carolina Central,MEAC,0,56
+2022,regular,12,FCS Coaches Poll,,23,155,North Dakota,MVFC,0,75
+2022,regular,12,FCS Coaches Poll,,1,2571,South Dakota State,MVFC,23,695
+2022,regular,12,FCS Coaches Poll,,16,2382,Mercer,Southern,0,275
+2022,regular,12,FCS Coaches Poll,,7,2916,Incarnate Word,Southland,0,527
+2022,regular,12,FCS Coaches Poll,,9,2535,Samford,Southern,0,496
+2022,regular,12,FCS Coaches Poll,,2,16,Sacramento State,Big Sky,5,673
+2022,regular,12,FCS Coaches Poll,,17,236,Chattanooga,Southern,0,262
+2022,regular,12,FCS Coaches Poll,,18,2210,Elon,CAA,0,225
+2022,regular,12,FCS Coaches Poll,,24,50,Florida A&M,SWAC,0,67
+2022,regular,12,FCS Coaches Poll,,13,231,Furman,Southern,0,360
+2022,regular,12,FCS Coaches Poll,,12,149,Montana,Big Sky,0,375
+2022,regular,12,FCS Coaches Poll,,3,147,Montana State,Big Sky,0,642
+2022,regular,12,FCS Coaches Poll,,20,160,New Hampshire,CAA,0,147
+2022,regular,12,FCS Coaches Poll,,22,163,Princeton,Ivy,0,86
+2022,regular,12,FCS Coaches Poll,,11,257,Richmond,CAA,0,410
+2022,regular,12,FCS Coaches Poll,,15,2546,Southeast Missouri State,OVC,0,289
+2022,regular,12,FCS Coaches Poll,,21,2900,St. Thomas (MN),Pioneer,0,114
+2022,regular,12,FCS Coaches Poll,,10,2692,Weber State,Big Sky,0,462
+2022,regular,12,FCS Coaches Poll,,8,2729,William & Mary,CAA,0,514
+2022,regular,12,AFCA Division II Coaches Poll,,19,2364,Minnesota State,Northern Sun,0,203
+2022,regular,12,AFCA Division II Coaches Poll,,14,2676,Virginia Union,CIAA,0,366
+2022,regular,12,AFCA Division II Coaches Poll,,21,110254,Davenport,GLIAC,0,123
+2022,regular,12,AFCA Division II Coaches Poll,,11,2974,Shepherd,Pennsylvania State Athletic,0,449
+2022,regular,12,AFCA Division II Coaches Poll,,20,215,Slippery Rock,Pennsylvania State Athletic,0,189
+2022,regular,12,AFCA Division II Coaches Poll,,15,2291,IU Pennsylvania,Pennsylvania State Athletic,0,335
+2022,regular,12,AFCA Division II Coaches Poll,,7,490,Benedict,SIAC,0,566
+2022,regular,12,AFCA Division II Coaches Poll,,12,308,Ashland,Great Midwest Athletic,0,415
+2022,regular,12,AFCA Division II Coaches Poll,,18,2444,Newberry,South Atlantic,0,208
+2022,regular,12,AFCA Division II Coaches Poll,,22,351,Wingate,South Atlantic,0,88
+2022,regular,12,AFCA Division II Coaches Poll,,10,2146,Colorado School of Mines,Rocky Mountain,0,480
+2022,regular,12,AFCA Division II Coaches Poll,,5,2222,Ferris State,GLIAC,0,621
+2022,regular,12,AFCA Division II Coaches Poll,,1,125,Grand Valley State,GLIAC,27,747
+2022,regular,12,AFCA Division II Coaches Poll,,17,2264,Harding,Great American,0,298
+2022,regular,12,AFCA Division II Coaches Poll,,3,2888,Ouachita Baptist,Great American,0,683
+2022,regular,12,AFCA Division II Coaches Poll,,13,2292,Indianapolis,Great Lakes,0,384
+2022,regular,12,AFCA Division II Coaches Poll,,23,2654,Truman State,Great Lakes,0,66
+2022,regular,12,AFCA Division II Coaches Poll,,9,2170,Delta State,Gulf South,0,484
+2022,regular,12,AFCA Division II Coaches Poll,,2,2025,Angelo State,Lone Star,3,719
+2022,regular,12,AFCA Division II Coaches Poll,,24,2214,Emporia State,Mid America,0,40
+2022,regular,12,AFCA Division II Coaches Poll,,8,138,Northwest Missouri State,Mid America,0,491
+2022,regular,12,AFCA Division II Coaches Poll,,4,90,Pittsburg State,Mid America,0,666
+2022,regular,12,AFCA Division II Coaches Poll,,24,587,Notre Dame College,Mountain East,0,40
+2022,regular,12,AFCA Division II Coaches Poll,,6,110242,West Florida,Gulf South,0,584
+2022,regular,12,AFCA Division II Coaches Poll,,16,2698,West Georgia,Gulf South,0,310
+2022,regular,12,AFCA Division III Coaches Poll,,9,175,Ithaca,Liberty League,0,760
+2022,regular,12,AFCA Division III Coaches Poll,,17,2782,SUNY Cortland,Empire 8,0,408
+2022,regular,12,AFCA Division III Coaches Poll,,12,2685,Wartburg,American Rivers,0,666
+2022,regular,12,AFCA Division III Coaches Poll,,10,2810,Hardin Simmons,American Southwest,0,733
+2022,regular,12,AFCA Division III Coaches Poll,,3,2371,Mary Hardin Baylor,American Southwest,1,1068
+2022,regular,12,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,44,1172
+2022,regular,12,AFCA Division III Coaches Poll,,18,396,Wheaton (IL),CCIW,0,357
+2022,regular,12,AFCA Division III Coaches Poll,,24,2532,Salisbury,New Jersey,0,97
+2022,regular,12,AFCA Division III Coaches Poll,,25,2790,Albion,Michigan,0,71
+2022,regular,12,AFCA Division III Coaches Poll,,22,2800,Alma,Michigan,0,233
+2022,regular,12,AFCA Division III Coaches Poll,,5,386,Trinity (TX),Southern Athletic,0,949
+2022,regular,12,AFCA Division III Coaches Poll,,19,2938,Huntingdon,USA South,0,305
+2022,regular,12,AFCA Division III Coaches Poll,,7,2740,Wisconsin La Crosse,Wisconsin,0,852
+2022,regular,12,AFCA Division III Coaches Poll,,11,2745,Wisconsin Whitewater,Wisconsin,0,700
+2022,regular,12,AFCA Division III Coaches Poll,,15,2102,Carnegie Mellon,Presidents',0,471
+2022,regular,12,AFCA Division III Coaches Poll,,16,118,Johns Hopkins,Centennial,0,451
+2022,regular,12,AFCA Division III Coaches Poll,,23,452,Endicott,Commonwealth Coast,0,207
+2022,regular,12,AFCA Division III Coaches Poll,,13,216,Susquehanna,Centennial,0,628
+2022,regular,12,AFCA Division III Coaches Poll,,21,2419,Mount St Joseph,Heartland,0,243
+2022,regular,12,AFCA Division III Coaches Poll,,8,2808,Delaware Valley,Mid Atlantic,0,785
+2022,regular,12,AFCA Division III Coaches Poll,,20,2802,Bethel (MN),Minnesota,0,291
+2022,regular,12,AFCA Division III Coaches Poll,,6,2600,Saint John's (MN),Minnesota,0,932
+2022,regular,12,AFCA Division III Coaches Poll,,4,203,Linfield,Northwest,1,1039
+2022,regular,12,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,1,1101
+2022,regular,12,AFCA Division III Coaches Poll,,14,2516,Randolph Macon,Old Dominion,0,543
+2022,regular,6,AP Top 25,,2,61,Georgia,SEC,28,1521
+2022,regular,6,AP Top 25,,8,2633,Tennessee,SEC,0,1129
+2022,regular,6,AP Top 25,,13,96,Kentucky,SEC,0,832
+2022,regular,6,AP Top 25,,7,197,Oklahoma State,Big 12,0,1182
+2022,regular,6,AP Top 25,,20,2306,Kansas State,Big 12,0,417
+2022,regular,6,AP Top 25,,19,2305,Kansas,Big 12,0,476
+2022,regular,6,AP Top 25,,17,2628,TCU,Big 12,0,514
+2022,regular,6,AP Top 25,,16,252,BYU,FBS Independents,0,604
+2022,regular,6,AP Top 25,,25,99,LSU,SEC,0,108
+2022,regular,6,AP Top 25,,6,30,USC,Pac-12,0,1233
+2022,regular,6,AP Top 25,,18,26,UCLA,Pac-12,0,510
+2022,regular,6,AP Top 25,,1,333,Alabama,SEC,25,1523
+2022,regular,6,AP Top 25,,9,145,Ole Miss,SEC,0,1068
+2022,regular,6,AP Top 25,,23,344,Mississippi State,SEC,0,164
+2022,regular,6,AP Top 25,,12,2483,Oregon,Pac-12,0,872
+2022,regular,6,AP Top 25,,21,264,Washington,Pac-12,0,180
+2022,regular,6,AP Top 25,,11,254,Utah,Pac-12,0,884
+2022,regular,6,AP Top 25,,3,194,Ohio State,Big Ten,10,1488
+2022,regular,6,AP Top 25,,4,130,Michigan,Big Ten,0,1348
+2022,regular,6,AP Top 25,,10,213,Penn State,Big Ten,0,959
+2022,regular,6,AP Top 25,,24,2132,Cincinnati,American Athletic,0,134
+2022,regular,6,AP Top 25,,5,228,Clemson,ACC,0,1345
+2022,regular,6,AP Top 25,,14,152,NC State,ACC,0,691
+2022,regular,6,AP Top 25,,15,154,Wake Forest,ACC,0,627
+2022,regular,6,AP Top 25,,22,183,Syracuse,ACC,0,173
+2022,regular,6,Coaches Poll,,2,61,Georgia,SEC,23,1545
+2022,regular,6,Coaches Poll,,8,2633,Tennessee,SEC,0,1142
+2022,regular,6,Coaches Poll,,13,96,Kentucky,SEC,0,811
+2022,regular,6,Coaches Poll,,7,197,Oklahoma State,Big 12,0,1225
+2022,regular,6,Coaches Poll,,20,2306,Kansas State,Big 12,0,324
+2022,regular,6,Coaches Poll,,22,239,Baylor,Big 12,0,230
+2022,regular,6,Coaches Poll,,17,2305,Kansas,Big 12,0,433
+2022,regular,6,Coaches Poll,,18,2628,TCU,Big 12,0,425
+2022,regular,6,Coaches Poll,,16,252,BYU,FBS Independents,0,594
+2022,regular,6,Coaches Poll,,6,30,USC,Pac-12,0,1247
+2022,regular,6,Coaches Poll,,19,26,UCLA,Pac-12,0,421
+2022,regular,6,Coaches Poll,,1,333,Alabama,SEC,34,1568
+2022,regular,6,Coaches Poll,,9,145,Ole Miss,SEC,0,1082
+2022,regular,6,Coaches Poll,,23,344,Mississippi State,SEC,0,194
+2022,regular,6,Coaches Poll,,25,8,Arkansas,SEC,0,141
+2022,regular,6,Coaches Poll,,12,2483,Oregon,Pac-12,0,823
+2022,regular,6,Coaches Poll,,24,264,Washington,Pac-12,0,161
+2022,regular,6,Coaches Poll,,11,254,Utah,Pac-12,0,919
+2022,regular,6,Coaches Poll,,3,194,Ohio State,Big Ten,7,1492
+2022,regular,6,Coaches Poll,,4,130,Michigan,Big Ten,0,1374
+2022,regular,6,Coaches Poll,,10,213,Penn State,Big Ten,0,990
+2022,regular,6,Coaches Poll,,5,228,Clemson,ACC,0,1352
+2022,regular,6,Coaches Poll,,14,152,NC State,ACC,0,732
+2022,regular,6,Coaches Poll,,15,154,Wake Forest,ACC,0,668
+2022,regular,6,Coaches Poll,,21,183,Syracuse,ACC,0,306
+2022,regular,6,FCS Coaches Poll,,8,2296,Jackson State,SWAC,0,480
+2022,regular,6,FCS Coaches Poll,,16,2230,Fordham,Patriot,0,216
+2022,regular,6,FCS Coaches Poll,,10,107,Holy Cross,Patriot,0,431
+2022,regular,6,FCS Coaches Poll,,6,48,Delaware,CAA,0,548
+2022,regular,6,FCS Coaches Poll,,19,2623,Missouri State,MVFC,0,190
+2022,regular,6,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,24,670
+2022,regular,6,FCS Coaches Poll,,24,79,Southern Illinois,MVFC,0,83
+2022,regular,6,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,0,621
+2022,regular,6,FCS Coaches Poll,,12,2382,Mercer,Southern,0,357
+2022,regular,6,FCS Coaches Poll,,11,2916,Incarnate Word,Southland,0,386
+2022,regular,6,FCS Coaches Poll,,15,2535,Samford,Southern,0,275
+2022,regular,6,FCS Coaches Poll,,20,2545,SE Louisiana,Southland,0,162
+2022,regular,6,FCS Coaches Poll,,4,16,Sacramento State,Big Sky,0,571
+2022,regular,6,FCS Coaches Poll,,9,236,Chattanooga,Southern,0,442
+2022,regular,6,FCS Coaches Poll,,21,331,Eastern Washington,Big Sky,0,108
+2022,regular,6,FCS Coaches Poll,,18,2210,Elon,CAA,0,196
+2022,regular,6,FCS Coaches Poll,,2,149,Montana,Big Sky,3,648
+2022,regular,6,FCS Coaches Poll,,5,147,Montana State,Big Sky,0,559
+2022,regular,6,FCS Coaches Poll,,23,227,Rhode Island,CAA,0,89
+2022,regular,6,FCS Coaches Poll,,25,2546,Southeast Missouri State,OVC,0,81
+2022,regular,6,FCS Coaches Poll,,22,2617,Stephen F. Austin,Western Athletic,0,103
+2022,regular,6,FCS Coaches Poll,,14,2630,UT Martin,OVC,0,286
+2022,regular,6,FCS Coaches Poll,,13,222,Villanova,CAA,0,290
+2022,regular,6,FCS Coaches Poll,,7,2692,Weber State,Big Sky,0,509
+2022,regular,6,FCS Coaches Poll,,17,2729,William & Mary,CAA,0,205
+2022,regular,6,FCS Coaches Poll,,8,2296,Jackson State,SWAC,0,480
+2022,regular,6,FCS Coaches Poll,,16,2230,Fordham,Patriot,0,216
+2022,regular,6,FCS Coaches Poll,,10,107,Holy Cross,Patriot,0,431
+2022,regular,6,FCS Coaches Poll,,6,48,Delaware,CAA,0,548
+2022,regular,6,FCS Coaches Poll,,19,2623,Missouri State,MVFC,0,190
+2022,regular,6,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,24,670
+2022,regular,6,FCS Coaches Poll,,24,79,Southern Illinois,MVFC,0,83
+2022,regular,6,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,0,621
+2022,regular,6,FCS Coaches Poll,,12,2382,Mercer,Southern,0,357
+2022,regular,6,FCS Coaches Poll,,11,2916,Incarnate Word,Southland,0,386
+2022,regular,6,FCS Coaches Poll,,15,2535,Samford,Southern,0,275
+2022,regular,6,FCS Coaches Poll,,20,2545,SE Louisiana,Southland,0,162
+2022,regular,6,FCS Coaches Poll,,4,16,Sacramento State,Big Sky,0,571
+2022,regular,6,FCS Coaches Poll,,9,236,Chattanooga,Southern,0,442
+2022,regular,6,FCS Coaches Poll,,21,331,Eastern Washington,Big Sky,0,108
+2022,regular,6,FCS Coaches Poll,,18,2210,Elon,CAA,0,196
+2022,regular,6,FCS Coaches Poll,,2,149,Montana,Big Sky,3,648
+2022,regular,6,FCS Coaches Poll,,5,147,Montana State,Big Sky,0,559
+2022,regular,6,FCS Coaches Poll,,23,227,Rhode Island,CAA,0,89
+2022,regular,6,FCS Coaches Poll,,25,2546,Southeast Missouri State,OVC,0,81
+2022,regular,6,FCS Coaches Poll,,22,2617,Stephen F. Austin,Western Athletic,0,103
+2022,regular,6,FCS Coaches Poll,,14,2630,UT Martin,OVC,0,286
+2022,regular,6,FCS Coaches Poll,,13,222,Villanova,CAA,0,290
+2022,regular,6,FCS Coaches Poll,,7,2692,Weber State,Big Sky,0,509
+2022,regular,6,FCS Coaches Poll,,17,2729,William & Mary,CAA,0,205
+2022,regular,6,AFCA Division II Coaches Poll,,12,2676,Virginia Union,CIAA,0,354
+2022,regular,6,AFCA Division II Coaches Poll,,4,2974,Shepherd,Pennsylvania State Athletic,0,655
+2022,regular,6,AFCA Division II Coaches Poll,,20,215,Slippery Rock,Pennsylvania State Athletic,0,188
+2022,regular,6,AFCA Division II Coaches Poll,,18,2291,IU Pennsylvania,Pennsylvania State Athletic,0,220
+2022,regular,6,AFCA Division II Coaches Poll,,17,2894,Sioux Falls,Northern Sun,0,230
+2022,regular,6,AFCA Division II Coaches Poll,,22,2013,Albany State,SIAC,0,158
+2022,regular,6,AFCA Division II Coaches Poll,,6,308,Ashland,Great Midwest Athletic,0,591
+2022,regular,6,AFCA Division II Coaches Poll,,14,2331,Lenoir Rhyne,South Atlantic,0,283
+2022,regular,6,AFCA Division II Coaches Poll,,19,2444,Newberry,South Atlantic,0,190
+2022,regular,6,AFCA Division II Coaches Poll,,21,2146,Colorado School of Mines,Rocky Mountain,0,159
+2022,regular,6,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,29,749
+2022,regular,6,AFCA Division II Coaches Poll,,2,125,Grand Valley State,GLIAC,1,719
+2022,regular,6,AFCA Division II Coaches Poll,,25,129,Saginaw Valley State,GLIAC,0,132
+2022,regular,6,AFCA Division II Coaches Poll,,11,2264,Harding,Great American,0,383
+2022,regular,6,AFCA Division II Coaches Poll,,5,2888,Ouachita Baptist,Great American,0,631
+2022,regular,6,AFCA Division II Coaches Poll,,8,2292,Indianapolis,Great Lakes,0,492
+2022,regular,6,AFCA Division II Coaches Poll,,13,2170,Delta State,Gulf South,0,315
+2022,regular,6,AFCA Division II Coaches Poll,,3,2025,Angelo State,Lone Star,0,687
+2022,regular,6,AFCA Division II Coaches Poll,,22,2658,Texas A&M-Kingsville,Lone Star,0,158
+2022,regular,6,AFCA Division II Coaches Poll,,24,2438,Nebraska Kearney,Mid America,0,145
+2022,regular,6,AFCA Division II Coaches Poll,,9,138,Northwest Missouri State,Mid America,0,491
+2022,regular,6,AFCA Division II Coaches Poll,,7,90,Pittsburg State,Mid America,0,570
+2022,regular,6,AFCA Division II Coaches Poll,,16,587,Notre Dame College,Mountain East,0,255
+2022,regular,6,AFCA Division II Coaches Poll,,10,110242,West Florida,Gulf South,0,387
+2022,regular,6,AFCA Division II Coaches Poll,,15,2698,West Georgia,Gulf South,0,258
+2022,regular,6,AFCA Division II Coaches Poll,,12,2676,Virginia Union,CIAA,0,354
+2022,regular,6,AFCA Division II Coaches Poll,,4,2974,Shepherd,Pennsylvania State Athletic,0,655
+2022,regular,6,AFCA Division II Coaches Poll,,20,215,Slippery Rock,Pennsylvania State Athletic,0,188
+2022,regular,6,AFCA Division II Coaches Poll,,18,2291,IU Pennsylvania,Pennsylvania State Athletic,0,220
+2022,regular,6,AFCA Division II Coaches Poll,,17,2894,Sioux Falls,Northern Sun,0,230
+2022,regular,6,AFCA Division II Coaches Poll,,22,2013,Albany State,SIAC,0,158
+2022,regular,6,AFCA Division II Coaches Poll,,6,308,Ashland,Great Midwest Athletic,0,591
+2022,regular,6,AFCA Division II Coaches Poll,,14,2331,Lenoir Rhyne,South Atlantic,0,283
+2022,regular,6,AFCA Division II Coaches Poll,,19,2444,Newberry,South Atlantic,0,190
+2022,regular,6,AFCA Division II Coaches Poll,,21,2146,Colorado School of Mines,Rocky Mountain,0,159
+2022,regular,6,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,29,749
+2022,regular,6,AFCA Division II Coaches Poll,,2,125,Grand Valley State,GLIAC,1,719
+2022,regular,6,AFCA Division II Coaches Poll,,25,129,Saginaw Valley State,GLIAC,0,132
+2022,regular,6,AFCA Division II Coaches Poll,,11,2264,Harding,Great American,0,383
+2022,regular,6,AFCA Division II Coaches Poll,,5,2888,Ouachita Baptist,Great American,0,631
+2022,regular,6,AFCA Division II Coaches Poll,,8,2292,Indianapolis,Great Lakes,0,492
+2022,regular,6,AFCA Division II Coaches Poll,,13,2170,Delta State,Gulf South,0,315
+2022,regular,6,AFCA Division II Coaches Poll,,3,2025,Angelo State,Lone Star,0,687
+2022,regular,6,AFCA Division II Coaches Poll,,22,2658,Texas A&M-Kingsville,Lone Star,0,158
+2022,regular,6,AFCA Division II Coaches Poll,,24,2438,Nebraska Kearney,Mid America,0,145
+2022,regular,6,AFCA Division II Coaches Poll,,9,138,Northwest Missouri State,Mid America,0,491
+2022,regular,6,AFCA Division II Coaches Poll,,7,90,Pittsburg State,Mid America,0,570
+2022,regular,6,AFCA Division II Coaches Poll,,16,587,Notre Dame College,Mountain East,0,255
+2022,regular,6,AFCA Division II Coaches Poll,,10,110242,West Florida,Gulf South,0,387
+2022,regular,6,AFCA Division II Coaches Poll,,15,2698,West Georgia,Gulf South,0,258
+2022,regular,6,AFCA Division III Coaches Poll,,12,175,Ithaca,Liberty League,0,655
+2022,regular,6,AFCA Division III Coaches Poll,,10,2782,SUNY Cortland,Empire 8,0,675
+2022,regular,6,AFCA Division III Coaches Poll,,24,2964,Central College,American Rivers,0,124
+2022,regular,6,AFCA Division III Coaches Poll,,20,2685,Wartburg,American Rivers,0,298
+2022,regular,6,AFCA Division III Coaches Poll,,13,2810,Hardin Simmons,American Southwest,0,619
+2022,regular,6,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,1041
+2022,regular,6,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,38,1165
+2022,regular,6,AFCA Division III Coaches Poll,,22,396,Wheaton (IL),CCIW,0,227
+2022,regular,6,AFCA Division III Coaches Poll,,25,262,Lake Forest,Midwest,0,69
+2022,regular,6,AFCA Division III Coaches Poll,,19,2790,Albion,Michigan,0,324
+2022,regular,6,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,913
+2022,regular,6,AFCA Division III Coaches Poll,,11,2740,Wisconsin La Crosse,Wisconsin,0,674
+2022,regular,6,AFCA Division III Coaches Poll,,14,271,Wisconsin Oshkosh,Wisconsin,0,562
+2022,regular,6,AFCA Division III Coaches Poll,,17,2723,Wisconsin River Falls,Wisconsin,0,435
+2022,regular,6,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,1,1056
+2022,regular,6,AFCA Division III Coaches Poll,,18,2102,Carnegie Mellon,Presidents',0,337
+2022,regular,6,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,863
+2022,regular,6,AFCA Division III Coaches Poll,,21,216,Susquehanna,Centennial,0,268
+2022,regular,6,AFCA Division III Coaches Poll,,9,2808,Delaware Valley,Mid Atlantic,0,734
+2022,regular,6,AFCA Division III Coaches Poll,,15,2802,Bethel (MN),Minnesota,0,463
+2022,regular,6,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,829
+2022,regular,6,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,195
+2022,regular,6,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,1,955
+2022,regular,6,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,6,1103
+2022,regular,6,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,446
+2022,regular,6,AFCA Division III Coaches Poll,,12,175,Ithaca,Liberty League,0,655
+2022,regular,6,AFCA Division III Coaches Poll,,10,2782,SUNY Cortland,Empire 8,0,675
+2022,regular,6,AFCA Division III Coaches Poll,,24,2964,Central College,American Rivers,0,124
+2022,regular,6,AFCA Division III Coaches Poll,,20,2685,Wartburg,American Rivers,0,298
+2022,regular,6,AFCA Division III Coaches Poll,,13,2810,Hardin Simmons,American Southwest,0,619
+2022,regular,6,AFCA Division III Coaches Poll,,4,2371,Mary Hardin Baylor,American Southwest,1,1041
+2022,regular,6,AFCA Division III Coaches Poll,,1,3071,North Central College,CCIW,38,1165
+2022,regular,6,AFCA Division III Coaches Poll,,22,396,Wheaton (IL),CCIW,0,227
+2022,regular,6,AFCA Division III Coaches Poll,,25,262,Lake Forest,Midwest,0,69
+2022,regular,6,AFCA Division III Coaches Poll,,19,2790,Albion,Michigan,0,324
+2022,regular,6,AFCA Division III Coaches Poll,,6,386,Trinity (TX),Southern Athletic,0,913
+2022,regular,6,AFCA Division III Coaches Poll,,11,2740,Wisconsin La Crosse,Wisconsin,0,674
+2022,regular,6,AFCA Division III Coaches Poll,,14,271,Wisconsin Oshkosh,Wisconsin,0,562
+2022,regular,6,AFCA Division III Coaches Poll,,17,2723,Wisconsin River Falls,Wisconsin,0,435
+2022,regular,6,AFCA Division III Coaches Poll,,3,2745,Wisconsin Whitewater,Wisconsin,1,1056
+2022,regular,6,AFCA Division III Coaches Poll,,18,2102,Carnegie Mellon,Presidents',0,337
+2022,regular,6,AFCA Division III Coaches Poll,,7,118,Johns Hopkins,Centennial,0,863
+2022,regular,6,AFCA Division III Coaches Poll,,21,216,Susquehanna,Centennial,0,268
+2022,regular,6,AFCA Division III Coaches Poll,,9,2808,Delaware Valley,Mid Atlantic,0,734
+2022,regular,6,AFCA Division III Coaches Poll,,15,2802,Bethel (MN),Minnesota,0,463
+2022,regular,6,AFCA Division III Coaches Poll,,8,2600,Saint John's (MN),Minnesota,0,829
+2022,regular,6,AFCA Division III Coaches Poll,,23,83,DePauw,North Coast,0,195
+2022,regular,6,AFCA Division III Coaches Poll,,5,203,Linfield,Northwest,1,955
+2022,regular,6,AFCA Division III Coaches Poll,,2,426,Mount Union,Ohio,6,1103
+2022,regular,6,AFCA Division III Coaches Poll,,16,2516,Randolph Macon,Old Dominion,0,446
+2022,regular,2,AP Top 25,,2,61,Georgia,SEC,17,1511
+2022,regular,2,AP Top 25,,12,57,Florida,SEC,0,763
+2022,regular,2,AP Top 25,,24,2633,Tennessee,SEC,0,194
+2022,regular,2,AP Top 25,,20,96,Kentucky,SEC,0,373
+2022,regular,2,AP Top 25,,11,197,Oklahoma State,Big 12,0,818
+2022,regular,2,AP Top 25,,9,239,Baylor,Big 12,0,1057
+2022,regular,2,AP Top 25,,21,252,BYU,FBS Independents,0,266
+2022,regular,2,AP Top 25,,10,30,USC,Pac-12,0,898
+2022,regular,2,AP Top 25,,1,333,Alabama,SEC,44,1552
+2022,regular,2,AP Top 25,,22,145,Ole Miss,SEC,0,254
+2022,regular,2,AP Top 25,,16,8,Arkansas,SEC,0,678
+2022,regular,2,AP Top 25,,13,254,Utah,Pac-12,0,717
+2022,regular,2,AP Top 25,,6,245,Texas A&M,SEC,0,1241
+2022,regular,2,AP Top 25,,3,194,Ohio State,Big Ten,2,1471
+2022,regular,2,AP Top 25,,14,127,Michigan State,Big Ten,0,690
+2022,regular,2,AP Top 25,,4,130,Michigan,Big Ten,0,1299
+2022,regular,2,AP Top 25,,19,275,Wisconsin,Big Ten,0,476
+2022,regular,2,AP Top 25,,7,201,Oklahoma,Big 12,0,1130
+2022,regular,2,AP Top 25,,8,87,Notre Dame,FBS Independents,0,1085
+2022,regular,2,AP Top 25,,25,248,Houston,American Athletic,0,143
+2022,regular,2,AP Top 25,,5,228,Clemson,ACC,0,1280
+2022,regular,2,AP Top 25,,18,152,NC State,ACC,0,513
+2022,regular,2,AP Top 25,,23,154,Wake Forest,ACC,0,246
+2022,regular,2,AP Top 25,,15,2390,Miami,ACC,0,679
+2022,regular,2,AP Top 25,,17,221,Pittsburgh,ACC,0,535
+2022,regular,2,Coaches Poll,,2,61,Georgia,SEC,6,1542
+2022,regular,2,Coaches Poll,,19,57,Florida,SEC,0,469
+2022,regular,2,Coaches Poll,,20,96,Kentucky,SEC,0,421
+2022,regular,2,Coaches Poll,,10,197,Oklahoma State,Big 12,0,938
+2022,regular,2,Coaches Poll,,8,239,Baylor,Big 12,0,1103
+2022,regular,2,Coaches Poll,,25,252,BYU,FBS Independents,0,170
+2022,regular,2,Coaches Poll,,12,30,USC,Pac-12,0,849
+2022,regular,2,Coaches Poll,,1,333,Alabama,SEC,57,1615
+2022,regular,2,Coaches Poll,,23,145,Ole Miss,SEC,0,292
+2022,regular,2,Coaches Poll,,17,8,Arkansas,SEC,0,554
+2022,regular,2,Coaches Poll,,24,2483,Oregon,Pac-12,0,206
+2022,regular,2,Coaches Poll,,15,254,Utah,Pac-12,0,605
+2022,regular,2,Coaches Poll,,6,245,Texas A&M,SEC,0,1268
+2022,regular,2,Coaches Poll,,3,194,Ohio State,Big Ten,2,1520
+2022,regular,2,Coaches Poll,,11,127,Michigan State,Big Ten,0,860
+2022,regular,2,Coaches Poll,,5,130,Michigan,Big Ten,0,1333
+2022,regular,2,Coaches Poll,,18,275,Wisconsin,Big Ten,0,495
+2022,regular,2,Coaches Poll,,22,251,Texas,Big 12,0,351
+2022,regular,2,Coaches Poll,,7,201,Oklahoma,Big 12,0,1160
+2022,regular,2,Coaches Poll,,9,87,Notre Dame,FBS Independents,0,1077
+2022,regular,2,Coaches Poll,,4,228,Clemson,ACC,0,1380
+2022,regular,2,Coaches Poll,,13,152,NC State,ACC,0,642
+2022,regular,2,Coaches Poll,,21,154,Wake Forest,ACC,0,353
+2022,regular,2,Coaches Poll,,16,2390,Miami,ACC,0,591
+2022,regular,2,Coaches Poll,,14,221,Pittsburgh,ACC,0,624
+2022,regular,2,FCS Coaches Poll,,18,338,Kennesaw State,Atlantic Sun,0,216
+2022,regular,2,FCS Coaches Poll,,15,2296,Jackson State,SWAC,0,343
+2022,regular,2,FCS Coaches Poll,,16,107,Holy Cross,Patriot,0,244
+2022,regular,2,FCS Coaches Poll,,13,48,Delaware,CAA,0,354
+2022,regular,2,FCS Coaches Poll,,25,302,UC Davis,Big Sky,0,67
+2022,regular,2,FCS Coaches Poll,,7,2623,Missouri State,MVFC,0,506
+2022,regular,2,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,26,698
+2022,regular,2,FCS Coaches Poll,,24,2460,Northern Iowa,MVFC,0,72
+2022,regular,2,FCS Coaches Poll,,19,79,Southern Illinois,MVFC,0,175
+2022,regular,2,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,1,634
+2022,regular,2,FCS Coaches Poll,,8,2193,East Tennessee State,Southern,0,417
+2022,regular,2,FCS Coaches Poll,,23,2382,Mercer,Southern,0,84
+2022,regular,2,FCS Coaches Poll,,9,2916,Incarnate Word,Southland,0,410
+2022,regular,2,FCS Coaches Poll,,20,2545,SE Louisiana,Southland,0,160
+2022,regular,2,FCS Coaches Poll,,6,16,Sacramento State,Big Sky,0,539
+2022,regular,2,FCS Coaches Poll,,10,236,Chattanooga,Southern,0,405
+2022,regular,2,FCS Coaches Poll,,11,331,Eastern Washington,Big Sky,0,390
+2022,regular,2,FCS Coaches Poll,,2,149,Montana,Big Sky,1,666
+2022,regular,2,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,624
+2022,regular,2,FCS Coaches Poll,,20,227,Rhode Island,CAA,0,160
+2022,regular,2,FCS Coaches Poll,,12,2617,Stephen F. Austin,Western Athletic,0,368
+2022,regular,2,FCS Coaches Poll,,14,2630,UT Martin,OVC,0,346
+2022,regular,2,FCS Coaches Poll,,5,222,Villanova,CAA,0,586
+2022,regular,2,FCS Coaches Poll,,17,2692,Weber State,Big Sky,0,225
+2022,regular,2,FCS Coaches Poll,,22,2729,William & Mary,CAA,0,124
+2022,regular,2,AFCA Division II Coaches Poll,,19,2043,Augustana (SD),Northern Sun,0,152
+2022,regular,2,AFCA Division II Coaches Poll,,9,2075,Bowie State,CIAA,0,500
+2022,regular,2,AFCA Division II Coaches Poll,,5,2974,Shepherd,Pennsylvania State Athletic,0,608
+2022,regular,2,AFCA Division II Coaches Poll,,18,215,Slippery Rock,Pennsylvania State Athletic,0,229
+2022,regular,2,AFCA Division II Coaches Poll,,17,2858,California (PA),Pennsylvania State Athletic,0,252
+2022,regular,2,AFCA Division II Coaches Poll,,15,2013,Albany State,SIAC,0,286
+2022,regular,2,AFCA Division II Coaches Poll,,20,308,Ashland,Great Midwest Athletic,0,122
+2022,regular,2,AFCA Division II Coaches Poll,,14,2331,Lenoir Rhyne,South Atlantic,0,326
+2022,regular,2,AFCA Division II Coaches Poll,,13,2444,Newberry,South Atlantic,0,361
+2022,regular,2,AFCA Division II Coaches Poll,,12,2146,Colorado School of Mines,Rocky Mountain,0,424
+2022,regular,2,AFCA Division II Coaches Poll,,21,2570,CSU Pueblo,Rocky Mountain,0,102
+2022,regular,2,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,28,748
+2022,regular,2,AFCA Division II Coaches Poll,,4,125,Grand Valley State,GLIAC,1,667
+2022,regular,2,AFCA Division II Coaches Poll,,8,2264,Harding,Great American,0,509
+2022,regular,2,AFCA Division II Coaches Poll,,16,2888,Ouachita Baptist,Great American,0,278
+2022,regular,2,AFCA Division II Coaches Poll,,25,2292,Indianapolis,Great Lakes,0,76
+2022,regular,2,AFCA Division II Coaches Poll,,3,2673,Valdosta State,Gulf South,0,686
+2022,regular,2,AFCA Division II Coaches Poll,,6,2025,Angelo State,Lone Star,0,582
+2022,regular,2,AFCA Division II Coaches Poll,,23,2704,West Texas,Lone Star,0,88
+2022,regular,2,AFCA Division II Coaches Poll,,11,2438,Nebraska Kearney,Mid America,0,428
+2022,regular,2,AFCA Division II Coaches Poll,,2,138,Northwest Missouri State,Mid America,0,706
+2022,regular,2,AFCA Division II Coaches Poll,,21,587,Notre Dame College,Mountain East,0,102
+2022,regular,2,AFCA Division II Coaches Poll,,24,2441,New Haven,Northeast 10,0,85
+2022,regular,2,AFCA Division II Coaches Poll,,7,110242,West Florida,Gulf South,1,524
+2022,regular,2,AFCA Division II Coaches Poll,,10,2698,West Georgia,Gulf South,0,475
+2022,regular,1,Coaches Poll,,3,61,Georgia,SEC,6,1542
+2022,regular,1,Coaches Poll,,21,96,Kentucky,SEC,0,353
+2022,regular,1,Coaches Poll,,11,197,Oklahoma State,Big 12,0,859
+2022,regular,1,Coaches Poll,,10,239,Baylor,Big 12,0,891
+2022,regular,1,Coaches Poll,,15,30,USC,Pac-12,0,602
+2022,regular,1,Coaches Poll,,1,333,Alabama,SEC,54,1634
+2022,regular,1,Coaches Poll,,24,145,Ole Miss,SEC,0,327
+2022,regular,1,Coaches Poll,,23,8,Arkansas,SEC,0,334
+2022,regular,1,Coaches Poll,,12,2483,Oregon,Pac-12,0,734
+2022,regular,1,Coaches Poll,,8,254,Utah,Pac-12,0,1134
+2022,regular,1,Coaches Poll,,7,245,Texas A&M,SEC,0,1219
+2022,regular,1,Coaches Poll,,2,194,Ohio State,Big Ten,5,1564
+2022,regular,1,Coaches Poll,,14,127,Michigan State,Big Ten,0,711
+2022,regular,1,Coaches Poll,,6,130,Michigan,Big Ten,0,1232
+2022,regular,1,Coaches Poll,,20,275,Wisconsin,Big Ten,0,369
+2022,regular,1,Coaches Poll,,18,251,Texas,Big 12,1,383
+2022,regular,1,Coaches Poll,,9,201,Oklahoma,Big 12,0,1027
+2022,regular,1,Coaches Poll,,5,87,Notre Dame,FBS Independents,0,1284
+2022,regular,1,Coaches Poll,,25,248,Houston,American Athletic,0,257
+2022,regular,1,Coaches Poll,,22,2132,Cincinnati,American Athletic,0,339
+2022,regular,1,Coaches Poll,,4,228,Clemson,ACC,0,1356
+2022,regular,1,Coaches Poll,,13,152,NC State,ACC,0,726
+2022,regular,1,Coaches Poll,,19,154,Wake Forest,ACC,0,381
+2022,regular,1,Coaches Poll,,17,2390,Miami,ACC,0,433
+2022,regular,1,Coaches Poll,,16,221,Pittsburgh,ACC,0,450
+2022,regular,1,AP Top 25,,3,61,Georgia,SEC,3,1455
+2022,regular,1,AP Top 25,,20,96,Kentucky,SEC,0,332
+2022,regular,1,AP Top 25,,12,197,Oklahoma State,Big 12,0,814
+2022,regular,1,AP Top 25,,10,239,Baylor,Big 12,0,884
+2022,regular,1,AP Top 25,,25,252,BYU,FBS Independents,0,234
+2022,regular,1,AP Top 25,,14,30,USC,Pac-12,0,711
+2022,regular,1,AP Top 25,,1,333,Alabama,SEC,54,1566
+2022,regular,1,AP Top 25,,21,145,Ole Miss,SEC,0,324
+2022,regular,1,AP Top 25,,19,8,Arkansas,SEC,0,348
+2022,regular,1,AP Top 25,,11,2483,Oregon,Pac-12,0,831
+2022,regular,1,AP Top 25,,7,254,Utah,Pac-12,0,1209
+2022,regular,1,AP Top 25,,6,245,Texas A&M,SEC,0,1212
+2022,regular,1,AP Top 25,,2,194,Ohio State,Big Ten,6,1506
+2022,regular,1,AP Top 25,,15,127,Michigan State,Big Ten,0,631
+2022,regular,1,AP Top 25,,8,130,Michigan,Big Ten,0,1203
+2022,regular,1,AP Top 25,,18,275,Wisconsin,Big Ten,0,365
+2022,regular,1,AP Top 25,,9,201,Oklahoma,Big 12,0,956
+2022,regular,1,AP Top 25,,5,87,Notre Dame,FBS Independents,0,1242
+2022,regular,1,AP Top 25,,24,248,Houston,American Athletic,0,263
+2022,regular,1,AP Top 25,,23,2132,Cincinnati,American Athletic,0,265
+2022,regular,1,AP Top 25,,4,228,Clemson,ACC,0,1292
+2022,regular,1,AP Top 25,,13,152,NC State,ACC,0,752
+2022,regular,1,AP Top 25,,22,154,Wake Forest,ACC,0,303
+2022,regular,1,AP Top 25,,16,2390,Miami,ACC,0,476
+2022,regular,1,AP Top 25,,17,221,Pittsburgh,ACC,0,383
+2022,regular,1,FCS Coaches Poll,,6,338,Kennesaw State,Atlantic Sun,0,453
+2022,regular,1,FCS Coaches Poll,,17,2296,Jackson State,SWAC,0,245
+2022,regular,1,FCS Coaches Poll,,18,107,Holy Cross,Patriot,0,184
+2022,regular,1,FCS Coaches Poll,,19,48,Delaware,CAA,0,172
+2022,regular,1,FCS Coaches Poll,,22,302,UC Davis,Big Sky,0,101
+2022,regular,1,FCS Coaches Poll,,8,2623,Missouri State,MVFC,0,405
+2022,regular,1,FCS Coaches Poll,,1,2449,North Dakota State,MVFC,24,624
+2022,regular,1,FCS Coaches Poll,,21,2460,Northern Iowa,MVFC,0,119
+2022,regular,1,FCS Coaches Poll,,9,79,Southern Illinois,MVFC,0,379
+2022,regular,1,FCS Coaches Poll,,3,2571,South Dakota State,MVFC,1,566
+2022,regular,1,FCS Coaches Poll,,11,2193,East Tennessee State,Southern,0,352
+2022,regular,1,FCS Coaches Poll,,23,2382,Mercer,Southern,0,78
+2022,regular,1,FCS Coaches Poll,,14,2916,Incarnate Word,Southland,0,277
+2022,regular,1,FCS Coaches Poll,,16,2545,SE Louisiana,Southland,0,254
+2022,regular,1,FCS Coaches Poll,,7,16,Sacramento State,Big Sky,0,452
+2022,regular,1,FCS Coaches Poll,,13,236,Chattanooga,Southern,0,294
+2022,regular,1,FCS Coaches Poll,,12,331,Eastern Washington,Big Sky,0,337
+2022,regular,1,FCS Coaches Poll,,2,149,Montana,Big Sky,0,567
+2022,regular,1,FCS Coaches Poll,,4,147,Montana State,Big Sky,0,560
+2022,regular,1,FCS Coaches Poll,,24,227,Rhode Island,CAA,0,66
+2022,regular,1,FCS Coaches Poll,,24,257,Richmond,CAA,0,66
+2022,regular,1,FCS Coaches Poll,,10,2617,Stephen F. Austin,Western Athletic,0,362
+2022,regular,1,FCS Coaches Poll,,15,2630,UT Martin,OVC,0,257
+2022,regular,1,FCS Coaches Poll,,5,222,Villanova,CAA,0,493
+2022,regular,1,FCS Coaches Poll,,20,2692,Weber State,Big Sky,0,141
+2022,regular,1,AFCA Division II Coaches Poll,,22,132,Bemidji State,Northern Sun,0,137
+2022,regular,1,AFCA Division II Coaches Poll,,25,2043,Augustana (SD),Northern Sun,0,99
+2022,regular,1,AFCA Division II Coaches Poll,,8,2075,Bowie State,CIAA,0,479
+2022,regular,1,AFCA Division II Coaches Poll,,13,2315,Kutztown,Pennsylvania State Athletic,0,359
+2022,regular,1,AFCA Division II Coaches Poll,,6,2974,Shepherd,Pennsylvania State Athletic,0,550
+2022,regular,1,AFCA Division II Coaches Poll,,23,215,Slippery Rock,Pennsylvania State Athletic,0,131
+2022,regular,1,AFCA Division II Coaches Poll,,21,2858,California (PA),Pennsylvania State Athletic,0,143
+2022,regular,1,AFCA Division II Coaches Poll,,18,2013,Albany State,SIAC,0,160
+2022,regular,1,AFCA Division II Coaches Poll,,19,2331,Lenoir Rhyne,South Atlantic,0,154
+2022,regular,1,AFCA Division II Coaches Poll,,15,2444,Newberry,South Atlantic,0,250
+2022,regular,1,AFCA Division II Coaches Poll,,4,2146,Colorado School of Mines,Rocky Mountain,0,654
+2022,regular,1,AFCA Division II Coaches Poll,,17,2714,Western Colorado,Rocky Mountain,0,226
+2022,regular,1,AFCA Division II Coaches Poll,,1,2222,Ferris State,GLIAC,30,750
+2022,regular,1,AFCA Division II Coaches Poll,,5,125,Grand Valley State,GLIAC,0,596
+2022,regular,1,AFCA Division II Coaches Poll,,9,2264,Harding,Great American,0,467
+2022,regular,1,AFCA Division II Coaches Poll,,19,2888,Ouachita Baptist,Great American,0,154
+2022,regular,1,AFCA Division II Coaches Poll,,3,2673,Valdosta State,Gulf South,0,656
+2022,regular,1,AFCA Division II Coaches Poll,,7,2025,Angelo State,Lone Star,0,494
+2022,regular,1,AFCA Division II Coaches Poll,,24,2395,Midwestern State,Lone Star,0,112
+2022,regular,1,AFCA Division II Coaches Poll,,14,2438,Nebraska Kearney,Mid America,0,318
+2022,regular,1,AFCA Division II Coaches Poll,,2,138,Northwest Missouri State,Mid America,0,661
+2022,regular,1,AFCA Division II Coaches Poll,,10,587,Notre Dame College,Mountain East,0,465
+2022,regular,1,AFCA Division II Coaches Poll,,16,2441,New Haven,Northeast 10,0,243
+2022,regular,1,AFCA Division II Coaches Poll,,11,110242,West Florida,Gulf South,0,452
+2022,regular,1,AFCA Division II Coaches Poll,,12,2698,West Georgia,Gulf South,0,373
