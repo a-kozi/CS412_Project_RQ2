@@ -1,0 +1,9 @@
+poll,model,feature,value
+AP Top 25,Full Linear,numeric__initial_rank,2.2580715898861192
+AP Top 25,Full Linear,numeric__incoming_transfers,0.0971251823195387
+AP Top 25,Full Linear,numeric__outgoing_transfers,-0.29047031806966217
+AP Top 25,Full Linear,numeric__avg_transfer_rating,-0.33972497468225316
+AP Top 25,Full Linear,numeric__avg_transfer_stars,-0.5346512516882223
+AP Top 25,Full Linear,cluster__cluster_1,1.850166553643976
+AP Top 25,Full Linear,cluster__cluster_2,1.1049040967004633
+AP Top 25,Full Linear,cluster__cluster_3,1.1236980062027486
